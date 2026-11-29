@@ -3,7 +3,7 @@
 local R = MDTRouteLibrary
 
 R:SetManifest({
-    build = "2026-11-28",
+    build = "2026-11-29",
     season = "Midnight Season 2",
     mdtVersion = "6.3.35",
     routeCount = 74,
