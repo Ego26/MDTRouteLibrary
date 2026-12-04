@@ -107,7 +107,7 @@ not use the command.
 ## Requirements
 
 [Mythic Dungeon Tools](https://www.curseforge.com/wow/addons/mythic-dungeon-tools).
-Built against MDT 6.3.29 (World of Warcraft 12.1.5). Opening routes through
+Built against MDT 6.3.29 (World of Warcraft 12.1.7). Opening routes through
 MDT's import list needs MDT 6.3.15 or newer; older versions get the import
 string to paste instead.
 

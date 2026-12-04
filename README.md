@@ -69,7 +69,7 @@ vier bleibt er draußen.
 
 ## Status
 
-Gebaut gegen **MDT 6.3.29** (Client 12.1.5). Übernehmen über MDTs Importliste
+Gebaut gegen **MDT 6.3.29** (Client 12.1.7). Übernehmen über MDTs Importliste
 braucht MDT 6.3.15 oder neuer; mit älterem MDT gibt es den Importstring zum
 Einfügen. Addon,
 MDT-Anbindung, Einreich-Pfad, Generator und tägliche Pipeline stehen.

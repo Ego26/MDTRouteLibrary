@@ -7,6 +7,8 @@
      automatically at release time by tools/changelog.mjs - do not list them
      here. This section is emptied with every release. -->
 
+- Updated for World of Warcraft 12.1.7.
+
 ## 2026.12.04.1
 
 Maintenance release. No changes to routes or dungeon data.
@@ -308,7 +310,6 @@ combat log could be found. Without all four it stays out.
 - The filter for enemy forces is gone. It filtered nothing: a submission
   below 100% is never accepted, and a timed run had them anyway.
 - "Reset" in the filter panel no longer leaves old labels behind.
-- Updated for World of Warcraft 12.1.5.
 
 ## 2026.10.08.2
 
