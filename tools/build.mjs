@@ -347,7 +347,7 @@ async function main() {
     (rioSkipped > 0 ? `, ${rioSkipped} ohne (uebersprungen)` : ''))
   console.log('4) Routen gegen MDT pruefen und anreichern')
   const accepted = []
-  const rioShort = []
+  const short = []
   const usedDungeons = new Map()
 
   /** Legt den Eintrag fuer einen Dungeon an, falls es ihn noch nicht gibt. */
@@ -381,23 +381,33 @@ async function main() {
       lookup.byChallengeMode.get(route.challengeModeId) ??
       lookup.byName.get((route.dungeonEnglishName ?? '').toLowerCase())
 
+    // Eine Route, deren Dungeon MDT nicht kennt, laesst sich nicht nachrechnen
+    // und darf darum nicht ins Paket - auch nicht mit --force (siehe unten).
+    if (!dungeon && !route.reference) {
+      short.push(`${route.id} ${route.dungeonEnglishName ?? '?'} ${route.title ?? ''} ` +
+        '(Dungeon in MDT nicht gefunden)')
+      continue
+    }
+
     if (dungeon && !route.reference) {
       enrichRoute(route, dungeon, ensureDungeon(dungeon)._npcs)
 
-      // Ein Top-Lauf, der nach MDTs heutigen Werten keine 100 % erreicht,
-      // bleibt draussen. Gelaufen wurde er mit vollen Kraeften - sonst stuende
-      // er nicht in der Rangliste -, aber seitdem hat Blizzard Gegnerwerte
-      // geaendert, und wer ihm heute folgt, steht am Ende ohne 100 % da.
-      // keystone.guru zeigt dieselben Laeufe mit derselben Luecke.
+      // GRUNDREGEL: Keine Route unter 100 % kommt ins Paket, egal aus welcher
+      // Quelle, und auch --force hebt das nicht auf. Ein Top-Lauf wurde mit
+      // vollen Kraeften gelaufen, eine Einreichung beim Einreichen geprueft -
+      // aber Blizzard aendert Gegnerwerte, und wer der Route heute folgt,
+      // steht am Ende ohne 100 % da. keystone.guru zeigt dieselben Laeufe mit
+      // derselben Luecke.
       //
       // Gerechnet wird mit der Summe, die enrichRoute gerade aus MDT gezogen
       // hat, nicht mit der gespeicherten. Hebt MDT die Werte wieder an, ist
-      // der Lauf beim naechsten Bauen von selbst zurueck.
+      // die Route beim naechsten Bauen von selbst zurueck. Ohne Gesamtwert
+      // in MDT ist nichts nachzupruefen, also bleibt sie ebenfalls draussen.
       const pulls = route.pulls ?? []
       const total = pulls.length > 0 ? pulls[pulls.length - 1].cumulative : 0
-      if (route.source === 'raider.io' && dungeon.totalCount && total < dungeon.totalCount) {
-        rioShort.push(`${route.id} ${dungeon.englishName} ${route.title} ` +
-          `${(total / dungeon.totalCount * 100).toFixed(1)}%`)
+      if (!dungeon.totalCount || total < dungeon.totalCount) {
+        const pct = dungeon.totalCount ? `${(total / dungeon.totalCount * 100).toFixed(1)}%` : '? %'
+        short.push(`${route.id} [${route.source ?? '?'}] ${dungeon.englishName} ${route.title ?? ''} ${pct}`)
         continue
       }
     } else if (dungeon) {
@@ -409,9 +419,9 @@ async function main() {
     accepted.push(route)
   }
   console.log(`   ${accepted.length} von ${routes.length} akzeptiert`)
-  if (rioShort.length > 0) {
-    console.log(`   ${rioShort.length} Top-Laeufe unter 100 % (nicht im Paket)`)
-    for (const line of rioShort) console.log(`      ${line}`)
+  if (short.length > 0) {
+    console.log(`   ${short.length} Routen unter 100 % (nicht im Paket)`)
+    for (const line of short) console.log(`      ${line}`)
   }
 
 
