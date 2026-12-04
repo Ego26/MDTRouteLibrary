@@ -1439,7 +1439,7 @@
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 701,
+    "rank": 702,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
@@ -1862,7 +1862,7 @@
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 706,
+    "rank": 707,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
@@ -2300,85 +2300,78 @@
     "enemyForces": 532
   },
   {
-    "id": "rio-25563947",
+    "id": "rio-21286160",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/25563947-22-ruby-life-pools",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/21286160-22-ruby-life-pools",
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 1284,
+    "rank": 1302,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
     "keyLevel": 22,
-    "clearSeconds": 1454,
-    "clearMs": 1454381,
-    "completedAt": "2026-11-13T07:10:30.000Z",
+    "clearSeconds": 1480,
+    "clearMs": 1479844,
+    "completedAt": "2026-10-18T03:41:18.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Elwhy",
-        "realm": "frostmourne",
-        "realmRegion": "us",
-        "class": "Death Knight",
-        "spec": "Frost",
-        "role": "dps"
-      },
-      {
-        "name": "Elmmerfud-221589698",
-        "realm": "tichondrius",
+        "name": "Pookiexo",
+        "realm": "illidan",
         "realmRegion": "us",
         "class": "Shaman",
         "spec": "Restoration",
         "role": "healer"
       },
       {
-        "name": "Zekes",
-        "realm": "khazgoroth",
-        "realmRegion": "us",
-        "class": "Warrior",
-        "spec": "Arms",
-        "role": "dps"
-      },
-      {
-        "name": "Sooniis",
-        "realm": "frostmourne",
+        "name": "Tånya",
+        "realm": "sargeras",
         "realmRegion": "us",
         "class": "Druid",
         "spec": "Guardian",
         "role": "tank"
       },
       {
-        "name": "Rbin",
-        "realm": "frostmourne",
+        "name": "Exxibae",
+        "realm": "stormrage",
         "realmRegion": "us",
-        "class": "Rogue",
-        "spec": "Assassination",
+        "class": "Warrior",
+        "spec": "Arms",
+        "role": "dps"
+      },
+      {
+        "name": "Shadarek",
+        "realm": "bleeding-hollow",
+        "realmRegion": "us",
+        "class": "Demon Hunter",
+        "spec": "Havoc",
+        "role": "dps"
+      },
+      {
+        "name": "Yenvenger",
+        "realm": "illidan",
+        "realmRegion": "us",
+        "class": "Paladin",
+        "spec": "Retribution",
         "role": "dps"
       }
     ],
     "enemyForcesRequired": 551,
-    "routeKey": "fWWBOAs",
-    "keystoneUrl": "https://keystone.guru/route/ruby-life-pools/fWWBOAs",
-    "wclReport": "Q9Fb2rctpVqGLRDZ",
-    "wclFight": 3,
+    "routeKey": "nzrkvXi",
+    "keystoneUrl": "https://keystone.guru/route/ruby-life-pools/nzrkvXi",
+    "wclReport": "dWqBJzGjCZ9hpTvm",
+    "wclFight": 6,
     "pulls": [
       {
         "enemies": [
-          {
-            "enemy": 1,
-            "clones": [
-              1
-            ]
-          },
           {
             "enemy": 2,
             "clones": [
               9,
               1,
               3,
-              2,
-              4
+              2
             ]
           },
           {
@@ -2386,8 +2379,14 @@
             "clones": [
               8,
               1,
-              4,
               5
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              1,
+              2
             ]
           },
           {
@@ -2402,31 +2401,18 @@
       {
         "enemies": [
           {
-            "enemy": 4,
+            "enemy": 2,
             "clones": [
-              6,
-              8
+              10,
+              8,
+              7
             ]
           },
           {
             "enemy": 3,
             "clones": [
-              6
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              10,
-              6
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              22,
-              18,
-              50
+              6,
+              9
             ]
           },
           {
@@ -2434,21 +2420,13 @@
             "clones": [
               1
             ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 2,
-            "clones": [
-              7
-            ]
           },
           {
-            "enemy": 3,
+            "enemy": 5,
             "clones": [
-              9
+              50,
+              21,
+              18
             ]
           },
           {
@@ -2456,17 +2434,17 @@
             "clones": [
               9
             ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              1
-            ]
           }
         ]
       },
       {
         "enemies": [
+          {
+            "enemy": 7,
+            "clones": [
+              1
+            ]
+          },
           {
             "enemy": 23,
             "clones": [
@@ -2477,6 +2455,12 @@
       },
       {
         "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              22
+            ]
+          },
           {
             "enemy": 11,
             "clones": [
@@ -2506,15 +2490,15 @@
             ]
           },
           {
-            "enemy": 10,
-            "clones": [
-              1
-            ]
-          },
-          {
             "enemy": 12,
             "clones": [
               4
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              1
             ]
           },
           {
@@ -2544,17 +2528,17 @@
       {
         "enemies": [
           {
-            "enemy": 10,
-            "clones": [
-              5,
-              4
-            ]
-          },
-          {
             "enemy": 12,
             "clones": [
               10,
               3
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              5,
+              4
             ]
           },
           {
@@ -2568,17 +2552,17 @@
       {
         "enemies": [
           {
-            "enemy": 10,
-            "clones": [
-              3,
-              6
-            ]
-          },
-          {
             "enemy": 12,
             "clones": [
               2,
               1
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              3,
+              6
             ]
           },
           {
@@ -2600,40 +2584,30 @@
           {
             "enemy": 22,
             "clones": [
-              3,
-              1
+              3
             ]
           }
         ]
       },
       {
         "enemies": [
-          {
-            "enemy": 8,
-            "clones": [
-              22
-            ]
-          },
           {
             "enemy": 22,
             "clones": [
-              2
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
-              6
+              2,
+              1
             ]
           },
           {
             "enemy": 10,
             "clones": [
               7
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              6
             ]
           }
         ]
@@ -2645,27 +2619,13 @@
             "clones": [
               1,
               2,
+              4,
               3,
               9,
-              4,
+              10,
               5,
-              10
-            ]
-          },
-          {
-            "enemy": 17,
-            "clones": [
-              4,
-              5,
-              6,
-              3,
-              15,
-              18,
-              23,
-              14,
-              22,
-              1,
-              2
+              7,
+              8
             ]
           },
           {
@@ -2673,6 +2633,23 @@
             "clones": [
               1,
               2
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              6,
+              4,
+              13,
+              12,
+              8,
+              19,
+              16,
+              20,
+              7,
+              1,
+              5,
+              10
             ]
           },
           {
@@ -2686,30 +2663,12 @@
             "clones": [
               9
             ]
-          }
-        ]
-      },
-      {
-        "enemies": [
+          },
           {
             "enemy": 19,
             "clones": [
               1
             ]
-          },
-          {
-            "enemy": 16,
-            "clones": [
-              8,
-              7
-            ]
-          },
-          {
-            "enemy": 17,
-            "clones": [
-              11,
-              21
-            ]
           }
         ]
       },
@@ -2718,26 +2677,17 @@
           {
             "enemy": 17,
             "clones": [
-              20
+              14,
+              22,
+              15,
+              23,
+              18
             ]
           }
         ]
       },
       {
         "enemies": [
-          {
-            "enemy": 17,
-            "clones": [
-              10,
-              8,
-              19,
-              16,
-              9,
-              7,
-              12,
-              13
-            ]
-          },
           {
             "enemy": 20,
             "clones": [
@@ -2749,12 +2699,20 @@
             "clones": [
               1
             ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              9,
+              11,
+              21
+            ]
           }
         ]
       }
     ],
-    "enemyForces": 551,
-    "filled": 4
+    "enemyForces": 552,
+    "filled": 3
   },
   {
     "id": "rio-24324410",
@@ -2763,7 +2721,7 @@
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 1300,
+    "rank": 1303,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -3201,7 +3159,7 @@
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 3304,
+    "rank": 3308,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
@@ -3263,7 +3221,7 @@
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 15346,
+    "rank": 15354,
     "region": "world",
     "bracket": "mid",
     "tier": "slow",
@@ -3713,66 +3671,458 @@
     "enemyForces": 549
   },
   {
-    "id": "rio-16003044",
+    "id": "rio-23496370",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/16003044-19-ruby-life-pools",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/23496370-19-ruby-life-pools",
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 8323,
-    "region": "eu",
+    "rank": 3702,
+    "region": "us",
     "bracket": "mid",
     "tier": "fast",
     "keyLevel": 19,
-    "clearSeconds": 1353,
-    "clearMs": 1352525,
-    "completedAt": "2026-09-26T20:07:51.000Z",
+    "clearSeconds": 1329,
+    "clearMs": 1329097,
+    "completedAt": "2026-10-28T12:12:37.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Jonewrld",
-        "realm": "ravencrest",
-        "realmRegion": "eu",
-        "class": "Rogue",
-        "spec": "Assassination",
-        "role": "dps"
-      },
-      {
-        "name": "Olssonx",
-        "realm": "ravencrest",
-        "realmRegion": "eu",
-        "class": "Shaman",
-        "spec": "Restoration",
-        "role": "healer"
-      },
-      {
-        "name": "Flypside",
-        "realm": "zuljin",
-        "realmRegion": "eu",
-        "class": "Warrior",
-        "spec": "Arms",
-        "role": "dps"
-      },
-      {
-        "name": "Ashkek",
-        "realm": "twisting-nether",
-        "realmRegion": "eu",
-        "class": "Druid",
-        "spec": "Feral",
-        "role": "dps"
-      },
-      {
-        "name": "Qldurtms",
-        "realm": "kazzak",
-        "realmRegion": "eu",
+        "name": "Yoriichí",
+        "realm": "area-52",
+        "realmRegion": "us",
         "class": "Death Knight",
         "spec": "Blood",
         "role": "tank"
+      },
+      {
+        "name": "Pakuge",
+        "realm": "frostmourne",
+        "realmRegion": "us",
+        "class": "Rogue",
+        "spec": "Subtlety",
+        "role": "dps"
+      },
+      {
+        "name": "Tastemaker",
+        "realm": "dalaran",
+        "realmRegion": "us",
+        "class": "Paladin",
+        "spec": "Retribution",
+        "role": "dps"
+      },
+      {
+        "name": "Thornagan",
+        "realm": "area-52",
+        "realmRegion": "us",
+        "class": "Paladin",
+        "spec": "Holy",
+        "role": "healer"
+      },
+      {
+        "name": "Ebïd",
+        "realm": "thrall",
+        "realmRegion": "us",
+        "class": "Mage",
+        "spec": "Arcane",
+        "role": "dps"
       }
     ],
     "enemyForcesRequired": 551,
-    "routeKey": "u4d4kQX",
-    "keystoneUrl": "https://keystone.guru/route/ruby-life-pools/u4d4kQX"
+    "routeKey": "VeHqL0v",
+    "keystoneUrl": "https://keystone.guru/route/ruby-life-pools/VeHqL0v",
+    "wclReport": "BMrDTcn23qxZjQ8G",
+    "wclFight": 1,
+    "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 1,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              9,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              8,
+              1,
+              5
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              4,
+              10
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              4,
+              6
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              51,
+              52,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 5,
+            "clones": [
+              49,
+              50,
+              18
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              9
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 4,
+            "clones": [
+              8
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              6,
+              7
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              9
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              22
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              7,
+              10
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              6,
+              9
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 10,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              3
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              8
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              10,
+              3
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              5,
+              4
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              1,
+              2
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              3,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 15,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 22,
+            "clones": [
+              3,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 22,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 16,
+            "clones": [
+              1,
+              2,
+              3,
+              10,
+              4,
+              9
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              3,
+              4,
+              5,
+              6,
+              1,
+              2
+            ]
+          },
+          {
+            "enemy": 18,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 16,
+            "clones": [
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              9
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              15,
+              16,
+              14,
+              20,
+              21,
+              11,
+              19
+            ]
+          },
+          {
+            "enemy": 18,
+            "clones": [
+              2
+            ]
+          },
+          {
+            "enemy": 19,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 20,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 21,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              12,
+              18,
+              13,
+              7,
+              22,
+              23,
+              10,
+              9,
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "enemyForces": 556,
+    "filled": 7
   },
   {
     "id": "rio-25174963",
@@ -3781,7 +4131,7 @@
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 12498,
+    "rank": 12499,
     "region": "eu",
     "bracket": "mid",
     "tier": "slow",
@@ -4224,7 +4574,7 @@
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 16645,
+    "rank": 16646,
     "region": "eu",
     "bracket": "mid",
     "tier": "fast",
@@ -4683,7 +5033,7 @@
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 17050,
+    "rank": 17051,
     "region": "eu",
     "bracket": "mid",
     "tier": "slow",
@@ -5140,7 +5490,7 @@
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 7732,
+    "rank": 7733,
     "region": "kr",
     "bracket": "low",
     "tier": "fast",
@@ -5593,7 +5943,7 @@
     "challengeModeId": 399,
     "dungeonEnglishName": "Ruby Life Pools",
     "mdtDungeonIdx": 42,
-    "rank": 8975,
+    "rank": 8978,
     "region": "tw",
     "bracket": "low",
     "tier": "slow",

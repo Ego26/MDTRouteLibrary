@@ -7,6 +7,8 @@
      automatically at release time by tools/changelog.mjs - do not list them
      here. This section is emptied with every release. -->
 
+## 2026.12.04.2
+
 - Updated for World of Warcraft 12.1.7.
 - Community routes that no longer reach 100% enemy forces are no longer
   listed either, the same as Top Routes already are. They had full forces

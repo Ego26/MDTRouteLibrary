@@ -6,7 +6,7 @@ R:SetManifest({
     build = "2026-12-04",
     season = "Midnight Season 2",
     mdtVersion = "6.3.35",
-    routeCount = 75,
+    routeCount = 69,
     dungeonCount = 8,
     sources = {
         "community",
