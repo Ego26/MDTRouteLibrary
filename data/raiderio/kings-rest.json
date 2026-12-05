@@ -855,7 +855,7 @@
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 89,
+    "rank": 92,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -1271,7 +1271,7 @@
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 90,
+    "rank": 93,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -1681,7 +1681,7 @@
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 721,
+    "rank": 744,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
@@ -2109,7 +2109,7 @@
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 726,
+    "rank": 749,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
@@ -2533,13 +2533,414 @@
     "enemyForces": 636
   },
   {
+    "id": "rio-21347946",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/21347946-22-kings-rest",
+    "challengeModeId": 249,
+    "dungeonEnglishName": "King's Rest",
+    "mdtDungeonIdx": 17,
+    "rank": 1420,
+    "region": "world",
+    "bracket": "high",
+    "tier": "fast",
+    "keyLevel": 22,
+    "clearSeconds": 1755,
+    "clearMs": 1755216,
+    "completedAt": "2026-10-18T10:44:40.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "Xhanon",
+        "realm": "kazzak",
+        "realmRegion": "eu",
+        "class": "Shaman",
+        "spec": "Restoration",
+        "role": "healer"
+      },
+      {
+        "name": "Monksea",
+        "realm": "ravencrest",
+        "realmRegion": "eu",
+        "class": "Monk",
+        "spec": "Brewmaster",
+        "role": "tank"
+      },
+      {
+        "name": "Farover",
+        "realm": "ravencrest",
+        "realmRegion": "eu",
+        "class": "Warrior",
+        "spec": "Arms",
+        "role": "dps"
+      },
+      {
+        "name": "Tomelvis",
+        "realm": "draenor",
+        "realmRegion": "eu",
+        "class": "Rogue",
+        "spec": "Outlaw",
+        "role": "dps"
+      },
+      {
+        "name": "Murtaz",
+        "realm": "kazzak",
+        "realmRegion": "eu",
+        "class": "Druid",
+        "spec": "Feral",
+        "role": "dps"
+      }
+    ],
+    "enemyForcesRequired": 608,
+    "routeKey": "gRYAGTi",
+    "keystoneUrl": "https://keystone.guru/route/kings-rest/gRYAGTi",
+    "wclReport": "k9WvH2KPVT6m18Ry",
+    "wclFight": 4,
+    "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 1,
+            "clones": [
+              2,
+              4,
+              3
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              9,
+              12,
+              11,
+              10,
+              14
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              8,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 3,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              6,
+              1,
+              4,
+              5
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 6,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 38,
+            "clones": [
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 9,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              3,
+              4,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 14,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 13,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 26,
+            "clones": [
+              6,
+              7,
+              5,
+              3,
+              4,
+              2,
+              1,
+              8,
+              9,
+              12,
+              11,
+              14,
+              15,
+              17,
+              16,
+              13,
+              10
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              1,
+              2
+            ]
+          },
+          {
+            "enemy": 37,
+            "clones": [
+              1,
+              2,
+              4,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 18,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 21,
+            "clones": [
+              6,
+              2
+            ]
+          },
+          {
+            "enemy": 19,
+            "clones": [
+              3
+            ]
+          },
+          {
+            "enemy": 22,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 23,
+            "clones": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 20,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 23,
+            "clones": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 29,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 28,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 27,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 34,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 35,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 36,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 20,
+            "clones": [
+              2,
+              4
+            ]
+          },
+          {
+            "enemy": 33,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 24,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 32,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 31,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 25,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "enemyForces": 586
+  },
+  {
     "id": "rio-17623896",
     "source": "raider.io",
     "url": "https://raider.io/mythic-plus-runs/season-mn-2/17623896-22-kings-rest",
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 3456,
+    "rank": 3520,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
@@ -2601,7 +3002,7 @@
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 3469,
+    "rank": 3533,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
@@ -2657,131 +3058,141 @@
     "keystoneUrl": "https://keystone.guru/route/kings-rest/vXsXHBi"
   },
   {
-    "id": "rio-22126026",
+    "id": "rio-22495879",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/22126026-20-kings-rest",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/22495879-20-kings-rest",
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 15250,
+    "rank": 15364,
     "region": "world",
     "bracket": "mid",
     "tier": "fast",
     "keyLevel": 20,
-    "clearSeconds": 1634,
-    "clearMs": 1633989,
-    "completedAt": "2026-10-22T04:39:13.000Z",
+    "clearSeconds": 1589,
+    "clearMs": 1588667,
+    "completedAt": "2026-10-23T20:33:37.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Onefityone",
-        "realm": "illidan",
-        "realmRegion": "us",
-        "class": "Warrior",
-        "spec": "Arms",
+        "name": "Chippydh",
+        "realm": "sylvanas",
+        "realmRegion": "eu",
+        "class": "Demon Hunter",
+        "spec": "Devourer",
         "role": "dps"
       },
       {
-        "name": "AnonD8F4CAD",
-        "realm": "anonymous",
-        "realmRegion": "us",
-        "class": "Paladin",
-        "spec": "Holy",
-        "role": "healer"
-      },
-      {
-        "name": "Tomski",
-        "realm": "stormrage",
-        "realmRegion": "us",
+        "name": "Littlebee",
+        "realm": "sylvanas",
+        "realmRegion": "eu",
         "class": "Druid",
         "spec": "Guardian",
         "role": "tank"
       },
       {
-        "name": "Flexmagussy",
-        "realm": "area-52",
-        "realmRegion": "us",
-        "class": "Mage",
-        "spec": "Arcane",
+        "name": "Sâdface",
+        "realm": "sanguino",
+        "realmRegion": "eu",
+        "class": "Shaman",
+        "spec": "Restoration",
+        "role": "healer"
+      },
+      {
+        "name": "Versa",
+        "realm": "ravencrest",
+        "realmRegion": "eu",
+        "class": "Rogue",
+        "spec": "Subtlety",
         "role": "dps"
       },
       {
-        "name": "Senxd",
-        "realm": "area-52",
-        "realmRegion": "us",
-        "class": "Rogue",
-        "spec": "Subtlety",
+        "name": "Dreass",
+        "realm": "blackmoore",
+        "realmRegion": "eu",
+        "class": "Warrior",
+        "spec": "Arms",
         "role": "dps"
       }
     ],
     "enemyForcesRequired": 608,
-    "routeKey": "F0IalIP",
-    "keystoneUrl": "https://keystone.guru/route/kings-rest/F0IalIP"
+    "routeKey": "GCOf2qg",
+    "keystoneUrl": "https://keystone.guru/route/kings-rest/GCOf2qg"
   },
   {
-    "id": "rio-13209889",
+    "id": "rio-19635092",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/13209889-20-kings-rest",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/19635092-20-kings-rest",
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 15633,
+    "rank": 15774,
     "region": "world",
     "bracket": "mid",
     "tier": "slow",
     "keyLevel": 20,
-    "clearSeconds": 1717,
-    "clearMs": 1717316,
-    "completedAt": "2026-09-17T19:20:30.000Z",
+    "clearSeconds": 1716,
+    "clearMs": 1715664,
+    "completedAt": "2026-10-10T13:23:17.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Happyfulx",
-        "realm": "illidan",
-        "realmRegion": "us",
-        "class": "Mage",
-        "spec": "Arcane",
+        "name": "Валкидру-215100368",
+        "realm": "howling-fjord",
+        "realmRegion": "eu",
+        "class": "Druid",
+        "spec": "Guardian",
+        "role": "tank"
+      },
+      {
+        "name": "Lauupww",
+        "realm": "blackrock",
+        "realmRegion": "eu",
+        "class": "Monk",
+        "spec": "Windwalker",
         "role": "dps"
       },
       {
-        "name": "Messerknecht",
-        "realm": "area-52",
-        "realmRegion": "us",
-        "class": "Rogue",
-        "spec": "Assassination",
+        "name": "Berserkbernd",
+        "realm": "blackmoore",
+        "realmRegion": "eu",
+        "class": "Warrior",
+        "spec": "Arms",
         "role": "dps"
       },
       {
-        "name": "Ellesmére",
-        "realm": "emerald-dream",
-        "realmRegion": "us",
+        "name": "Wédgê",
+        "realm": "thrall",
+        "realmRegion": "eu",
+        "class": "Hunter",
+        "spec": "Beast Mastery",
+        "role": "dps"
+      },
+      {
+        "name": "Чёрнаявдова",
+        "realm": "howling-fjord",
+        "realmRegion": "eu",
         "class": "Paladin",
         "spec": "Holy",
         "role": "healer"
-      },
-      {
-        "name": "Thdlock",
-        "realm": "illidan",
-        "realmRegion": "us",
-        "class": "Warlock",
-        "spec": "Demonology",
-        "role": "dps"
-      },
-      {
-        "name": "Yodadkt",
-        "realm": "area-52",
-        "realmRegion": "us",
-        "class": "Death Knight",
-        "spec": "Blood",
-        "role": "tank"
       }
     ],
     "enemyForcesRequired": 608,
-    "routeKey": "uysGtiw",
-    "keystoneUrl": "https://keystone.guru/route/kings-rest/uysGtiw",
-    "wclReport": "3g1ywA2vaDMF4xWH",
-    "wclFight": 2,
+    "routeKey": "I1X04nw",
+    "keystoneUrl": "https://keystone.guru/route/kings-rest/I1X04nw",
+    "wclReport": "4RX7kgwxZzLYhVtp",
+    "wclFight": 18,
     "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              5
+            ]
+          }
+        ]
+      },
       {
         "enemies": [
           {
@@ -2790,18 +3201,6 @@
               2,
               4,
               3
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              5,
-              7,
-              12,
-              10,
-              14,
-              11,
-              9
             ]
           },
           {
@@ -2814,15 +3213,7 @@
             "enemy": 5,
             "clones": [
               7,
-              8,
-              6,
-              1
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              4
+              8
             ]
           }
         ]
@@ -2830,8 +3221,30 @@
       {
         "enemies": [
           {
+            "enemy": 2,
+            "clones": [
+              11,
+              10,
+              12,
+              14,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 3,
+            "clones": [
+              4
+            ]
+          },
+          {
             "enemy": 5,
             "clones": [
+              6,
+              1,
               4,
               5
             ]
@@ -2855,10 +3268,10 @@
           {
             "enemy": 38,
             "clones": [
-              3,
-              5,
               1,
-              2
+              3,
+              2,
+              4
             ]
           }
         ]
@@ -2866,25 +3279,13 @@
       {
         "enemies": [
           {
-            "enemy": 1,
+            "enemy": 15,
             "clones": [
               1
             ]
           },
           {
-            "enemy": 13,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 11,
+            "enemy": 14,
             "clones": [
               1
             ]
@@ -2910,17 +3311,20 @@
       {
         "enemies": [
           {
-            "enemy": 9,
+            "enemy": 13,
             "clones": [
               1
             ]
           },
           {
-            "enemy": 10,
+            "enemy": 12,
             "clones": [
-              2,
-              3,
-              4,
+              1
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
               1
             ]
           }
@@ -2929,15 +3333,18 @@
       {
         "enemies": [
           {
-            "enemy": 15,
+            "enemy": 9,
             "clones": [
               1
             ]
           },
           {
-            "enemy": 14,
+            "enemy": 10,
             "clones": [
-              1
+              4,
+              3,
+              1,
+              2
             ]
           }
         ]
@@ -2947,22 +3354,22 @@
           {
             "enemy": 26,
             "clones": [
-              7,
               6,
-              4,
-              5,
-              3,
-              1,
-              2,
-              8,
+              7,
               9,
+              2,
+              3,
+              4,
+              1,
+              5,
+              8,
               12,
-              10,
+              13,
+              17,
+              11,
               14,
               15,
-              17,
-              13,
-              11,
+              10,
               16
             ]
           },
@@ -2976,8 +3383,8 @@
           {
             "enemy": 37,
             "clones": [
-              1,
               2,
+              1,
               4,
               3
             ]
@@ -2997,19 +3404,30 @@
       {
         "enemies": [
           {
-            "enemy": 20,
+            "enemy": 21,
             "clones": [
               4,
-              2
+              5
             ]
           },
           {
-            "enemy": 21,
+            "enemy": 19,
             "clones": [
               2,
-              6
+              1
             ]
           },
+          {
+            "enemy": 20,
+            "clones": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
           {
             "enemy": 19,
             "clones": [
@@ -3019,8 +3437,15 @@
           {
             "enemy": 23,
             "clones": [
-              5,
-              6
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 21,
+            "clones": [
+              6,
+              2
             ]
           },
           {
@@ -3034,16 +3459,16 @@
       {
         "enemies": [
           {
-            "enemy": 23,
+            "enemy": 20,
             "clones": [
-              2,
               1
             ]
           },
           {
-            "enemy": 20,
+            "enemy": 23,
             "clones": [
-              1
+              1,
+              2
             ]
           }
         ]
@@ -3051,13 +3476,13 @@
       {
         "enemies": [
           {
-            "enemy": 27,
+            "enemy": 28,
             "clones": [
               1
             ]
           },
           {
-            "enemy": 28,
+            "enemy": 27,
             "clones": [
               1
             ]
@@ -3127,8 +3552,7 @@
         ]
       }
     ],
-    "enemyForces": 608,
-    "filled": 1
+    "enemyForces": 614
   },
   {
     "id": "rio-22691501",
@@ -3137,7 +3561,7 @@
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 8323,
+    "rank": 8387,
     "region": "eu",
     "bracket": "mid",
     "tier": "fast",
@@ -3546,7 +3970,7 @@
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 5680,
+    "rank": 5729,
     "region": "us",
     "bracket": "mid",
     "tier": "slow",
@@ -3608,7 +4032,7 @@
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 7647,
+    "rank": 7700,
     "region": "us",
     "bracket": "mid",
     "tier": "fast",
@@ -3664,66 +4088,459 @@
     "keystoneUrl": "https://keystone.guru/route/kings-rest/3ucwlmU"
   },
   {
-    "id": "rio-10030265",
+    "id": "rio-24309325",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/10030265-18-kings-rest",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/24309325-18-kings-rest",
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 2022,
-    "region": "kr",
+    "rank": 16896,
+    "region": "eu",
     "bracket": "mid",
     "tier": "slow",
     "keyLevel": 18,
-    "clearSeconds": 1848,
-    "clearMs": 1848437,
-    "completedAt": "2026-09-09T14:10:29.000Z",
+    "clearSeconds": 1654,
+    "clearMs": 1654020,
+    "completedAt": "2026-11-02T02:50:53.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "천무으-74182652",
-        "realm": "azshara",
-        "realmRegion": "kr",
-        "class": "Monk",
-        "spec": "Windwalker",
+        "name": "Caddarik",
+        "realm": "hyjal",
+        "realmRegion": "eu",
+        "class": "Warrior",
+        "spec": "Protection",
+        "role": "tank"
+      },
+      {
+        "name": "Dihazdru",
+        "realm": "twisting-nether",
+        "realmRegion": "eu",
+        "class": "Druid",
+        "spec": "Feral",
         "role": "dps"
       },
       {
-        "name": "Shoovak",
-        "realm": "azshara",
-        "realmRegion": "kr",
-        "class": "Shaman",
-        "spec": "Restoration",
+        "name": "Баблмирный",
+        "realm": "gordunni",
+        "realmRegion": "eu",
+        "class": "Paladin",
+        "spec": "Retribution",
+        "role": "dps"
+      },
+      {
+        "name": "Lijiieun",
+        "realm": "archimonde",
+        "realmRegion": "eu",
+        "class": "Priest",
+        "spec": "Discipline",
         "role": "healer"
       },
       {
-        "name": "아무꼬또",
-        "realm": "azshara",
-        "realmRegion": "kr",
-        "class": "Mage",
-        "spec": "Arcane",
+        "name": "Ossujk",
+        "realm": "draenor",
+        "realmRegion": "eu",
+        "class": "Shaman",
+        "spec": "Elemental",
         "role": "dps"
-      },
-      {
-        "name": "초록물꼬기",
-        "realm": "azshara",
-        "realmRegion": "kr",
-        "class": "Warrior",
-        "spec": "Arms",
-        "role": "dps"
-      },
-      {
-        "name": "Selectx",
-        "realm": "azshara",
-        "realmRegion": "kr",
-        "class": "Paladin",
-        "spec": "Protection",
-        "role": "tank"
       }
     ],
     "enemyForcesRequired": 608,
-    "routeKey": "JLtyJZJ",
-    "keystoneUrl": "https://keystone.guru/route/kings-rest/JLtyJZJ"
+    "routeKey": "obik4NO",
+    "keystoneUrl": "https://keystone.guru/route/kings-rest/obik4NO",
+    "wclReport": "FHtxAR7rGNhVd3mq",
+    "wclFight": 7,
+    "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 1,
+            "clones": [
+              3,
+              4
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              11,
+              12,
+              14,
+              9,
+              10
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              8,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 5,
+            "clones": [
+              6,
+              1,
+              4,
+              5
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 6,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 38,
+            "clones": [
+              3,
+              4,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 38,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 13,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 10,
+            "clones": [
+              1,
+              3,
+              2,
+              4
+            ]
+          },
+          {
+            "enemy": 9,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 14,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 16,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 26,
+            "clones": [
+              7,
+              6,
+              3,
+              5,
+              2,
+              1,
+              4,
+              9,
+              8
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 37,
+            "clones": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 26,
+            "clones": [
+              11,
+              10,
+              12,
+              13,
+              15,
+              16,
+              14,
+              17
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              2
+            ]
+          },
+          {
+            "enemy": 37,
+            "clones": [
+              4,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 18,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 21,
+            "clones": [
+              5,
+              4
+            ]
+          },
+          {
+            "enemy": 19,
+            "clones": [
+              2,
+              1
+            ]
+          },
+          {
+            "enemy": 20,
+            "clones": [
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 19,
+            "clones": [
+              3
+            ]
+          },
+          {
+            "enemy": 21,
+            "clones": [
+              2,
+              6
+            ]
+          },
+          {
+            "enemy": 23,
+            "clones": [
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 22,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 20,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 23,
+            "clones": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 29,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 28,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 27,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 34,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 35,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 36,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 32,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 24,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 31,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 25,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 33,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "enemyForces": 617,
+    "filled": 1
   },
   {
     "id": "rio-21587160",
@@ -3732,7 +4549,7 @@
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 14874,
+    "rank": 14955,
     "region": "us",
     "bracket": "mid",
     "tier": "fast",
@@ -3794,7 +4611,7 @@
     "challengeModeId": 249,
     "dungeonEnglishName": "King's Rest",
     "mdtDungeonIdx": 17,
-    "rank": 15255,
+    "rank": 15338,
     "region": "us",
     "bracket": "mid",
     "tier": "slow",
