@@ -524,7 +524,7 @@
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 203,
+    "rank": 225,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -974,7 +974,7 @@
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 204,
+    "rank": 226,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -1438,61 +1438,60 @@
         ]
       }
     ],
-    "enemyForces": 684,
-    "filled": 5
+    "enemyForces": 684
   },
   {
-    "id": "rio-27017735",
+    "id": "rio-23924311",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/27017735-22-the-blinding-vale",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/23924311-23-the-blinding-vale",
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 1821,
+    "rank": 1089,
     "region": "world",
     "bracket": "high",
-    "tier": "fast",
-    "keyLevel": 22,
-    "clearSeconds": 1501,
-    "clearMs": 1500951,
-    "completedAt": "2026-12-05T23:12:51.000Z",
+    "tier": "slow",
+    "keyLevel": 23,
+    "clearSeconds": 1755,
+    "clearMs": 1755403,
+    "completedAt": "2026-10-31T03:35:26.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Mandur",
-        "realm": "hyjal",
+        "name": "Daosh",
+        "realm": "nemesis",
         "realmRegion": "eu",
-        "class": "Shaman",
-        "spec": "Elemental",
+        "class": "Monk",
+        "spec": "Brewmaster",
+        "role": "tank"
+      },
+      {
+        "name": "Aleasamna",
+        "realm": "argent-dawn",
+        "realmRegion": "eu",
+        "class": "Druid",
+        "spec": "Feral",
         "role": "dps"
       },
       {
-        "name": "Titiq",
-        "realm": "ysondre",
-        "realmRegion": "eu",
-        "class": "Paladin",
-        "spec": "Holy",
-        "role": "healer"
-      },
-      {
-        "name": "Myzouthx",
-        "realm": "silvermoon",
+        "name": "Yükí",
+        "realm": "ravencrest",
         "realmRegion": "eu",
         "class": "Warrior",
         "spec": "Arms",
         "role": "dps"
       },
       {
-        "name": "Zacdk",
-        "realm": "hyjal",
+        "name": "Sebás",
+        "realm": "grim-batol",
         "realmRegion": "eu",
-        "class": "Death Knight",
-        "spec": "Blood",
-        "role": "tank"
+        "class": "Shaman",
+        "spec": "Restoration",
+        "role": "healer"
       },
       {
-        "name": "Midnajrog",
-        "realm": "twisting-nether",
+        "name": "Buttermuffin",
+        "realm": "tarren-mill",
         "realmRegion": "eu",
         "class": "Rogue",
         "spec": "Subtlety",
@@ -1500,51 +1499,532 @@
       }
     ],
     "enemyForcesRequired": 686,
-    "routeKey": "wx2CTkj",
-    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/wx2CTkj",
-    "wclReport": "jktncBfV8vaqTDXM",
-    "wclFight": 70,
+    "routeKey": "J3JMkln",
+    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/J3JMkln",
+    "wclReport": "dG9bDvAVX67TxRzY",
+    "wclFight": 22,
     "pulls": [
       {
         "enemies": [
           {
             "enemy": 2,
             "clones": [
-              32,
               33,
-              30,
-              31,
               34,
-              85,
-              88,
+              32,
+              31,
+              30,
               89,
-              86,
+              85,
               87,
-              80,
-              78,
-              79,
-              74,
-              75,
-              84,
-              77,
-              76,
-              73,
-              83,
-              81,
+              86,
+              88,
               82,
+              84,
+              81,
               51,
-              50
+              50,
+              83
             ]
           },
           {
             "enemy": 1,
             "clones": [
               12,
-              23,
+              13,
               24,
-              22,
               19,
               18
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              3,
+              4,
+              10,
+              9
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              2
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              9
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 5,
+            "clones": [
+              7
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              65,
+              68,
+              70,
+              64,
+              72,
+              69,
+              66,
+              63,
+              67,
+              71
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              21,
+              20
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              10
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              56,
+              55,
+              45,
+              44,
+              54,
+              42,
+              43,
+              41,
+              49,
+              46,
+              47,
+              48,
+              52,
+              53
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              9,
+              5
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              16,
+              17
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              39,
+              37,
+              38,
+              40,
+              35,
+              36
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              15,
+              14
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 5,
+            "clones": [
+              10
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              25
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              12,
+              11
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              91,
+              93,
+              92,
+              94,
+              90
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              9
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 18,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              4,
+              5
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              10
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              12,
+              11
+            ]
+          },
+          {
+            "enemy": 9,
+            "clones": [
+              33,
+              30,
+              31,
+              39,
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 10,
+            "clones": [
+              11
+            ]
+          },
+          {
+            "enemy": 16,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              3
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              10,
+              12,
+              8,
+              9,
+              14,
+              11,
+              16,
+              13
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              8,
+              9
+            ]
+          },
+          {
+            "enemy": 23,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              5,
+              4,
+              2
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              13,
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              2
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              4,
+              2,
+              3,
+              7,
+              5,
+              6
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              2,
+              3
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              2,
+              4,
+              5,
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 17,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "enemyForces": 690,
+    "filled": 5
+  },
+  {
+    "id": "rio-22711397",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/22711397-23-the-blinding-vale",
+    "challengeModeId": 584,
+    "dungeonEnglishName": "The Blinding Vale",
+    "mdtDungeonIdx": 162,
+    "rank": 1095,
+    "region": "world",
+    "bracket": "high",
+    "tier": "slow",
+    "keyLevel": 23,
+    "clearSeconds": 1756,
+    "clearMs": 1755795,
+    "completedAt": "2026-10-24T17:13:45.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "Catamiaou",
+        "realm": "sylvanas",
+        "realmRegion": "eu",
+        "class": "Druid",
+        "spec": "Guardian",
+        "role": "tank"
+      },
+      {
+        "name": "Cleverfit",
+        "realm": "kazzak",
+        "realmRegion": "eu",
+        "class": "Warrior",
+        "spec": "Arms",
+        "role": "dps"
+      },
+      {
+        "name": "Separated",
+        "realm": "antonidas",
+        "realmRegion": "eu",
+        "class": "Rogue",
+        "spec": "Subtlety",
+        "role": "dps"
+      },
+      {
+        "name": "Chasik",
+        "realm": "tarren-mill",
+        "realmRegion": "eu",
+        "class": "Shaman",
+        "spec": "Elemental",
+        "role": "dps"
+      },
+      {
+        "name": "Isquaregoat",
+        "realm": "ravencrest",
+        "realmRegion": "eu",
+        "class": "Paladin",
+        "spec": "Holy",
+        "role": "healer"
+      }
+    ],
+    "enemyForcesRequired": 686,
+    "routeKey": "mgNzzld",
+    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/mgNzzld",
+    "wclReport": "J2XG1pKWYVZqHNvP",
+    "wclFight": 1,
+    "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              33,
+              32,
+              31,
+              34,
+              30,
+              86,
+              85,
+              88,
+              87,
+              89,
+              83,
+              81,
+              82,
+              50,
+              51,
+              84
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              12,
+              24,
+              18,
+              19
             ]
           },
           {
@@ -1557,21 +2037,19 @@
             "enemy": 3,
             "clones": [
               10,
-              8,
               9
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              11,
-              7
             ]
           },
           {
             "enemy": 5,
             "clones": [
               9
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              7
             ]
           }
         ]
@@ -1594,23 +2072,23 @@
           {
             "enemy": 2,
             "clones": [
-              64,
-              68,
-              69,
-              63,
-              66,
-              70,
-              65,
               71,
               72,
+              68,
+              70,
+              69,
+              64,
+              63,
+              66,
+              65,
               67
             ]
           },
           {
             "enemy": 1,
             "clones": [
-              20,
-              21
+              21,
+              20
             ]
           },
           {
@@ -1626,56 +2104,41 @@
           {
             "enemy": 2,
             "clones": [
-              57,
-              60,
-              59,
-              61,
-              62
+              44,
+              56,
+              55,
+              45,
+              54,
+              42,
+              43,
+              41,
+              48,
+              52,
+              53,
+              49,
+              46,
+              47
             ]
           },
           {
-            "enemy": 5,
-            "clones": [
-              8
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
             "enemy": 6,
             "clones": [
+              9,
               5
             ]
           },
           {
-            "enemy": 2,
+            "enemy": 3,
             "clones": [
-              43,
-              42,
-              41,
-              46,
-              44,
-              47,
-              48,
-              49,
-              45,
-              35,
-              36,
-              39,
-              40,
-              37,
-              38
+              6,
+              5
             ]
           },
           {
             "enemy": 1,
             "clones": [
               16,
-              17,
-              14,
-              15
+              17
             ]
           },
           {
@@ -1683,15 +2146,37 @@
             "clones": [
               3
             ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              40,
+              39,
+              38,
+              37,
+              35,
+              36
+            ]
           },
           {
-            "enemy": 13,
+            "enemy": 1,
+            "clones": [
+              15,
+              14
+            ]
+          },
+          {
+            "enemy": 14,
             "clones": [
               1
             ]
           },
           {
-            "enemy": 14,
+            "enemy": 13,
             "clones": [
               1
             ]
@@ -1707,13 +2192,32 @@
       {
         "enemies": [
           {
+            "enemy": 5,
+            "clones": [
+              10
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              25
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              12,
+              11
+            ]
+          },
+          {
             "enemy": 2,
             "clones": [
-              92,
               91,
+              93,
               90,
-              94,
-              93
+              92,
+              94
             ]
           },
           {
@@ -1723,17 +2227,21 @@
             ]
           },
           {
-            "enemy": 7,
-            "clones": [
-              16
-            ]
-          },
-          {
             "enemy": 8,
             "clones": [
               9
             ]
           },
+          {
+            "enemy": 7,
+            "clones": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
           {
             "enemy": 18,
             "clones": [
@@ -1752,6 +2260,13 @@
             ]
           },
           {
+            "enemy": 8,
+            "clones": [
+              12,
+              11
+            ]
+          },
+          {
             "enemy": 10,
             "clones": [
               11,
@@ -1759,18 +2274,12 @@
             ]
           },
           {
-            "enemy": 8,
-            "clones": [
-              11
-            ]
-          },
-          {
             "enemy": 9,
             "clones": [
               31,
-              33,
+              32,
               30,
-              32
+              33
             ]
           }
         ]
@@ -1784,20 +2293,20 @@
             ]
           },
           {
-            "enemy": 8,
-            "clones": [
-              12
-            ]
-          },
-          {
             "enemy": 9,
             "clones": [
               39,
-              37,
-              35,
-              34,
               38,
+              34,
+              35,
+              37,
               36
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              13
             ]
           }
         ]
@@ -1826,28 +2335,24 @@
             ]
           },
           {
-            "enemy": 1,
+            "enemy": 2,
             "clones": [
+              16,
+              11,
+              14,
               10,
-              8,
-              9
+              13,
+              17,
+              12,
+              9,
+              8
             ]
           },
           {
-            "enemy": 2,
+            "enemy": 1,
             "clones": [
-              12,
               9,
-              8,
-              13,
-              10,
-              11,
-              14,
-              16,
-              17,
-              15,
-              18,
-              19
+              8
             ]
           }
         ]
@@ -1861,29 +2366,25 @@
             ]
           },
           {
-            "enemy": 2,
+            "enemy": 1,
             "clones": [
-              116,
-              114,
-              115,
-              4,
-              7,
               2,
-              5,
+              7,
               3,
-              6
+              4,
+              6,
+              5
             ]
           },
           {
-            "enemy": 1,
+            "enemy": 2,
             "clones": [
-              29,
               7,
-              2,
               4,
               5,
               3,
-              6
+              6,
+              2
             ]
           },
           {
@@ -1912,473 +2413,132 @@
         ]
       }
     ],
-    "enemyForces": 689
+    "enemyForces": 677,
+    "filled": 2
   },
   {
-    "id": "rio-26591475",
+    "id": "rio-21233984",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/26591475-22-the-blinding-vale",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/21233984-22-the-blinding-vale",
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 1822,
+    "rank": 1922,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
     "keyLevel": 22,
-    "clearSeconds": 1501,
-    "clearMs": 1501315,
-    "completedAt": "2026-11-28T00:44:51.000Z",
+    "clearSeconds": 1548,
+    "clearMs": 1547964,
+    "completedAt": "2026-10-17T20:37:31.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Seraphinexd",
-        "realm": "illidan",
-        "realmRegion": "us",
-        "class": "Druid",
-        "spec": "Restoration",
-        "role": "healer"
+        "name": "Khaelt",
+        "realm": "sylvanas",
+        "realmRegion": "eu",
+        "class": "Mage",
+        "spec": "Arcane",
+        "role": "dps"
       },
       {
-        "name": "Uzami",
-        "realm": "hyjal",
-        "realmRegion": "us",
+        "name": "Crimsf",
+        "realm": "draenor",
+        "realmRegion": "eu",
         "class": "Shaman",
         "spec": "Elemental",
         "role": "dps"
       },
       {
-        "name": "Yodafotm",
-        "realm": "illidan",
-        "realmRegion": "us",
+        "name": "Jawapal",
+        "realm": "sylvanas",
+        "realmRegion": "eu",
         "class": "Paladin",
-        "spec": "Protection",
-        "role": "tank"
+        "spec": "Holy",
+        "role": "healer"
       },
       {
-        "name": "Cheeklord",
-        "realm": "area-52",
-        "realmRegion": "us",
+        "name": "Streakdh",
+        "realm": "sylvanas",
+        "realmRegion": "eu",
+        "class": "Demon Hunter",
+        "spec": "Havoc",
+        "role": "dps"
+      },
+      {
+        "name": "Acedk",
+        "realm": "sylvanas",
+        "realmRegion": "eu",
+        "class": "Death Knight",
+        "spec": "Blood",
+        "role": "tank"
+      }
+    ],
+    "enemyForcesRequired": 686,
+    "routeKey": "TMWFo9T",
+    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/TMWFo9T"
+  },
+  {
+    "id": "rio-22264519",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/22264519-22-the-blinding-vale",
+    "challengeModeId": 584,
+    "dungeonEnglishName": "The Blinding Vale",
+    "mdtDungeonIdx": 162,
+    "rank": 4448,
+    "region": "world",
+    "bracket": "high",
+    "tier": "slow",
+    "keyLevel": 22,
+    "clearSeconds": 1743,
+    "clearMs": 1742568,
+    "completedAt": "2026-10-22T19:36:57.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "Turbogronil",
+        "realm": "archimonde",
+        "realmRegion": "eu",
+        "class": "Druid",
+        "spec": "Feral",
+        "role": "dps"
+      },
+      {
+        "name": "Kennywar",
+        "realm": "draenor",
+        "realmRegion": "eu",
         "class": "Warrior",
         "spec": "Arms",
         "role": "dps"
       },
       {
-        "name": "Shadowmastr",
-        "realm": "sargeras",
-        "realmRegion": "us",
+        "name": "Anon12665548",
+        "realm": "anonymous",
+        "realmRegion": "eu",
         "class": "Rogue",
-        "spec": "Assassination",
+        "spec": "Subtlety",
         "role": "dps"
+      },
+      {
+        "name": "Lilbubbatub",
+        "realm": "ravencrest",
+        "realmRegion": "eu",
+        "class": "Shaman",
+        "spec": "Restoration",
+        "role": "healer"
+      },
+      {
+        "name": "Ohhmarkshaft",
+        "realm": "draenor",
+        "realmRegion": "eu",
+        "class": "Death Knight",
+        "spec": "Blood",
+        "role": "tank"
       }
     ],
     "enemyForcesRequired": 686,
-    "routeKey": "XR8yTKe",
-    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/XR8yTKe",
-    "wclReport": "Z3CxgkqWR7fQD89G",
-    "wclFight": 11,
-    "pulls": [
-      {
-        "enemies": [
-          {
-            "enemy": 1,
-            "clones": [
-              12,
-              22,
-              23,
-              24,
-              19,
-              18
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              33,
-              32,
-              31,
-              34,
-              30,
-              85,
-              88,
-              87,
-              89,
-              86,
-              73,
-              80,
-              75,
-              83,
-              77,
-              78,
-              76,
-              79,
-              74,
-              82,
-              84,
-              81,
-              50,
-              51
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              10,
-              9,
-              8
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              11,
-              7
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              9
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 6,
-            "clones": [
-              15
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              7
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 2,
-            "clones": [
-              66,
-              70,
-              67,
-              72,
-              65,
-              69,
-              68,
-              64,
-              63,
-              57,
-              60,
-              59,
-              61,
-              62
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              10
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              7
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              20,
-              21
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              8
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 6,
-            "clones": [
-              5
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              43,
-              44,
-              49,
-              42,
-              41,
-              46,
-              48,
-              47,
-              45,
-              36,
-              35,
-              40,
-              39,
-              37,
-              38
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              16,
-              17,
-              14,
-              15
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              3
-            ]
-          },
-          {
-            "enemy": 13,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 14,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 15,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 2,
-            "clones": [
-              91,
-              90,
-              92,
-              94,
-              93
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              5
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              9
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              16
-            ]
-          },
-          {
-            "enemy": 18,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
-              4,
-              5
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              12,
-              11
-            ]
-          },
-          {
-            "enemy": 10,
-            "clones": [
-              10,
-              11
-            ]
-          },
-          {
-            "enemy": 9,
-            "clones": [
-              33,
-              31,
-              39,
-              32,
-              30,
-              37,
-              34,
-              35,
-              36
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 16,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              13
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
-              3
-            ]
-          },
-          {
-            "enemy": 23,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              4,
-              5,
-              2
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              16,
-              18,
-              15,
-              17,
-              9,
-              12,
-              10,
-              13,
-              11,
-              14,
-              8,
-              19
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              10,
-              8,
-              9
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              116,
-              115,
-              114,
-              2,
-              5,
-              4,
-              6,
-              7,
-              3
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              29,
-              2,
-              4,
-              3,
-              5,
-              6,
-              7
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              2,
-              3
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              2
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 17,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      }
-    ],
-    "enemyForces": 685
+    "routeKey": "icsD4Sw",
+    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/icsD4Sw"
   },
   {
     "id": "rio-23434875",
@@ -2387,7 +2547,7 @@
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 4342,
+    "rank": 4476,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
@@ -2443,530 +2603,13 @@
     "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/WmVBb2r"
   },
   {
-    "id": "rio-25971532",
-    "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/25971532-22-the-blinding-vale",
-    "challengeModeId": 584,
-    "dungeonEnglishName": "The Blinding Vale",
-    "mdtDungeonIdx": 162,
-    "rank": 4350,
-    "region": "world",
-    "bracket": "high",
-    "tier": "slow",
-    "keyLevel": 22,
-    "clearSeconds": 1744,
-    "clearMs": 1743563,
-    "completedAt": "2026-11-18T08:58:08.000Z",
-    "onTime": true,
-    "roster": [
-      {
-        "name": "熊熊給你一吻",
-        "realm": "hellscream",
-        "realmRegion": "tw",
-        "class": "Druid",
-        "spec": "Guardian",
-        "role": "tank"
-      },
-      {
-        "name": "農姬",
-        "realm": "arygos",
-        "realmRegion": "tw",
-        "class": "Paladin",
-        "spec": "Holy",
-        "role": "healer"
-      },
-      {
-        "name": "還我希露菲",
-        "realm": "demon-fall-canyon",
-        "realmRegion": "tw",
-        "class": "Warrior",
-        "spec": "Arms",
-        "role": "dps"
-      },
-      {
-        "name": "我準備好了啦",
-        "realm": "sundown-marsh",
-        "realmRegion": "tw",
-        "class": "Monk",
-        "spec": "Windwalker",
-        "role": "dps"
-      },
-      {
-        "name": "薩神-310056377",
-        "realm": "dragonmaw",
-        "realmRegion": "tw",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "role": "dps"
-      }
-    ],
-    "enemyForcesRequired": 686,
-    "routeKey": "F2dWMDZ",
-    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/F2dWMDZ",
-    "wclReport": "1hgtCpNrdYVyWvbK",
-    "wclFight": 47,
-    "pulls": [
-      {
-        "enemies": [
-          {
-            "enemy": 3,
-            "clones": [
-              3,
-              4,
-              10,
-              9
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              13,
-              24,
-              19,
-              18
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              86,
-              87,
-              88,
-              89,
-              85,
-              82,
-              81,
-              84,
-              51,
-              50,
-              83
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              9
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              7
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 6,
-            "clones": [
-              15,
-              10
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              7
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              66,
-              67,
-              65,
-              68,
-              63,
-              64
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              21,
-              20
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              7
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 2,
-            "clones": [
-              57,
-              71,
-              72,
-              69,
-              70,
-              53,
-              56,
-              54,
-              44,
-              52,
-              55,
-              41,
-              43,
-              42
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              6,
-              5
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              9,
-              5
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              16
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              3
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 2,
-            "clones": [
-              36,
-              35,
-              39,
-              37,
-              38,
-              40
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              14,
-              15
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 2,
-            "clones": [
-              46,
-              45,
-              47,
-              49,
-              48
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              17
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 15,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 13,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 14,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 5,
-            "clones": [
-              10
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              25
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              11,
-              12
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              90,
-              93,
-              91,
-              92,
-              94
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              9
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              16
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              5
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 18,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
-              4,
-              5
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              10,
-              12
-            ]
-          },
-          {
-            "enemy": 9,
-            "clones": [
-              20,
-              19,
-              22,
-              18,
-              21
-            ]
-          },
-          {
-            "enemy": 10,
-            "clones": [
-              9
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              17
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 10,
-            "clones": [
-              11
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              11
-            ]
-          },
-          {
-            "enemy": 9,
-            "clones": [
-              33,
-              32,
-              31,
-              39,
-              30
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 16,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 23,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              13,
-              14
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              5,
-              2,
-              4
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              9,
-              8,
-              10,
-              11,
-              13,
-              12,
-              14
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              9,
-              8
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              116,
-              114,
-              115,
-              7,
-              5,
-              3,
-              4,
-              6,
-              2
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              29,
-              3,
-              4,
-              6,
-              5,
-              2,
-              7
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              2,
-              3
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              2
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 17,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      }
-    ],
-    "enemyForces": 683
-  },
-  {
     "id": "rio-23732113",
     "source": "raider.io",
     "url": "https://raider.io/mythic-plus-runs/season-mn-2/23732113-21-the-blinding-vale",
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 6827,
+    "rank": 7003,
     "region": "world",
     "bracket": "mid",
     "tier": "fast",
@@ -3444,7 +3087,7 @@
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 12138,
+    "rank": 12372,
     "region": "world",
     "bracket": "mid",
     "tier": "slow",
@@ -3940,8 +3583,7 @@
         ]
       }
     ],
-    "enemyForces": 661,
-    "filled": 5
+    "enemyForces": 661
   },
   {
     "id": "rio-19061126",
@@ -3950,7 +3592,7 @@
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 17447,
+    "rank": 17730,
     "region": "world",
     "bracket": "mid",
     "tier": "fast",
@@ -4006,66 +3648,66 @@
     "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/Fl2S1Mb"
   },
   {
-    "id": "rio-14646987",
+    "id": "rio-13792009",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/14646987-20-the-blinding-vale",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/13792009-20-the-blinding-vale",
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 17864,
+    "rank": 18125,
     "region": "world",
     "bracket": "mid",
     "tier": "slow",
     "keyLevel": 20,
-    "clearSeconds": 1541,
-    "clearMs": 1540600,
-    "completedAt": "2026-09-22T13:16:37.000Z",
+    "clearSeconds": 1538,
+    "clearMs": 1538463,
+    "completedAt": "2026-09-19T17:03:59.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "双马尾张俊杰",
-        "realm": "deathwing",
-        "realmRegion": "cn",
-        "class": "Monk",
-        "spec": "Mistweaver",
-        "role": "healer"
+        "name": "Âra",
+        "realm": "blackhand",
+        "realmRegion": "eu",
+        "class": "Paladin",
+        "spec": "Retribution",
+        "role": "dps"
       },
       {
-        "name": "Pikazdk",
-        "realm": "rhonin",
-        "realmRegion": "cn",
-        "class": "Death Knight",
-        "spec": "Blood",
+        "name": "Pjdruid",
+        "realm": "blackmoore",
+        "realmRegion": "eu",
+        "class": "Druid",
+        "spec": "Guardian",
         "role": "tank"
       },
       {
-        "name": "小咕饱饱",
-        "realm": "echo-ridge",
-        "realmRegion": "cn",
+        "name": "Zeross",
+        "realm": "kazzak",
+        "realmRegion": "eu",
+        "class": "Rogue",
+        "spec": "Assassination",
+        "role": "dps"
+      },
+      {
+        "name": "Driptinus",
+        "realm": "argent-dawn",
+        "realmRegion": "eu",
+        "class": "Shaman",
+        "spec": "Restoration",
+        "role": "healer"
+      },
+      {
+        "name": "Doxorsw",
+        "realm": "twisting-nether",
+        "realmRegion": "eu",
         "class": "Warrior",
         "spec": "Arms",
-        "role": "dps"
-      },
-      {
-        "name": "葵袋",
-        "realm": "scarlet-crusade",
-        "realmRegion": "cn",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "role": "dps"
-      },
-      {
-        "name": "喵坚强",
-        "realm": "blanchard",
-        "realmRegion": "cn",
-        "class": "Mage",
-        "spec": "Arcane",
         "role": "dps"
       }
     ],
     "enemyForcesRequired": 686,
-    "routeKey": "lCHImFO",
-    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/lCHImFO"
+    "routeKey": "JylT0Ac",
+    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/JylT0Ac"
   },
   {
     "id": "rio-24290124",
@@ -4074,7 +3716,7 @@
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 3883,
+    "rank": 3947,
     "region": "us",
     "bracket": "mid",
     "tier": "fast",
@@ -4540,771 +4182,164 @@
         ]
       }
     ],
-    "enemyForces": 680,
-    "filled": 2
+    "enemyForces": 680
   },
   {
-    "id": "rio-14098337",
+    "id": "rio-13886895",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/14098337-19-the-blinding-vale",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/13886895-19-the-blinding-vale",
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 12584,
-    "region": "eu",
+    "rank": 5904,
+    "region": "us",
     "bracket": "mid",
     "tier": "slow",
     "keyLevel": 19,
-    "clearSeconds": 1701,
-    "clearMs": 1701225,
-    "completedAt": "2026-09-20T15:36:32.000Z",
+    "clearSeconds": 1706,
+    "clearMs": 1706107,
+    "completedAt": "2026-09-19T22:33:01.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Bloomi",
-        "realm": "antonidas",
-        "realmRegion": "eu",
-        "class": "Druid",
-        "spec": "Guardian",
+        "name": "Arachel",
+        "realm": "sargeras",
+        "realmRegion": "us",
+        "class": "Paladin",
+        "spec": "Holy",
+        "role": "healer"
+      },
+      {
+        "name": "Wrahdub",
+        "realm": "area-52",
+        "realmRegion": "us",
+        "class": "Warrior",
+        "spec": "Arms",
+        "role": "dps"
+      },
+      {
+        "name": "Neddpally",
+        "realm": "stormrage",
+        "realmRegion": "us",
+        "class": "Paladin",
+        "spec": "Protection",
         "role": "tank"
       },
       {
-        "name": "Zeyô",
-        "realm": "hyjal",
+        "name": "Yeetodepleto",
+        "realm": "sargeras",
+        "realmRegion": "us",
+        "class": "Rogue",
+        "spec": "Assassination",
+        "role": "dps"
+      },
+      {
+        "name": "Tootèr",
+        "realm": "thrall",
+        "realmRegion": "us",
+        "class": "Hunter",
+        "spec": "Beast Mastery",
+        "role": "dps"
+      }
+    ],
+    "enemyForcesRequired": 686,
+    "routeKey": "Z84eBVi",
+    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/Z84eBVi"
+  },
+  {
+    "id": "rio-23417067",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/23417067-18-the-blinding-vale",
+    "challengeModeId": 584,
+    "dungeonEnglishName": "The Blinding Vale",
+    "mdtDungeonIdx": 162,
+    "rank": 16698,
+    "region": "eu",
+    "bracket": "mid",
+    "tier": "fast",
+    "keyLevel": 18,
+    "clearSeconds": 1392,
+    "clearMs": 1391941,
+    "completedAt": "2026-10-27T21:27:01.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "Elokazero",
+        "realm": "norgannon",
+        "realmRegion": "eu",
+        "class": "Rogue",
+        "spec": "Subtlety",
+        "role": "dps"
+      },
+      {
+        "name": "Salmonsb",
+        "realm": "norgannon",
+        "realmRegion": "eu",
+        "class": "Paladin",
+        "spec": "Protection",
+        "role": "tank"
+      },
+      {
+        "name": "Hotpotman",
+        "realm": "norgannon",
         "realmRegion": "eu",
         "class": "Shaman",
         "spec": "Restoration",
         "role": "healer"
       },
       {
-        "name": "Arbyzèr",
-        "realm": "silvermoon",
-        "realmRegion": "eu",
-        "class": "Warrior",
-        "spec": "Arms",
-        "role": "dps"
-      },
-      {
-        "name": "Skywarnes",
+        "name": "Shououo",
         "realm": "twisting-nether",
         "realmRegion": "eu",
-        "class": "Monk",
-        "spec": "Windwalker",
-        "role": "dps"
-      },
-      {
-        "name": "Caelumh",
-        "realm": "tarren-mill",
-        "realmRegion": "eu",
-        "class": "Hunter",
-        "spec": "Survival",
-        "role": "dps"
-      }
-    ],
-    "enemyForcesRequired": 686,
-    "routeKey": "qHnGw2F",
-    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/qHnGw2F"
-  },
-  {
-    "id": "rio-14365040",
-    "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/14365040-18-the-blinding-vale",
-    "challengeModeId": 584,
-    "dungeonEnglishName": "The Blinding Vale",
-    "mdtDungeonIdx": 162,
-    "rank": 1707,
-    "region": "kr",
-    "bracket": "mid",
-    "tier": "fast",
-    "keyLevel": 18,
-    "clearSeconds": 1463,
-    "clearMs": 1462667,
-    "completedAt": "2026-09-21T13:12:37.000Z",
-    "onTime": true,
-    "roster": [
-      {
-        "name": "Ditten",
-        "realm": "azshara",
-        "realmRegion": "kr",
-        "class": "Death Knight",
-        "spec": "Blood",
-        "role": "tank"
-      },
-      {
-        "name": "안개상자",
-        "realm": "azshara",
-        "realmRegion": "kr",
-        "class": "Monk",
-        "spec": "Mistweaver",
-        "role": "healer"
-      },
-      {
-        "name": "멋있는투구",
-        "realm": "azshara",
-        "realmRegion": "kr",
-        "class": "Mage",
-        "spec": "Arcane",
-        "role": "dps"
-      },
-      {
-        "name": "Gugush",
-        "realm": "azshara",
-        "realmRegion": "kr",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "role": "dps"
-      },
-      {
-        "name": "우주흑인",
-        "realm": "azshara",
-        "realmRegion": "kr",
-        "class": "Warlock",
-        "spec": "Demonology",
-        "role": "dps"
-      }
-    ],
-    "enemyForcesRequired": 686,
-    "routeKey": "QdruHDM",
-    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/QdruHDM"
-  },
-  {
-    "id": "rio-24131802",
-    "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/24131802-18-the-blinding-vale",
-    "challengeModeId": 584,
-    "dungeonEnglishName": "The Blinding Vale",
-    "mdtDungeonIdx": 162,
-    "rank": 1664,
-    "region": "tw",
-    "bracket": "mid",
-    "tier": "slow",
-    "keyLevel": 18,
-    "clearSeconds": 1688,
-    "clearMs": 1688102,
-    "completedAt": "2026-11-01T05:53:45.000Z",
-    "onTime": true,
-    "roster": [
-      {
-        "name": "原子筆斷水",
-        "realm": "shadowmoon",
-        "realmRegion": "tw",
-        "class": "Mage",
-        "spec": "Arcane",
-        "role": "dps"
-      },
-      {
-        "name": "猛猛魚",
-        "realm": "shadowmoon",
-        "realmRegion": "tw",
-        "class": "Warrior",
-        "spec": "Protection",
-        "role": "tank"
-      },
-      {
-        "name": "辤藻",
-        "realm": "shadowmoon",
-        "realmRegion": "tw",
-        "class": "Paladin",
-        "spec": "Retribution",
-        "role": "dps"
-      },
-      {
-        "name": "紅茶雪妮",
-        "realm": "queldorei",
-        "realmRegion": "tw",
-        "class": "Priest",
-        "spec": "Holy",
-        "role": "healer"
-      },
-      {
-        "name": "咆咪咩",
-        "realm": "frostmane",
-        "realmRegion": "tw",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "role": "dps"
-      }
-    ],
-    "enemyForcesRequired": 686,
-    "routeKey": "1tJU0kB",
-    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/1tJU0kB",
-    "wclReport": "xVALN7ZDfCYKjBF9",
-    "wclFight": 10,
-    "pulls": [
-      {
-        "enemies": [
-          {
-            "enemy": 1,
-            "clones": [
-              11,
-              13,
-              12
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              29,
-              28,
-              27,
-              32,
-              30,
-              31,
-              33,
-              34
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              4
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              3,
-              4
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 2,
-            "clones": [
-              85,
-              87,
-              86,
-              89,
-              88,
-              82,
-              84,
-              83,
-              50,
-              51
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              10,
-              9
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              24,
-              18,
-              19
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              9
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              7
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 5,
-            "clones": [
-              7
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              15,
-              10
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              7
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              63,
-              68,
-              65,
-              66,
-              71,
-              69,
-              67,
-              70,
-              64,
-              72
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              21,
-              20
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 6,
-            "clones": [
-              9
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              56,
-              54,
-              44,
-              55,
-              45,
-              52,
-              53
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              5,
-              6
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 2,
-            "clones": [
-              42,
-              43,
-              41,
-              46,
-              49,
-              48,
-              47
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              16,
-              17
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              5
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 4,
-            "clones": [
-              3
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              38,
-              37,
-              39,
-              40,
-              35,
-              36
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              15,
-              14
-            ]
-          },
-          {
-            "enemy": 13,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 14,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 15,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 5,
-            "clones": [
-              10
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              25
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              12,
-              11
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              91,
-              92,
-              93,
-              94,
-              90
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              16
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              5
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              9
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 18,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 7,
-            "clones": [
-              17
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              10
-            ]
-          },
-          {
-            "enemy": 9,
-            "clones": [
-              19,
-              22,
-              20,
-              21,
-              18
-            ]
-          },
-          {
-            "enemy": 10,
-            "clones": [
-              9
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              4
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 8,
-            "clones": [
-              12,
-              11
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              5
-            ]
-          },
-          {
-            "enemy": 10,
-            "clones": [
-              11,
-              10
-            ]
-          },
-          {
-            "enemy": 9,
-            "clones": [
-              39,
-              31,
-              30,
-              32,
-              33
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 16,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 23,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              14,
-              13
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              5,
-              4
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              17
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              10
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 1,
-            "clones": [
-              9,
-              8
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              13,
-              10,
-              14,
-              8,
-              11,
-              12,
-              9
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              14,
-              13
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              16,
-              2
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              7
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 17,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              2
-            ]
-          }
-        ]
-      }
-    ],
-    "enemyForces": 692,
-    "filled": 3
-  },
-  {
-    "id": "rio-23391742",
-    "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/23391742-17-the-blinding-vale",
-    "challengeModeId": 584,
-    "dungeonEnglishName": "The Blinding Vale",
-    "mdtDungeonIdx": 162,
-    "rank": 14794,
-    "region": "us",
-    "bracket": "mid",
-    "tier": "fast",
-    "keyLevel": 17,
-    "clearSeconds": 1320,
-    "clearMs": 1319727,
-    "completedAt": "2026-10-27T18:15:22.000Z",
-    "onTime": true,
-    "roster": [
-      {
-        "name": "Aryabhatta",
-        "realm": "shuhalo",
-        "realmRegion": "us",
         "class": "Hunter",
         "spec": "Beast Mastery",
         "role": "dps"
       },
       {
-        "name": "Magihorro",
-        "realm": "frostmourne",
-        "realmRegion": "us",
-        "class": "Mage",
-        "spec": "Arcane",
+        "name": "Casualzen",
+        "realm": "stormscale",
+        "realmRegion": "eu",
+        "class": "Monk",
+        "spec": "Windwalker",
         "role": "dps"
-      },
-      {
-        "name": "Aident",
-        "realm": "area-52",
-        "realmRegion": "us",
-        "class": "Death Knight",
-        "spec": "Blood",
-        "role": "tank"
-      },
-      {
-        "name": "Losershammy",
-        "realm": "stormrage",
-        "realmRegion": "us",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "role": "dps"
-      },
-      {
-        "name": "Fouraf",
-        "realm": "frostmourne",
-        "realmRegion": "us",
-        "class": "Paladin",
-        "spec": "Holy",
-        "role": "healer"
       }
     ],
     "enemyForcesRequired": 686,
-    "routeKey": "T3jJjpZ",
-    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/T3jJjpZ",
-    "wclReport": "8Gc47wKR9qP1dFJk",
-    "wclFight": 12,
+    "routeKey": "y5d1URl",
+    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/y5d1URl",
+    "wclReport": "ypVn6zMRPNQXCJ1G",
+    "wclFight": 1,
     "pulls": [
       {
         "enemies": [
           {
-            "enemy": 4,
+            "enemy": 2,
             "clones": [
-              2
+              32,
+              33,
+              31,
+              30,
+              34,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              89,
+              88,
+              51,
+              50
             ]
           },
           {
             "enemy": 1,
             "clones": [
+              12,
               13,
               24,
-              18,
-              19
+              19,
+              18
             ]
           },
           {
@@ -5317,18 +4352,9 @@
             ]
           },
           {
-            "enemy": 2,
+            "enemy": 4,
             "clones": [
-              89,
-              86,
-              87,
-              88,
-              85,
-              81,
-              83,
-              82,
-              51,
-              50
+              2
             ]
           },
           {
@@ -5348,31 +4374,44 @@
       {
         "enemies": [
           {
+            "enemy": 6,
+            "clones": [
+              15,
+              10,
+              9
+            ]
+          },
+          {
             "enemy": 5,
             "clones": [
               7
             ]
           },
           {
-            "enemy": 6,
+            "enemy": 2,
             "clones": [
-              15,
-              10
+              54,
+              53,
+              70,
+              59,
+              62,
+              52,
+              63,
+              64,
+              68,
+              66,
+              69,
+              67,
+              65,
+              72,
+              71,
+              56
             ]
           },
           {
-            "enemy": 2,
+            "enemy": 3,
             "clones": [
-              65,
-              70,
-              68,
-              72,
-              71,
-              63,
-              64,
-              69,
-              66,
-              67
+              7
             ]
           },
           {
@@ -5380,12 +4419,6 @@
             "clones": [
               20,
               21
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              7
             ]
           }
         ]
@@ -5395,41 +4428,33 @@
           {
             "enemy": 2,
             "clones": [
-              55,
-              56,
-              52,
-              45,
+              49,
               44,
+              45,
+              55,
               43,
               42,
               41,
-              46,
-              48,
-              54,
-              53,
-              47,
-              49
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              9,
-              5
+              46
             ]
           },
           {
             "enemy": 3,
             "clones": [
-              6,
-              5
+              5,
+              6
             ]
           },
           {
             "enemy": 1,
             "clones": [
-              16,
-              17
+              16
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              5
             ]
           },
           {
@@ -5445,21 +4470,25 @@
           {
             "enemy": 2,
             "clones": [
-              37,
-              40,
-              39,
-              38,
               35,
-              36
+              36,
+              37,
+              38,
+              39,
+              40
             ]
           },
           {
             "enemy": 1,
             "clones": [
-              15,
-              14
+              14,
+              15
             ]
-          },
+          }
+        ]
+      },
+      {
+        "enemies": [
           {
             "enemy": 14,
             "clones": [
@@ -5467,13 +4496,13 @@
             ]
           },
           {
-            "enemy": 13,
+            "enemy": 15,
             "clones": [
               1
             ]
           },
           {
-            "enemy": 15,
+            "enemy": 13,
             "clones": [
               1
             ]
@@ -5491,24 +4520,24 @@
           {
             "enemy": 1,
             "clones": [
-              25
+              1
             ]
           },
           {
             "enemy": 3,
             "clones": [
-              12,
-              11
+              11,
+              12
             ]
           },
           {
             "enemy": 2,
             "clones": [
-              91,
+              93,
               92,
               90,
-              94,
-              93
+              91,
+              94
             ]
           },
           {
@@ -5544,15 +4573,9 @@
       {
         "enemies": [
           {
-            "enemy": 7,
+            "enemy": 10,
             "clones": [
-              17
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              4
+              9
             ]
           },
           {
@@ -5562,25 +4585,38 @@
             ]
           },
           {
-            "enemy": 9,
+            "enemy": 7,
             "clones": [
-              19,
-              20,
-              18,
-              21,
-              22
+              17
             ]
           },
           {
-            "enemy": 10,
+            "enemy": 9,
             "clones": [
-              9
+              22,
+              18,
+              21,
+              19,
+              20
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              4
             ]
           }
         ]
       },
       {
         "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              12,
+              11
+            ]
+          },
           {
             "enemy": 12,
             "clones": [
@@ -5590,32 +4626,55 @@
           {
             "enemy": 10,
             "clones": [
-              11,
               10
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              11,
-              12
             ]
           },
           {
             "enemy": 9,
             "clones": [
-              34,
-              37,
-              39,
               31,
+              39,
               30,
               32,
-              33,
-              35,
+              33
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 10,
+            "clones": [
+              11
+            ]
+          },
+          {
+            "enemy": 9,
+            "clones": [
               36,
+              34,
+              37,
+              35,
               38
             ]
           },
+          {
+            "enemy": 5,
+            "clones": [
+              11
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
           {
             "enemy": 16,
             "clones": [
@@ -5633,36 +4692,30 @@
             ]
           },
           {
-            "enemy": 7,
+            "enemy": 2,
             "clones": [
-              2,
-              5,
-              4
+              9,
+              14,
+              12,
+              13,
+              8,
+              10,
+              11
             ]
           },
           {
             "enemy": 1,
             "clones": [
-              10,
               9,
               8
             ]
           },
           {
-            "enemy": 2,
+            "enemy": 7,
             "clones": [
-              16,
-              15,
-              18,
-              17,
-              19,
-              12,
-              8,
-              10,
-              11,
-              13,
-              14,
-              9
+              4,
+              3,
+              2
             ]
           }
         ]
@@ -5670,43 +4723,32 @@
       {
         "enemies": [
           {
-            "enemy": 12,
+            "enemy": 5,
             "clones": [
-              2
+              3
             ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              7,
-              2,
-              3,
-              5,
-              6,
-              4
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              3,
-              5,
-              6,
-              2,
-              7,
-              4
-            ]
-          },
+          }
+        ]
+      },
+      {
+        "enemies": [
           {
             "enemy": 6,
             "clones": [
-              3,
-              2
+              14,
+              13
             ]
           },
           {
-            "enemy": 5,
+            "enemy": 4,
             "clones": [
+              7
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              16,
               2
             ]
           }
@@ -5723,8 +4765,70 @@
         ]
       }
     ],
-    "enemyForces": 683,
-    "filled": 3
+    "enemyForces": 668,
+    "filled": 1
+  },
+  {
+    "id": "rio-27384997",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/27384997-17-the-blinding-vale",
+    "challengeModeId": 584,
+    "dungeonEnglishName": "The Blinding Vale",
+    "mdtDungeonIdx": 162,
+    "rank": 14921,
+    "region": "us",
+    "bracket": "mid",
+    "tier": "fast",
+    "keyLevel": 17,
+    "clearSeconds": 1315,
+    "clearMs": 1315498,
+    "completedAt": "2026-12-13T13:13:56.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "Edithputhie",
+        "realm": "frostmourne",
+        "realmRegion": "us",
+        "class": "Hunter",
+        "spec": "Beast Mastery",
+        "role": "dps"
+      },
+      {
+        "name": "Absodh",
+        "realm": "stormrage",
+        "realmRegion": "us",
+        "class": "Demon Hunter",
+        "spec": "Vengeance",
+        "role": "tank"
+      },
+      {
+        "name": "Kerripaladin",
+        "realm": "stormrage",
+        "realmRegion": "us",
+        "class": "Paladin",
+        "spec": "Holy",
+        "role": "healer"
+      },
+      {
+        "name": "Dmdk",
+        "realm": "argent-dawn",
+        "realmRegion": "us",
+        "class": "Death Knight",
+        "spec": "Frost",
+        "role": "dps"
+      },
+      {
+        "name": "Ebïd",
+        "realm": "thrall",
+        "realmRegion": "us",
+        "class": "Mage",
+        "spec": "Arcane",
+        "role": "dps"
+      }
+    ],
+    "enemyForcesRequired": 686,
+    "routeKey": "K4itQNR",
+    "keystoneUrl": "https://keystone.guru/route/the-blinding-vale/K4itQNR"
   },
   {
     "id": "rio-23865569",
@@ -5733,7 +4837,7 @@
     "challengeModeId": 584,
     "dungeonEnglishName": "The Blinding Vale",
     "mdtDungeonIdx": 162,
-    "rank": 15195,
+    "rank": 15329,
     "region": "us",
     "bracket": "mid",
     "tier": "slow",
@@ -6276,7 +5380,6 @@
         ]
       }
     ],
-    "enemyForces": 728,
-    "filled": 3
+    "enemyForces": 728
   }
 ]

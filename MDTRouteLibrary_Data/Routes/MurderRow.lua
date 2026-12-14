@@ -3,6 +3,188 @@
 local R = MDTRouteLibrary
 
 R:RegisterRoute({
+    id = "rio-13445629",
+    source = "raider.io",
+    pulls = {
+        {
+            enemies = {
+                { enemy = 3, clones = { 3, 1, 2, 4, 5 } },
+                { enemy = 1, clones = { 2, 1, 5, 6, 8, 3, 4, 7, 9 } },
+                { enemy = 2, clones = { 3, 4 } },
+                { enemy = 4, clones = { 1 } },
+                { enemy = 8, clones = { 6 } },
+            },
+            forces = 78,
+            cumulative = 78,
+        },
+        {
+            enemies = {
+                { enemy = 4, clones = { 4 } },
+                { enemy = 2, clones = { 6, 5 } },
+                { enemy = 1, clones = { 18, 17, 16, 15 } },
+                { enemy = 3, clones = { 9, 8 } },
+                { enemy = 39, clones = { 1 } },
+                { enemy = 6, clones = { 5 } },
+            },
+            forces = 61,
+            cumulative = 139,
+        },
+        {
+            enemies = {
+                { enemy = 8, clones = { 5, 4 } },
+                { enemy = 2, clones = { 9, 10, 12, 11 } },
+                { enemy = 7, clones = { 1 } },
+                { enemy = 1, clones = { 13, 14, 12, 10, 11 } },
+                { enemy = 3, clones = { 6, 7 } },
+                { enemy = 37, clones = { 4, 1, 2, 3 } },
+            },
+            forces = 49,
+            cumulative = 188,
+        },
+        {
+            enemies = {
+                { enemy = 8, clones = { 3, 2, 1 } },
+                { enemy = 2, clones = { 7, 8 } },
+                { enemy = 21, clones = { 1 } },
+                { enemy = 5, clones = { 1 } },
+            },
+            forces = 50,
+            cumulative = 238,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 9, clones = { 2, 3, 1, 5, 4, 6 } },
+                { enemy = 22, clones = { 1 } },
+                { enemy = 10, clones = { 1, 2 } },
+            },
+            forces = 26,
+            cumulative = 264,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 11, clones = { 55, 56, 57 } },
+                { enemy = 17, clones = { 6 } },
+                { enemy = 13, clones = { 5, 7 } },
+                { enemy = 12, clones = { 10, 9, 12, 11 } },
+                { enemy = 14, clones = { 7 } },
+            },
+            forces = 70,
+            cumulative = 334,
+        },
+        {
+            enemies = {
+                { enemy = 16, clones = { 1, 2, 5, 4, 8, 6, 7, 9, 19, 20, 18, 21 } },
+                { enemy = 15, clones = { 1 } },
+                { enemy = 14, clones = { 10, 11 } },
+            },
+            forces = 47,
+            cumulative = 381,
+        },
+        {
+            enemies = {
+                { enemy = 12, clones = { 13, 14 } },
+                { enemy = 13, clones = { 10, 12 } },
+                { enemy = 17, clones = { 7 } },
+                { enemy = 16, clones = { 13, 10, 11, 17, 12, 16, 14, 15 } },
+                { enemy = 6, clones = { 4 } },
+            },
+            forces = 63,
+            cumulative = 444,
+        },
+        {
+            enemies = {
+                { enemy = 20, clones = { 1 } },
+            },
+            forces = 0,
+            cumulative = 444,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 12, clones = { 1, 3 } },
+                { enemy = 13, clones = { 1 } },
+                { enemy = 14, clones = { 4, 3 } },
+                { enemy = 11, clones = { 2, 12, 11, 10, 8, 9, 26, 25, 27, 30, 28, 29 } },
+            },
+            forces = 51,
+            cumulative = 495,
+        },
+        {
+            enemies = {
+                { enemy = 6, clones = { 1 } },
+                { enemy = 11, clones = { 44, 45, 35, 32, 36, 31, 38, 39, 34, 41, 42, 33 } },
+            },
+            forces = 30,
+            cumulative = 525,
+        },
+        {
+            enemies = {
+                { enemy = 15, clones = { 5 } },
+                { enemy = 12, clones = { 6, 4, 5 } },
+                { enemy = 11, clones = { 23, 19, 21, 20, 24, 22 } },
+                { enemy = 13, clones = { 4 } },
+                { enemy = 14, clones = { 6, 5 } },
+            },
+            forces = 69,
+            cumulative = 594,
+        },
+        {
+            enemies = {
+                { enemy = 11, clones = { 13, 15, 17, 16, 18, 14 } },
+            },
+            forces = 12,
+            cumulative = 606,
+        },
+        {
+            enemies = {
+                { enemy = 12, clones = { 7, 8 } },
+                { enemy = 13, clones = { 3, 2 } },
+                { enemy = 19, clones = { 7 } },
+            },
+            forces = 59,
+            cumulative = 665,
+        },
+        {
+            enemies = {
+                { enemy = 24, clones = { 1 } },
+            },
+            forces = 0,
+            cumulative = 665,
+            boss = true,
+        },
+    },
+    enemyForces = 665,
+    wclReport = "MNV9cwHJatnykPvG",
+    wclFight = 1,
+    filled = 4,
+    title = "+19 · 25:25",
+    author = "Blood Death Knight",
+    url = "https://raider.io/mythic-plus-runs/season-mn-2/13445629-19-murder-row",
+    keystoneUrl = "https://keystone.guru/route/murder-row/EMFSXky",
+    challengeModeId = 587,
+    dungeonEnglishName = "Murder Row",
+    mdtDungeonIdx = 160,
+    keyLevelMin = 19,
+    keyLevel = 19,
+    clearSeconds = 1525,
+    onTime = true,
+    rank = 4790,
+    region = "us",
+    bracket = "mid",
+    tier = "fast",
+    roster = {
+        { name = "Happyfulx", class = "Mage", spec = "Arcane", role = "dps" },
+        { name = "Messerknecht", class = "Rogue", spec = "Assassination", role = "dps" },
+        { name = "Ellesmére", class = "Paladin", spec = "Holy", role = "healer" },
+        { name = "Thdlock", class = "Warlock", spec = "Demonology", role = "dps" },
+        { name = "Yodadkt", class = "Death Knight", spec = "Blood", role = "tank" },
+    },
+    enemyForcesRequired = 655,
+})
+
+R:RegisterRoute({
     id = "rio-22284929",
     source = "raider.io",
     pulls = {
@@ -172,7 +354,7 @@ R:RegisterRoute({
     keyLevel = 22,
     clearSeconds = 1665,
     onTime = true,
-    rank = 2028,
+    rank = 2093,
     region = "world",
     bracket = "high",
     tier = "fast",
@@ -326,7 +508,6 @@ R:RegisterRoute({
     enemyForces = 655,
     wclReport = "ZBNyX7nY4HWPrLkh",
     wclFight = 1,
-    filled = 3,
     title = "+18 · 24:17",
     author = "Protection Warrior",
     url = "https://raider.io/mythic-plus-runs/season-mn-2/23871148-18-murder-row",
@@ -338,7 +519,7 @@ R:RegisterRoute({
     keyLevel = 18,
     clearSeconds = 1457,
     onTime = true,
-    rank = 19010,
+    rank = 19149,
     region = "eu",
     bracket = "mid",
     tier = "fast",
@@ -348,6 +529,195 @@ R:RegisterRoute({
         { name = "Diamirza", class = "Death Knight", spec = "Unholy", role = "dps" },
         { name = "Hannox", class = "Hunter", spec = "Marksmanship", role = "dps" },
         { name = "Brainrøt", class = "Monk", spec = "Windwalker", role = "dps" },
+    },
+    enemyForcesRequired = 655,
+})
+
+R:RegisterRoute({
+    id = "rio-24140193",
+    source = "raider.io",
+    pulls = {
+        {
+            enemies = {
+                { enemy = 3, clones = { 3, 4, 2, 1 } },
+                { enemy = 1, clones = { 5, 4, 1, 2, 9, 8, 3, 7 } },
+                { enemy = 4, clones = { 4, 1 } },
+                { enemy = 2, clones = { 6, 5, 4, 3 } },
+            },
+            forces = 98,
+            cumulative = 98,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 5, 8, 9 } },
+                { enemy = 1, clones = { 6, 18, 16, 17, 15 } },
+                { enemy = 8, clones = { 6, 3 } },
+                { enemy = 5, clones = { 1 } },
+                { enemy = 6, clones = { 5 } },
+                { enemy = 39, clones = { 1 } },
+            },
+            forces = 79,
+            cumulative = 177,
+        },
+        {
+            enemies = {
+                { enemy = 8, clones = { 5, 4 } },
+                { enemy = 2, clones = { 10, 9, 11, 12 } },
+                { enemy = 1, clones = { 10, 14, 11, 13, 12 } },
+                { enemy = 7, clones = { 1 } },
+                { enemy = 3, clones = { 6, 7 } },
+                { enemy = 37, clones = { 2, 4, 1, 3 } },
+            },
+            forces = 49,
+            cumulative = 226,
+        },
+        {
+            enemies = {
+                { enemy = 8, clones = { 1, 2 } },
+                { enemy = 2, clones = { 7, 8 } },
+                { enemy = 21, clones = { 1 } },
+            },
+            forces = 12,
+            cumulative = 238,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 9, clones = { 1, 3, 2, 5, 4, 6 } },
+                { enemy = 22, clones = { 1 } },
+                { enemy = 10, clones = { 1, 2 } },
+            },
+            forces = 26,
+            cumulative = 264,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 17, clones = { 6 } },
+                { enemy = 11, clones = { 56, 55 } },
+                { enemy = 14, clones = { 9, 8 } },
+                { enemy = 13, clones = { 7, 5 } },
+                { enemy = 12, clones = { 9, 10 } },
+            },
+            forces = 63,
+            cumulative = 327,
+        },
+        {
+            enemies = {
+                { enemy = 14, clones = { 7, 11, 10 } },
+                { enemy = 12, clones = { 11, 12 } },
+                { enemy = 13, clones = { 6 } },
+                { enemy = 11, clones = { 57 } },
+                { enemy = 16, clones = { 4, 1, 5, 2, 9, 6, 8, 7 } },
+                { enemy = 15, clones = { 1 } },
+            },
+            forces = 67,
+            cumulative = 394,
+        },
+        {
+            enemies = {
+                { enemy = 16, clones = { 18, 19, 20, 21, 12, 10, 11, 17, 16, 14, 15, 13 } },
+                { enemy = 12, clones = { 14, 13 } },
+                { enemy = 17, clones = { 7 } },
+                { enemy = 13, clones = { 10, 12 } },
+            },
+            forces = 61,
+            cumulative = 455,
+        },
+        {
+            enemies = {
+                { enemy = 6, clones = { 4 } },
+                { enemy = 18, clones = { 1 } },
+                { enemy = 12, clones = { 16, 15 } },
+            },
+            forces = 46,
+            cumulative = 501,
+        },
+        {
+            enemies = {
+                { enemy = 20, clones = { 1 } },
+            },
+            forces = 0,
+            cumulative = 501,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 1 } },
+                { enemy = 12, clones = { 1, 3 } },
+                { enemy = 14, clones = { 4, 3 } },
+                { enemy = 11, clones = { 2, 10, 12, 9, 11, 8 } },
+            },
+            forces = 39,
+            cumulative = 540,
+        },
+        {
+            enemies = {
+                { enemy = 11, clones = { 25, 28, 27, 26, 30, 29 } },
+            },
+            forces = 12,
+            cumulative = 552,
+        },
+        {
+            enemies = {
+                { enemy = 6, clones = { 1 } },
+                { enemy = 11, clones = { 48, 45, 35, 31, 36, 32, 33, 34, 41, 39, 42, 38 } },
+            },
+            forces = 30,
+            cumulative = 582,
+        },
+        {
+            enemies = {
+                { enemy = 15, clones = { 5 } },
+                { enemy = 12, clones = { 6, 4, 5 } },
+                { enemy = 14, clones = { 6, 5 } },
+                { enemy = 13, clones = { 4 } },
+                { enemy = 11, clones = { 20, 24, 21, 19, 22, 23 } },
+            },
+            forces = 69,
+            cumulative = 651,
+        },
+        {
+            enemies = {
+                { enemy = 11, clones = { 18, 17, 13, 16, 15, 14 } },
+            },
+            forces = 12,
+            cumulative = 663,
+        },
+        {
+            enemies = {
+                { enemy = 24, clones = { 1 } },
+            },
+            forces = 0,
+            cumulative = 663,
+            boss = true,
+        },
+    },
+    enemyForces = 663,
+    wclReport = "xMmV1g2wGZ7RpqB4",
+    wclFight = 3,
+    filled = 2,
+    title = "+22 · 32:19",
+    author = "Guardian Druid",
+    url = "https://raider.io/mythic-plus-runs/season-mn-2/24140193-22-murder-row",
+    keystoneUrl = "https://keystone.guru/route/murder-row/8bPevYb",
+    challengeModeId = 587,
+    dungeonEnglishName = "Murder Row",
+    mdtDungeonIdx = 160,
+    keyLevelMin = 22,
+    keyLevel = 22,
+    clearSeconds = 1939,
+    onTime = true,
+    rank = 4921,
+    region = "world",
+    bracket = "high",
+    tier = "slow",
+    roster = {
+        { name = "Darbins", class = "Rogue", spec = "Subtlety", role = "dps" },
+        { name = "Creativezd", class = "Druid", spec = "Guardian", role = "tank" },
+        { name = "Ymirfritz", class = "Warrior", spec = "Arms", role = "dps" },
+        { name = "Juraf", class = "Shaman", spec = "Restoration", role = "healer" },
+        { name = "Drimdogg", class = "Death Knight", spec = "Unholy", role = "dps" },
     },
     enemyForcesRequired = 655,
 })
