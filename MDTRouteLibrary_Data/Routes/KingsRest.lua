@@ -3,168 +3,6 @@
 local R = MDTRouteLibrary
 
 R:RegisterRoute({
-    id = "rio-22691501",
-    source = "raider.io",
-    pulls = {
-        {
-            enemies = {
-                { enemy = 1, clones = { 2, 3, 4 } },
-                { enemy = 4, clones = { 1 } },
-                { enemy = 5, clones = { 8, 7 } },
-                { enemy = 2, clones = { 11, 14, 12, 9, 10 } },
-            },
-            forces = 101,
-            cumulative = 101,
-        },
-        {
-            enemies = {
-                { enemy = 5, clones = { 6, 1, 4, 5 } },
-                { enemy = 3, clones = { 4 } },
-                { enemy = 4, clones = { 2 } },
-            },
-            forces = 65,
-            cumulative = 166,
-        },
-        {
-            enemies = {
-                { enemy = 6, clones = { 1 } },
-                { enemy = 38, clones = { 5, 3, 2, 4 } },
-            },
-            forces = 0,
-            cumulative = 166,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 8, clones = { 1 } },
-                { enemy = 7, clones = { 1 } },
-                { enemy = 1, clones = { 1 } },
-            },
-            forces = 57,
-            cumulative = 223,
-        },
-        {
-            enemies = {
-                { enemy = 9, clones = { 1 } },
-                { enemy = 10, clones = { 2, 4, 3, 1 } },
-            },
-            forces = 53,
-            cumulative = 276,
-        },
-        {
-            enemies = {
-                { enemy = 14, clones = { 1 } },
-                { enemy = 15, clones = { 1 } },
-            },
-            forces = 50,
-            cumulative = 326,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 1 } },
-                { enemy = 11, clones = { 1 } },
-                { enemy = 12, clones = { 1 } },
-            },
-            forces = 45,
-            cumulative = 371,
-        },
-        {
-            enemies = {
-                { enemy = 26, clones = { 7, 6, 9, 8, 1, 4, 3, 2, 10, 11, 14, 5, 13, 15, 16, 17, 12 } },
-                { enemy = 37, clones = { 2, 1, 3, 4 } },
-                { enemy = 17, clones = { 1, 2 } },
-            },
-            forces = 75,
-            cumulative = 446,
-        },
-        {
-            enemies = {
-                { enemy = 18, clones = { 1 } },
-            },
-            forces = 0,
-            cumulative = 446,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 20, clones = { 2, 4 } },
-                { enemy = 21, clones = { 2, 6 } },
-                { enemy = 19, clones = { 3 } },
-                { enemy = 23, clones = { 6, 5 } },
-                { enemy = 22, clones = { 1 } },
-            },
-            forces = 100,
-            cumulative = 546,
-        },
-        {
-            enemies = {
-                { enemy = 20, clones = { 1 } },
-                { enemy = 23, clones = { 2, 1 } },
-            },
-            forces = 32,
-            cumulative = 578,
-        },
-        {
-            enemies = {
-                { enemy = 29, clones = { 1 } },
-                { enemy = 27, clones = { 1 } },
-                { enemy = 28, clones = { 1 } },
-                { enemy = 34, clones = { 1 } },
-                { enemy = 35, clones = { 1 } },
-                { enemy = 36, clones = { 1 } },
-            },
-            forces = 0,
-            cumulative = 578,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 33, clones = { 1 } },
-                { enemy = 24, clones = { 1 } },
-            },
-            forces = 30,
-            cumulative = 608,
-        },
-        {
-            enemies = {
-                { enemy = 32, clones = { 1 } },
-                { enemy = 31, clones = { 1 } },
-                { enemy = 25, clones = { 1 } },
-            },
-            forces = 0,
-            cumulative = 608,
-            boss = true,
-        },
-    },
-    enemyForces = 608,
-    wclReport = "3XQBkMHpYNarJcqg",
-    wclFight = 14,
-    title = "+19 · 25:53",
-    author = "Vengeance Demon Hunter",
-    url = "https://raider.io/mythic-plus-runs/season-mn-2/22691501-19-kings-rest",
-    keystoneUrl = "https://keystone.guru/route/kings-rest/wFj8tp5",
-    challengeModeId = 249,
-    dungeonEnglishName = "King's Rest",
-    mdtDungeonIdx = 17,
-    keyLevelMin = 19,
-    keyLevel = 19,
-    clearSeconds = 1553,
-    onTime = true,
-    rank = 9069,
-    region = "eu",
-    bracket = "mid",
-    tier = "fast",
-    roster = {
-        { name = "Daarknes", class = "Demon Hunter", spec = "Vengeance", role = "tank" },
-        { name = "Torpala", class = "Paladin", spec = "Holy", role = "healer" },
-        { name = "Tinkerpewpew", class = "Rogue", spec = "Subtlety", role = "dps" },
-        { name = "Corvw", class = "Warrior", spec = "Arms", role = "dps" },
-        { name = "Курбанбарраж", class = "Mage", spec = "Arcane", role = "dps" },
-    },
-    enemyForcesRequired = 608,
-})
-
-R:RegisterRoute({
     id = "rio-23210291",
     source = "raider.io",
     pulls = {
@@ -313,7 +151,7 @@ R:RegisterRoute({
     keyLevel = 23,
     clearSeconds = 1770,
     onTime = true,
-    rank = 150,
+    rank = 156,
     region = "world",
     bracket = "high",
     tier = "fast",
@@ -484,7 +322,7 @@ R:RegisterRoute({
     keyLevel = 23,
     clearSeconds = 1942,
     onTime = true,
-    rank = 990,
+    rank = 1014,
     region = "world",
     bracket = "high",
     tier = "slow",
@@ -653,7 +491,7 @@ R:RegisterRoute({
     keyLevel = 23,
     clearSeconds = 1759,
     onTime = true,
-    rank = 148,
+    rank = 154,
     region = "world",
     bracket = "high",
     tier = "fast",
@@ -824,7 +662,7 @@ R:RegisterRoute({
     keyLevel = 23,
     clearSeconds = 1942,
     onTime = true,
-    rank = 995,
+    rank = 1019,
     region = "world",
     bracket = "high",
     tier = "slow",
