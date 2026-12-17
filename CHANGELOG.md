@@ -7,6 +7,10 @@
      automatically at release time by tools/changelog.mjs - do not list them
      here. This section is emptied with every release. -->
 
+## 2026.12.17.1
+
+Dungeon data rebuilt against Mythic Dungeon Tools 6.3.38.
+
 ## 2026.12.16.1
 
 Maintenance release. No changes to routes or dungeon data.
