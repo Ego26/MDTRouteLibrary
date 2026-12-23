@@ -1074,7 +1074,7 @@
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 267,
+    "rank": 280,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -1553,7 +1553,7 @@
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 288,
+    "rank": 302,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -2033,76 +2033,91 @@
     "enemyForces": 690
   },
   {
-    "id": "rio-23554762",
+    "id": "rio-18994079",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/23554762-23-temple-of-sethraliss",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/18994079-23-temple-of-sethraliss",
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 1261,
+    "rank": 1311,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
     "keyLevel": 23,
     "clearSeconds": 1877,
-    "clearMs": 1877318,
-    "completedAt": "2026-10-28T17:22:21.000Z",
+    "clearMs": 1876849,
+    "completedAt": "2026-10-07T16:09:35.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Mistarogue",
-        "realm": "blackrock",
-        "realmRegion": "eu",
-        "class": "Rogue",
-        "spec": "Subtlety",
-        "role": "dps"
-      },
-      {
-        "name": "Roams",
-        "realm": "draenor",
-        "realmRegion": "eu",
-        "class": "Shaman",
-        "spec": "Restoration",
-        "role": "healer"
-      },
-      {
-        "name": "Kurdrbear",
-        "realm": "medivh",
-        "realmRegion": "eu",
-        "class": "Druid",
-        "spec": "Guardian",
+        "name": "神奇的阿诺",
+        "realm": "shadowmourne",
+        "realmRegion": "cn",
+        "class": "Death Knight",
+        "spec": "Blood",
         "role": "tank"
       },
       {
-        "name": "Bisset",
-        "realm": "kazzak",
-        "realmRegion": "eu",
-        "class": "Monk",
-        "spec": "Windwalker",
+        "name": "Milkmager-308230663",
+        "realm": "silver-hand",
+        "realmRegion": "cn",
+        "class": "Mage",
+        "spec": "Arcane",
         "role": "dps"
       },
       {
-        "name": "Bombawarr",
-        "realm": "silvermoon",
-        "realmRegion": "eu",
-        "class": "Warrior",
-        "spec": "Arms",
+        "name": "叶落初冬",
+        "realm": "isillien",
+        "realmRegion": "cn",
+        "class": "Rogue",
+        "spec": "Assassination",
         "role": "dps"
+      },
+      {
+        "name": "孤独咩",
+        "realm": "silver-hand",
+        "realmRegion": "cn",
+        "class": "Shaman",
+        "spec": "Elemental",
+        "role": "dps"
+      },
+      {
+        "name": "快乐阳阳",
+        "realm": "frostmourne",
+        "realmRegion": "cn",
+        "class": "Paladin",
+        "spec": "Holy",
+        "role": "healer"
       }
     ],
     "enemyForcesRequired": 687,
-    "routeKey": "V5c0KcV",
-    "keystoneUrl": "https://keystone.guru/route/temple-of-sethraliss/V5c0KcV",
-    "wclReport": "AnbgwKXW4ZaGDp19",
-    "wclFight": 11,
+    "routeKey": "X8RvYiE",
+    "keystoneUrl": "https://keystone.guru/route/temple-of-sethraliss/X8RvYiE",
+    "wclReport": "Jctg3N1Fb69rx2Rz",
+    "wclFight": 13,
     "pulls": [
       {
         "enemies": [
           {
+            "enemy": 1,
+            "clones": [
+              8,
+              24,
+              23
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              8,
+              17
+            ]
+          },
+          {
             "enemy": 5,
             "clones": [
-              3,
               2,
+              3,
               12,
               10
             ]
@@ -2115,19 +2130,6 @@
             ]
           },
           {
-            "enemy": 1,
-            "clones": [
-              24,
-              23
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              17
-            ]
-          },
-          {
             "enemy": 3,
             "clones": [
               7
@@ -2137,6 +2139,13 @@
       },
       {
         "enemies": [
+          {
+            "enemy": 3,
+            "clones": [
+              9,
+              6
+            ]
+          },
           {
             "enemy": 30,
             "clones": [
@@ -2152,19 +2161,13 @@
           {
             "enemy": 1,
             "clones": [
-              20
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              6
+              21
             ]
           },
           {
             "enemy": 5,
             "clones": [
-              4
+              5
             ]
           },
           {
@@ -2184,18 +2187,6 @@
             ]
           },
           {
-            "enemy": 1,
-            "clones": [
-              13
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              5
-            ]
-          },
-          {
             "enemy": 8,
             "clones": [
               1
@@ -2208,16 +2199,28 @@
             ]
           },
           {
-            "enemy": 2,
+            "enemy": 1,
             "clones": [
-              10,
-              9
+              13
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              5
             ]
           },
           {
             "enemy": 9,
             "clones": [
               1
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              9,
+              10
             ]
           },
           {
@@ -2231,16 +2234,10 @@
       {
         "enemies": [
           {
-            "enemy": 3,
-            "clones": [
-              3,
-              4
-            ]
-          },
-          {
             "enemy": 8,
             "clones": [
-              3
+              3,
+              6
             ]
           },
           {
@@ -2252,24 +2249,15 @@
           {
             "enemy": 1,
             "clones": [
-              18
+              18,
+              19
             ]
           },
           {
             "enemy": 6,
             "clones": [
-              2
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              1,
-              6
+              2,
+              7
             ]
           },
           {
@@ -2279,17 +2267,32 @@
             ]
           },
           {
-            "enemy": 8,
+            "enemy": 11,
             "clones": [
-              8,
+              1,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 7,
+            "clones": [
               4,
-              5
+              6,
+              5,
+              7
             ]
           },
           {
-            "enemy": 1,
+            "enemy": 8,
             "clones": [
-              19
+              5,
+              4,
+              7,
+              8
             ]
           },
           {
@@ -2299,41 +2302,10 @@
             ]
           },
           {
-            "enemy": 7,
-            "clones": [
-              4
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 6,
-            "clones": [
-              7
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              6,
-              7
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              7,
-              6,
-              5
-            ]
-          },
-          {
             "enemy": 12,
             "clones": [
-              6,
-              5
+              5,
+              6
             ]
           }
         ]
@@ -2419,22 +2391,19 @@
       {
         "enemies": [
           {
-            "enemy": 41,
-            "clones": [
-              1
-            ]
-          },
-          {
             "enemy": 24,
             "clones": [
-              1
+              1,
+              2
             ]
           },
           {
             "enemy": 45,
             "clones": [
+              2,
               1,
-              2
+              3,
+              4
             ]
           }
         ]
@@ -2442,29 +2411,16 @@
       {
         "enemies": [
           {
-            "enemy": 24,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 45,
-            "clones": [
-              4,
-              3
-            ]
-          },
-          {
             "enemy": 42,
             "clones": [
-              7,
-              8,
               6,
               5,
-              10,
+              8,
+              7,
               12,
-              9,
-              11
+              10,
+              11,
+              9
             ]
           },
           {
@@ -2476,9 +2432,9 @@
           {
             "enemy": 35,
             "clones": [
-              3,
-              1,
               2,
+              1,
+              3,
               4
             ]
           }
@@ -2507,9 +2463,9 @@
             "enemy": 40,
             "clones": [
               4,
-              3,
               1,
-              2
+              2,
+              3
             ]
           }
         ]
@@ -2535,76 +2491,76 @@
     "filled": 1
   },
   {
-    "id": "rio-25806518",
+    "id": "rio-25543380",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/25806518-23-temple-of-sethraliss",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/25543380-23-temple-of-sethraliss",
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 1264,
+    "rank": 1316,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
     "keyLevel": 23,
     "clearSeconds": 1877,
-    "clearMs": 1877375,
-    "completedAt": "2026-11-15T21:14:44.000Z",
+    "clearMs": 1877217,
+    "completedAt": "2026-11-12T20:29:52.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Nonverbal",
-        "realm": "illidan",
+        "name": "Мортрэд",
+        "realm": "gordunni",
         "realmRegion": "eu",
-        "class": "Mage",
-        "spec": "Arcane",
+        "class": "Demon Hunter",
+        "spec": "Havoc",
         "role": "dps"
       },
       {
-        "name": "Sickrizz",
-        "realm": "silvermoon",
+        "name": "Иутир",
+        "realm": "howling-fjord",
         "realmRegion": "eu",
-        "class": "Druid",
-        "spec": "Guardian",
-        "role": "tank"
+        "class": "Warrior",
+        "spec": "Arms",
+        "role": "dps"
       },
       {
-        "name": "Hantelhanne",
-        "realm": "blackrock",
+        "name": "Салатисос",
+        "realm": "howling-fjord",
         "realmRegion": "eu",
-        "class": "Paladin",
-        "spec": "Holy",
+        "class": "Rogue",
+        "spec": "Subtlety",
+        "role": "dps"
+      },
+      {
+        "name": "Rinen",
+        "realm": "kazzak",
+        "realmRegion": "eu",
+        "class": "Shaman",
+        "spec": "Restoration",
         "role": "healer"
       },
       {
-        "name": "Vikdh",
-        "realm": "tarren-mill",
+        "name": "Pinkzilla",
+        "realm": "silvermoon",
         "realmRegion": "eu",
-        "class": "Demon Hunter",
-        "spec": "Devourer",
-        "role": "dps"
-      },
-      {
-        "name": "Kuràsh",
-        "realm": "archimonde",
-        "realmRegion": "eu",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "role": "dps"
+        "class": "Paladin",
+        "spec": "Protection",
+        "role": "tank"
       }
     ],
     "enemyForcesRequired": 687,
-    "routeKey": "AteoLgd",
-    "keystoneUrl": "https://keystone.guru/route/temple-of-sethraliss/AteoLgd",
-    "wclReport": "cyNZjJb1DfndX42v",
-    "wclFight": 25,
+    "routeKey": "00Moru2",
+    "keystoneUrl": "https://keystone.guru/route/temple-of-sethraliss/00Moru2",
+    "wclReport": "m9xVwQLbzga64HpW",
+    "wclFight": 2,
     "pulls": [
       {
         "enemies": [
           {
             "enemy": 5,
             "clones": [
-              3,
               2,
+              3,
               12,
               10
             ]
@@ -2646,9 +2602,15 @@
             ]
           },
           {
-            "enemy": 31,
+            "enemy": 1,
             "clones": [
-              1
+              21
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              13
             ]
           },
           {
@@ -2658,21 +2620,9 @@
             ]
           },
           {
-            "enemy": 1,
-            "clones": [
-              21
-            ]
-          },
-          {
             "enemy": 5,
             "clones": [
               5
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              13
             ]
           }
         ]
@@ -2733,16 +2683,9 @@
       {
         "enemies": [
           {
-            "enemy": 3,
+            "enemy": 7,
             "clones": [
-              3,
-              4
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              2
+              3
             ]
           },
           {
@@ -2758,8 +2701,15 @@
             ]
           },
           {
-            "enemy": 7,
+            "enemy": 6,
             "clones": [
+              2
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              4,
               3
             ]
           }
@@ -2770,7 +2720,8 @@
           {
             "enemy": 12,
             "clones": [
-              1
+              1,
+              6
             ]
           },
           {
@@ -2781,26 +2732,27 @@
             ]
           },
           {
-            "enemy": 8,
-            "clones": [
-              8,
-              6
-            ]
-          },
-          {
             "enemy": 1,
             "clones": [
               19
             ]
           },
           {
-            "enemy": 7,
+            "enemy": 8,
             "clones": [
+              8,
+              6,
               7
             ]
           },
           {
             "enemy": 6,
+            "clones": [
+              7
+            ]
+          },
+          {
+            "enemy": 7,
             "clones": [
               7
             ]
@@ -2812,17 +2764,9 @@
           {
             "enemy": 7,
             "clones": [
-              4,
+              6,
               5,
-              6
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              5,
-              4,
-              7
+              4
             ]
           },
           {
@@ -2834,8 +2778,14 @@
           {
             "enemy": 12,
             "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
               5,
-              6
+              4
             ]
           }
         ]
@@ -2946,25 +2896,21 @@
           {
             "enemy": 45,
             "clones": [
-              3,
-              4
+              4,
+              3
             ]
-          }
-        ]
-      },
-      {
-        "enemies": [
+          },
           {
             "enemy": 42,
             "clones": [
-              7,
+              8,
               6,
               5,
-              8,
+              7,
               10,
-              12,
               11,
-              9
+              9,
+              12
             ]
           },
           {
@@ -2976,10 +2922,10 @@
           {
             "enemy": 35,
             "clones": [
-              4,
-              1,
               2,
-              3
+              3,
+              1,
+              4
             ]
           }
         ]
@@ -2987,8 +2933,15 @@
       {
         "enemies": [
           {
+            "enemy": 36,
+            "clones": [
+              1
+            ]
+          },
+          {
             "enemy": 38,
             "clones": [
+              1,
               2
             ]
           },
@@ -3005,35 +2958,10 @@
           {
             "enemy": 40,
             "clones": [
-              4,
               2,
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 36,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 38,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 40,
-            "clones": [
-              3
+              1,
+              3,
+              4
             ]
           },
           {
@@ -3045,7 +2973,8 @@
         ]
       }
     ],
-    "enemyForces": 690
+    "enemyForces": 690,
+    "filled": 2
   },
   {
     "id": "rio-22661394",
@@ -3054,7 +2983,7 @@
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 2248,
+    "rank": 2327,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -3550,8 +3479,7 @@
         ]
       }
     ],
-    "enemyForces": 690,
-    "filled": 1
+    "enemyForces": 690
   },
   {
     "id": "rio-23402084",
@@ -3560,7 +3488,7 @@
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 2264,
+    "rank": 2343,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -4060,13 +3988,1031 @@
     "enemyForces": 690
   },
   {
+    "id": "rio-20823860",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/20823860-22-temple-of-sethraliss",
+    "challengeModeId": 250,
+    "dungeonEnglishName": "Temple of Sethraliss",
+    "mdtDungeonIdx": 20,
+    "rank": 5202,
+    "region": "world",
+    "bracket": "high",
+    "tier": "slow",
+    "keyLevel": 22,
+    "clearSeconds": 1860,
+    "clearMs": 1859666,
+    "completedAt": "2026-10-15T21:57:15.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "Héléna",
+        "realm": "ravencrest",
+        "realmRegion": "eu",
+        "class": "Shaman",
+        "spec": "Restoration",
+        "role": "healer"
+      },
+      {
+        "name": "Søvka",
+        "realm": "twisting-nether",
+        "realmRegion": "eu",
+        "class": "Druid",
+        "spec": "Guardian",
+        "role": "tank"
+      },
+      {
+        "name": "Эльпочита",
+        "realm": "howling-fjord",
+        "realmRegion": "eu",
+        "class": "Monk",
+        "spec": "Windwalker",
+        "role": "dps"
+      },
+      {
+        "name": "Nyatasha",
+        "realm": "kazzak",
+        "realmRegion": "eu",
+        "class": "Rogue",
+        "spec": "Subtlety",
+        "role": "dps"
+      },
+      {
+        "name": "Zitee",
+        "realm": "kazzak",
+        "realmRegion": "eu",
+        "class": "Warrior",
+        "spec": "Arms",
+        "role": "dps"
+      }
+    ],
+    "enemyForcesRequired": 687,
+    "routeKey": "xaFgX2f",
+    "keystoneUrl": "https://keystone.guru/route/temple-of-sethraliss/xaFgX2f",
+    "wclReport": "NjygtYZCpvF6hwbD",
+    "wclFight": 4,
+    "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 5,
+            "clones": [
+              3,
+              2,
+              12,
+              10
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              8,
+              3
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              23,
+              24
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              17
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 3,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              20
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 30,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 31,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 6,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              13
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              10,
+              9
+            ]
+          },
+          {
+            "enemy": 9,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 1,
+            "clones": [
+              18
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              3
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              3
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              2
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              1,
+              6
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              1,
+              6
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              7,
+              6
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              7,
+              4
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              6,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 7,
+            "clones": [
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 13,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 21,
+            "clones": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 14,
+            "clones": [
+              4,
+              1
+            ]
+          },
+          {
+            "enemy": 19,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              4,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 15,
+            "clones": [
+              5,
+              6
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 33,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 16,
+            "clones": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 24,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 45,
+            "clones": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 24,
+            "clones": [
+              2
+            ]
+          },
+          {
+            "enemy": 45,
+            "clones": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 42,
+            "clones": [
+              8,
+              7,
+              6,
+              5,
+              12,
+              11,
+              10,
+              9
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 35,
+            "clones": [
+              2,
+              1,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 38,
+            "clones": [
+              2
+            ]
+          },
+          {
+            "enemy": 39,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 40,
+            "clones": [
+              4,
+              2,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 36,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 38,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 40,
+            "clones": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              8
+            ]
+          },
+          {
+            "enemy": 18,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "enemyForces": 690
+  },
+  {
+    "id": "rio-23908981",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/23908981-22-temple-of-sethraliss",
+    "challengeModeId": 250,
+    "dungeonEnglishName": "Temple of Sethraliss",
+    "mdtDungeonIdx": 20,
+    "rank": 5222,
+    "region": "world",
+    "bracket": "high",
+    "tier": "slow",
+    "keyLevel": 22,
+    "clearSeconds": 1860,
+    "clearMs": 1860326,
+    "completedAt": "2026-10-31T00:17:28.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "Sickflows",
+        "realm": "blackrock",
+        "realmRegion": "eu",
+        "class": "Mage",
+        "spec": "Arcane",
+        "role": "dps"
+      },
+      {
+        "name": "Bholesham",
+        "realm": "blackrock",
+        "realmRegion": "eu",
+        "class": "Shaman",
+        "spec": "Elemental",
+        "role": "dps"
+      },
+      {
+        "name": "Aryiia",
+        "realm": "blackrock",
+        "realmRegion": "eu",
+        "class": "Demon Hunter",
+        "spec": "Havoc",
+        "role": "dps"
+      },
+      {
+        "name": "Ironfulry",
+        "realm": "nemesis",
+        "realmRegion": "eu",
+        "class": "Druid",
+        "spec": "Guardian",
+        "role": "tank"
+      },
+      {
+        "name": "Freetoni",
+        "realm": "blackrock",
+        "realmRegion": "eu",
+        "class": "Paladin",
+        "spec": "Holy",
+        "role": "healer"
+      }
+    ],
+    "enemyForcesRequired": 687,
+    "routeKey": "AErP2RQ",
+    "keystoneUrl": "https://keystone.guru/route/temple-of-sethraliss/AErP2RQ",
+    "wclReport": "Y1hCRq4rJBwNHK2y",
+    "wclFight": 11,
+    "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 5,
+            "clones": [
+              2,
+              3,
+              12,
+              10
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              8,
+              3
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              23,
+              24
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              17
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 30,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 31,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              21
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              13
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 6,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              13
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              10,
+              9
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 9,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 3,
+            "clones": [
+              4,
+              3
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              3
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              18
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              3
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              1,
+              5
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              1,
+              6
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              5,
+              4,
+              8
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 7,
+            "clones": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              7,
+              6
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 13,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 14,
+            "clones": [
+              4,
+              1
+            ]
+          },
+          {
+            "enemy": 19,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              4,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 15,
+            "clones": [
+              5,
+              6
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 33,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 16,
+            "clones": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 41,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 24,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 45,
+            "clones": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 24,
+            "clones": [
+              2
+            ]
+          },
+          {
+            "enemy": 45,
+            "clones": [
+              3,
+              4
+            ]
+          },
+          {
+            "enemy": 42,
+            "clones": [
+              8,
+              7,
+              5,
+              6,
+              10,
+              9,
+              12,
+              11
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 35,
+            "clones": [
+              3,
+              1,
+              4,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 38,
+            "clones": [
+              1,
+              2
+            ]
+          },
+          {
+            "enemy": 39,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 40,
+            "clones": [
+              1,
+              3,
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 36,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 18,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "enemyForces": 690,
+    "filled": 2
+  },
+  {
     "id": "rio-27021728",
     "source": "raider.io",
     "url": "https://raider.io/mythic-plus-runs/season-mn-2/27021728-21-temple-of-sethraliss",
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 7938,
+    "rank": 8131,
     "region": "world",
     "bracket": "mid",
     "tier": "fast",
@@ -4579,7 +5525,7 @@
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 13606,
+    "rank": 13868,
     "region": "world",
     "bracket": "mid",
     "tier": "slow",
@@ -4641,7 +5587,7 @@
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 19330,
+    "rank": 19632,
     "region": "world",
     "bracket": "mid",
     "tier": "fast",
@@ -4697,75 +5643,13 @@
     "keystoneUrl": "https://keystone.guru/route/temple-of-sethraliss/fmmWDWS"
   },
   {
-    "id": "rio-18807150",
-    "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/18807150-20-temple-of-sethraliss",
-    "challengeModeId": 250,
-    "dungeonEnglishName": "Temple of Sethraliss",
-    "mdtDungeonIdx": 20,
-    "rank": 19725,
-    "region": "world",
-    "bracket": "mid",
-    "tier": "slow",
-    "keyLevel": 20,
-    "clearSeconds": 1649,
-    "clearMs": 1649100,
-    "completedAt": "2026-10-06T19:52:40.000Z",
-    "onTime": true,
-    "roster": [
-      {
-        "name": "Зелебобич",
-        "realm": "soulflayer",
-        "realmRegion": "eu",
-        "class": "Paladin",
-        "spec": "Holy",
-        "role": "healer"
-      },
-      {
-        "name": "Raevemaeve",
-        "realm": "tarren-mill",
-        "realmRegion": "eu",
-        "class": "Mage",
-        "spec": "Arcane",
-        "role": "dps"
-      },
-      {
-        "name": "Nozaråshi",
-        "realm": "silvermoon",
-        "realmRegion": "eu",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "role": "dps"
-      },
-      {
-        "name": "Дворфео",
-        "realm": "eversong",
-        "realmRegion": "eu",
-        "class": "Warrior",
-        "spec": "Arms",
-        "role": "dps"
-      },
-      {
-        "name": "Strafeadmin-309214711",
-        "realm": "silvermoon",
-        "realmRegion": "eu",
-        "class": "Druid",
-        "spec": "Guardian",
-        "role": "tank"
-      }
-    ],
-    "enemyForcesRequired": 687,
-    "routeKey": "VUXxE1N",
-    "keystoneUrl": "https://keystone.guru/route/temple-of-sethraliss/VUXxE1N"
-  },
-  {
     "id": "rio-21183495",
     "source": "raider.io",
     "url": "https://raider.io/mythic-plus-runs/season-mn-2/21183495-19-temple-of-sethraliss",
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 10060,
+    "rank": 10169,
     "region": "eu",
     "bracket": "mid",
     "tier": "fast",
@@ -4827,7 +5711,7 @@
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 6847,
+    "rank": 6907,
     "region": "us",
     "bracket": "mid",
     "tier": "slow",
@@ -4889,7 +5773,7 @@
     "challengeModeId": 250,
     "dungeonEnglishName": "Temple of Sethraliss",
     "mdtDungeonIdx": 20,
-    "rank": 9106,
+    "rank": 9170,
     "region": "us",
     "bracket": "mid",
     "tier": "fast",
@@ -5396,525 +6280,5 @@
       }
     ],
     "enemyForces": 690
-  },
-  {
-    "id": "rio-20070382",
-    "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/20070382-18-temple-of-sethraliss",
-    "challengeModeId": 250,
-    "dungeonEnglishName": "Temple of Sethraliss",
-    "mdtDungeonIdx": 20,
-    "rank": 13129,
-    "region": "us",
-    "bracket": "mid",
-    "tier": "slow",
-    "keyLevel": 18,
-    "clearSeconds": 1798,
-    "clearMs": 1797598,
-    "completedAt": "2026-10-12T00:27:14.000Z",
-    "onTime": true,
-    "roster": [
-      {
-        "name": "Anewdawn",
-        "realm": "thrall",
-        "realmRegion": "us",
-        "class": "Paladin",
-        "spec": "Holy",
-        "role": "healer"
-      },
-      {
-        "name": "Shaliman-200274729",
-        "realm": "wyrmrest-accord",
-        "realmRegion": "us",
-        "class": "Demon Hunter",
-        "spec": "Vengeance",
-        "role": "tank"
-      },
-      {
-        "name": "Shadaddy",
-        "realm": "arathor",
-        "realmRegion": "us",
-        "class": "Mage",
-        "spec": "Arcane",
-        "role": "dps"
-      },
-      {
-        "name": "Ghst",
-        "realm": "stormrage",
-        "realmRegion": "us",
-        "class": "Paladin",
-        "spec": "Retribution",
-        "role": "dps"
-      },
-      {
-        "name": "Duzaomaligno",
-        "realm": "stormrage",
-        "realmRegion": "us",
-        "class": "Warlock",
-        "spec": "Demonology",
-        "role": "dps"
-      }
-    ],
-    "enemyForcesRequired": 687,
-    "routeKey": "vSAoyRO",
-    "keystoneUrl": "https://keystone.guru/route/temple-of-sethraliss/vSAoyRO",
-    "wclReport": "K7cmpG6tATXRyQ2L",
-    "wclFight": 3,
-    "pulls": [
-      {
-        "enemies": [
-          {
-            "enemy": 1,
-            "clones": [
-              8,
-              24,
-              23
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              8,
-              17
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              2,
-              3,
-              12
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              8
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 4,
-            "clones": [
-              3
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              7,
-              6
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              10,
-              5
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              20
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              13
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 30,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 31,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 6,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              13
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              5
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 10,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 9,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              9,
-              10
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 8,
-            "clones": [
-              3
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              18
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              3
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 11,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 7,
-            "clones": [
-              4
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              5,
-              4,
-              8
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              5
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              6
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              19
-            ]
-          },
-          {
-            "enemy": 11,
-            "clones": [
-              6
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 6,
-            "clones": [
-              7
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              7,
-              5,
-              6
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              6,
-              7
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              6
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 13,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 14,
-            "clones": [
-              4,
-              1
-            ]
-          },
-          {
-            "enemy": 19,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 15,
-            "clones": [
-              4,
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 14,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 15,
-            "clones": [
-              6,
-              5
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 33,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 16,
-            "clones": [
-              1,
-              2,
-              3,
-              4,
-              5,
-              10
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 41,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 24,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 45,
-            "clones": [
-              1,
-              2
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 24,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 45,
-            "clones": [
-              3,
-              4
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 42,
-            "clones": [
-              5,
-              8,
-              6,
-              7,
-              10,
-              9,
-              11,
-              12
-            ]
-          },
-          {
-            "enemy": 17,
-            "clones": [
-              6
-            ]
-          },
-          {
-            "enemy": 35,
-            "clones": [
-              3,
-              2,
-              4,
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 36,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 38,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 39,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 40,
-            "clones": [
-              1,
-              2,
-              3,
-              4
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 38,
-            "clones": [
-              2
-            ]
-          },
-          {
-            "enemy": 18,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      }
-    ],
-    "enemyForces": 695,
-    "filled": 1
   }
 ]
