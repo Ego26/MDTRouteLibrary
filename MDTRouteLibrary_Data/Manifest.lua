@@ -3,10 +3,10 @@
 local R = MDTRouteLibrary
 
 R:SetManifest({
-    build = "2026-12-26",
+    build = "2026-12-27",
     season = "Midnight Season 2",
     mdtVersion = "6.3.38",
-    routeCount = 62,
+    routeCount = 69,
     dungeonCount = 8,
     sources = {
         "community",
