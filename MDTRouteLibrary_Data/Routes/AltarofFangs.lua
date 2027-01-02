@@ -3,162 +3,6 @@
 local R = MDTRouteLibrary
 
 R:RegisterRoute({
-    id = "rio-21373625",
-    source = "raider.io",
-    pulls = {
-        {
-            enemies = {
-                { enemy = 11, clones = { 7, 6, 10, 9, 8, 12, 13, 11, 14, 15 } },
-                { enemy = 7, clones = { 6, 7, 11, 21 } },
-                { enemy = 10, clones = { 1 } },
-                { enemy = 6, clones = { 6, 5, 9 } },
-                { enemy = 1, clones = { 2 } },
-            },
-            forces = 101,
-            cumulative = 101,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 13, 5, 9, 8 } },
-                { enemy = 6, clones = { 1, 2, 8 } },
-                { enemy = 1, clones = { 1 } },
-            },
-            forces = 66,
-            cumulative = 167,
-        },
-        {
-            enemies = {
-                { enemy = 6, clones = { 14, 13 } },
-                { enemy = 7, clones = { 19, 17, 18, 20 } },
-                { enemy = 11, clones = { 25, 27, 26, 28 } },
-                { enemy = 1, clones = { 4 } },
-                { enemy = 10, clones = { 3, 2 } },
-            },
-            forces = 113,
-            cumulative = 280,
-        },
-        {
-            enemies = {
-                { enemy = 1, clones = { 3 } },
-                { enemy = 11, clones = { 22, 24, 23 } },
-                { enemy = 7, clones = { 14, 15 } },
-                { enemy = 6, clones = { 11, 12 } },
-            },
-            forces = 52,
-            cumulative = 332,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 2, 4, 1, 3, 12 } },
-                { enemy = 11, clones = { 16, 17, 18 } },
-                { enemy = 14, clones = { 1 } },
-            },
-            forces = 28,
-            cumulative = 360,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 2, clones = { 15, 14, 16, 8, 6, 10, 9, 1, 7 } },
-                { enemy = 3, clones = { 8, 9 } },
-                { enemy = 12, clones = { 2 } },
-            },
-            forces = 84,
-            cumulative = 444,
-        },
-        {
-            enemies = {
-                { enemy = 12, clones = { 3 } },
-                { enemy = 3, clones = { 10, 11 } },
-                { enemy = 2, clones = { 13, 12, 11 } },
-            },
-            forces = 54,
-            cumulative = 498,
-        },
-        {
-            enemies = {
-                { enemy = 3, clones = { 4 } },
-                { enemy = 2, clones = { 4, 2, 5 } },
-                { enemy = 15, clones = { 1 } },
-            },
-            forces = 22,
-            cumulative = 520,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 3, clones = { 15, 12, 13 } },
-                { enemy = 13, clones = { 1, 3, 2 } },
-            },
-            forces = 36,
-            cumulative = 556,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 4, 5 } },
-                { enemy = 9, clones = { 1 } },
-                { enemy = 3, clones = { 14 } },
-            },
-            forces = 47,
-            cumulative = 603,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 9, 7, 8, 11, 6, 10 } },
-                { enemy = 8, clones = { 2 } },
-                { enemy = 5, clones = { 18, 13, 17, 15, 16, 14 } },
-            },
-            forces = 61,
-            cumulative = 664,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 14, 15, 19, 18, 16, 17 } },
-                { enemy = 10, clones = { 4 } },
-                { enemy = 6, clones = { 16, 15 } },
-            },
-            forces = 69,
-            cumulative = 733,
-        },
-        {
-            enemies = {
-                { enemy = 8, clones = { 4 } },
-                { enemy = 1, clones = { 6, 5 } },
-                { enemy = 13, clones = { 20, 21 } },
-            },
-            forces = 85,
-            cumulative = 818,
-        },
-    },
-    enemyForces = 818,
-    wclReport = "PvVjg97dyrq2Fnb6",
-    wclFight = 35,
-    title = "+20 · 24:29",
-    author = "Guardian Druid",
-    url = "https://raider.io/mythic-plus-runs/season-mn-2/21373625-20-altar-of-fangs",
-    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/Gku5AzE",
-    challengeModeId = 588,
-    dungeonEnglishName = "Altar of Fangs",
-    mdtDungeonIdx = 164,
-    keyLevelMin = 20,
-    keyLevel = 20,
-    clearSeconds = 1469,
-    onTime = true,
-    rank = 4382,
-    region = "eu",
-    bracket = "mid",
-    tier = "fast",
-    roster = {
-        { name = "Shadovworrio", class = "Warrior", spec = "Arms", role = "dps" },
-        { name = "Baralan", class = "Shaman", spec = "Restoration", role = "healer" },
-        { name = "Vespionr", class = "Rogue", spec = "Subtlety", role = "dps" },
-        { name = "Azortharion", class = "Hunter", spec = "Beast Mastery", role = "dps" },
-        { name = "Snakeshift", class = "Druid", spec = "Guardian", role = "tank" },
-    },
-    enemyForcesRequired = 817,
-})
-
-R:RegisterRoute({
     id = "rio-21531249",
     source = "raider.io",
     pulls = {
@@ -305,7 +149,7 @@ R:RegisterRoute({
     keyLevel = 18,
     clearSeconds = 1419,
     onTime = true,
-    rank = 9234,
+    rank = 9318,
     region = "us",
     bracket = "mid",
     tier = "fast",
@@ -315,6 +159,973 @@ R:RegisterRoute({
         { name = "Zyrhe", class = "Shaman", spec = "Restoration", role = "healer" },
         { name = "Loveswarrior", class = "Warrior", spec = "Arms", role = "dps" },
         { name = "Damass", class = "Rogue", spec = "Subtlety", role = "dps" },
+    },
+    enemyForcesRequired = 817,
+})
+
+R:RegisterRoute({
+    id = "rio-22364319",
+    source = "raider.io",
+    pulls = {
+        {
+            enemies = {
+                { enemy = 11, clones = { 14, 12, 13, 15, 11, 21, 20, 19 } },
+                { enemy = 7, clones = { 11, 7, 21, 6 } },
+                { enemy = 6, clones = { 6, 4, 3, 9, 5 } },
+                { enemy = 10, clones = { 1 } },
+                { enemy = 1, clones = { 2 } },
+            },
+            forces = 113,
+            cumulative = 113,
+        },
+        {
+            enemies = {
+                { enemy = 6, clones = { 2, 1, 8 } },
+                { enemy = 7, clones = { 8, 9 } },
+                { enemy = 1, clones = { 1 } },
+            },
+            forces = 56,
+            cumulative = 169,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 13, 12, 17, 18, 19, 20 } },
+                { enemy = 11, clones = { 26, 28, 27, 25 } },
+                { enemy = 6, clones = { 14, 13 } },
+                { enemy = 1, clones = { 4 } },
+                { enemy = 10, clones = { 3, 2 } },
+            },
+            forces = 123,
+            cumulative = 292,
+        },
+        {
+            enemies = {
+                { enemy = 11, clones = { 22, 24 } },
+                { enemy = 7, clones = { 14, 15 } },
+                { enemy = 6, clones = { 12, 11 } },
+                { enemy = 1, clones = { 3 } },
+            },
+            forces = 51,
+            cumulative = 343,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 3, 4, 2, 1, 5 } },
+                { enemy = 11, clones = { 18, 23, 17, 16 } },
+                { enemy = 14, clones = { 1 } },
+            },
+            forces = 29,
+            cumulative = 372,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 2, clones = { 14, 3, 16, 8, 9, 10, 7, 6 } },
+                { enemy = 3, clones = { 8, 9 } },
+                { enemy = 12, clones = { 2 } },
+            },
+            forces = 79,
+            cumulative = 451,
+        },
+        {
+            enemies = {
+                { enemy = 2, clones = { 5, 1, 2, 12, 13, 11 } },
+                { enemy = 3, clones = { 11, 10 } },
+                { enemy = 12, clones = { 3 } },
+            },
+            forces = 69,
+            cumulative = 520,
+        },
+        {
+            enemies = {
+                { enemy = 15, clones = { 1 } },
+            },
+            forces = 0,
+            cumulative = 520,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 12, 13, 15 } },
+                { enemy = 13, clones = { 2, 3, 1 } },
+            },
+            forces = 36,
+            cumulative = 556,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 4, 5 } },
+                { enemy = 3, clones = { 14 } },
+                { enemy = 9, clones = { 1 } },
+            },
+            forces = 47,
+            cumulative = 603,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 7, 10, 11, 8, 6, 9 } },
+                { enemy = 8, clones = { 2 } },
+                { enemy = 5, clones = { 15, 13, 18, 17, 16, 14 } },
+            },
+            forces = 61,
+            cumulative = 664,
+        },
+        {
+            enemies = {
+                { enemy = 10, clones = { 4 } },
+                { enemy = 13, clones = { 18, 19, 16, 17 } },
+                { enemy = 6, clones = { 15, 16 } },
+            },
+            forces = 59,
+            cumulative = 723,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 14, 15, 20, 21 } },
+                { enemy = 8, clones = { 4 } },
+                { enemy = 1, clones = { 5, 6 } },
+            },
+            forces = 95,
+            cumulative = 818,
+        },
+    },
+    enemyForces = 818,
+    wclReport = "ratkMT9VF7pGhvP1",
+    wclFight = 4,
+    filled = 1,
+    title = "+23 · 29:21",
+    author = "Guardian Druid",
+    url = "https://raider.io/mythic-plus-runs/season-mn-2/22364319-23-altar-of-fangs",
+    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/UTzyNeg",
+    challengeModeId = 588,
+    dungeonEnglishName = "Altar of Fangs",
+    mdtDungeonIdx = 164,
+    keyLevelMin = 23,
+    keyLevel = 23,
+    clearSeconds = 1761,
+    onTime = true,
+    rank = 1636,
+    region = "world",
+    bracket = "high",
+    tier = "slow",
+    roster = {
+        { name = "Venkz", class = "Mage", spec = "Arcane", role = "dps" },
+        { name = "Capstab", class = "Rogue", spec = "Subtlety", role = "dps" },
+        { name = "Alubear", class = "Druid", spec = "Guardian", role = "tank" },
+        { name = "Svinehunden", class = "Paladin", spec = "Holy", role = "healer" },
+        { name = "Juky", class = "Shaman", spec = "Elemental", role = "dps" },
+    },
+    enemyForcesRequired = 817,
+})
+
+R:RegisterRoute({
+    id = "rio-22459607",
+    source = "raider.io",
+    pulls = {
+        {
+            enemies = {
+                { enemy = 11, clones = { 6, 8, 10, 9, 7, 11, 12, 13, 14, 15 } },
+                { enemy = 7, clones = { 6, 7, 21, 11 } },
+                { enemy = 10, clones = { 1 } },
+                { enemy = 6, clones = { 6, 5, 9 } },
+                { enemy = 1, clones = { 2 } },
+            },
+            forces = 101,
+            cumulative = 101,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 12, 13, 9, 8 } },
+                { enemy = 6, clones = { 2, 1, 8 } },
+                { enemy = 1, clones = { 1 } },
+            },
+            forces = 66,
+            cumulative = 167,
+        },
+        {
+            enemies = {
+                { enemy = 1, clones = { 4 } },
+                { enemy = 6, clones = { 14, 13 } },
+                { enemy = 11, clones = { 27, 25, 26, 28 } },
+                { enemy = 7, clones = { 19, 20 } },
+                { enemy = 10, clones = { 3, 2 } },
+            },
+            forces = 103,
+            cumulative = 270,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 18, 17, 14, 15 } },
+                { enemy = 6, clones = { 11, 12 } },
+                { enemy = 1, clones = { 3 } },
+                { enemy = 11, clones = { 22, 23, 24 } },
+            },
+            forces = 62,
+            cumulative = 332,
+        },
+        {
+            enemies = {
+                { enemy = 11, clones = { 16, 18, 17 } },
+                { enemy = 7, clones = { 3, 5, 4, 2, 1 } },
+                { enemy = 14, clones = { 1 } },
+            },
+            forces = 28,
+            cumulative = 360,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 2, clones = { 14, 16, 3, 8, 7, 6, 10, 9 } },
+                { enemy = 3, clones = { 8, 9 } },
+                { enemy = 12, clones = { 2 } },
+            },
+            forces = 79,
+            cumulative = 439,
+        },
+        {
+            enemies = {
+                { enemy = 12, clones = { 3 } },
+                { enemy = 3, clones = { 10, 11 } },
+                { enemy = 2, clones = { 13, 11, 12 } },
+            },
+            forces = 54,
+            cumulative = 493,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 4 } },
+                { enemy = 2, clones = { 5, 2, 1, 4 } },
+                { enemy = 15, clones = { 1 } },
+            },
+            forces = 27,
+            cumulative = 520,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 1, 2, 3 } },
+                { enemy = 3, clones = { 12, 15, 13 } },
+            },
+            forces = 36,
+            cumulative = 556,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 14 } },
+                { enemy = 13, clones = { 4, 5 } },
+                { enemy = 9, clones = { 1 } },
+            },
+            forces = 47,
+            cumulative = 603,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 8, 11, 10, 9, 6, 7 } },
+                { enemy = 8, clones = { 2 } },
+                { enemy = 5, clones = { 16, 15, 17, 13, 18, 14 } },
+            },
+            forces = 61,
+            cumulative = 664,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 15, 14, 19, 18, 17, 16 } },
+                { enemy = 10, clones = { 4 } },
+                { enemy = 6, clones = { 15, 16 } },
+            },
+            forces = 69,
+            cumulative = 733,
+        },
+        {
+            enemies = {
+                { enemy = 8, clones = { 4 } },
+                { enemy = 1, clones = { 6, 5 } },
+                { enemy = 13, clones = { 20, 21 } },
+            },
+            forces = 85,
+            cumulative = 818,
+        },
+    },
+    enemyForces = 818,
+    wclReport = "NDzYBfP7VjMta9JQ",
+    wclFight = 2,
+    filled = 1,
+    title = "+21 · 24:52",
+    author = "Guardian Druid",
+    url = "https://raider.io/mythic-plus-runs/season-mn-2/22459607-21-altar-of-fangs",
+    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/1dieQfI",
+    challengeModeId = 588,
+    dungeonEnglishName = "Altar of Fangs",
+    mdtDungeonIdx = 164,
+    keyLevelMin = 21,
+    keyLevel = 21,
+    clearSeconds = 1492,
+    onTime = true,
+    rank = 9708,
+    region = "world",
+    bracket = "mid",
+    tier = "fast",
+    roster = {
+        { name = "Shadovworrio", class = "Warrior", spec = "Arms", role = "dps" },
+        { name = "Baralan", class = "Shaman", spec = "Restoration", role = "healer" },
+        { name = "Vespionr", class = "Rogue", spec = "Subtlety", role = "dps" },
+        { name = "Azortharion", class = "Hunter", spec = "Beast Mastery", role = "dps" },
+        { name = "Snakeshift", class = "Druid", spec = "Guardian", role = "tank" },
+    },
+    enemyForcesRequired = 817,
+})
+
+R:RegisterRoute({
+    id = "rio-22736783",
+    source = "raider.io",
+    pulls = {
+        {
+            enemies = {
+                { enemy = 11, clones = { 14, 11, 15, 12, 13 } },
+                { enemy = 7, clones = { 21, 11, 7, 6 } },
+                { enemy = 6, clones = { 9, 5, 6 } },
+                { enemy = 1, clones = { 2 } },
+                { enemy = 10, clones = { 1 } },
+            },
+            forces = 96,
+            cumulative = 96,
+        },
+        {
+            enemies = {
+                { enemy = 11, clones = { 21, 19, 20 } },
+                { enemy = 6, clones = { 4, 3, 8 } },
+                { enemy = 7, clones = { 9, 8 } },
+                { enemy = 1, clones = { 1 } },
+            },
+            forces = 59,
+            cumulative = 155,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 13, 12, 20, 19 } },
+                { enemy = 11, clones = { 26, 27, 28, 25 } },
+                { enemy = 6, clones = { 14, 13 } },
+                { enemy = 1, clones = { 4 } },
+            },
+            forces = 63,
+            cumulative = 218,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 17, 18 } },
+                { enemy = 10, clones = { 3, 2 } },
+            },
+            forces = 60,
+            cumulative = 278,
+        },
+        {
+            enemies = {
+                { enemy = 11, clones = { 23, 24, 22 } },
+                { enemy = 1, clones = { 3 } },
+                { enemy = 6, clones = { 12, 11 } },
+                { enemy = 7, clones = { 15, 14 } },
+            },
+            forces = 52,
+            cumulative = 330,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 3, 4, 2, 1, 5 } },
+                { enemy = 11, clones = { 18, 17, 16 } },
+                { enemy = 14, clones = { 1 } },
+            },
+            forces = 28,
+            cumulative = 358,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 2, clones = { 14, 15, 16, 4, 6, 3, 5, 1, 2, 7 } },
+                { enemy = 3, clones = { 1, 4 } },
+                { enemy = 12, clones = { 2 } },
+            },
+            forces = 89,
+            cumulative = 447,
+        },
+        {
+            enemies = {
+                { enemy = 2, clones = { 10, 9 } },
+                { enemy = 3, clones = { 9 } },
+            },
+            forces = 17,
+            cumulative = 464,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 11, 10 } },
+                { enemy = 12, clones = { 3 } },
+                { enemy = 2, clones = { 11, 12, 13 } },
+            },
+            forces = 54,
+            cumulative = 518,
+        },
+        {
+            enemies = {
+                { enemy = 15, clones = { 1 } },
+            },
+            forces = 0,
+            cumulative = 518,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 15, 12, 13, 14 } },
+                { enemy = 13, clones = { 3, 2, 1 } },
+            },
+            forces = 43,
+            cumulative = 561,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 5, 4 } },
+                { enemy = 9, clones = { 1 } },
+            },
+            forces = 40,
+            cumulative = 601,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 10, 11, 7, 9, 12, 8, 6, 13 } },
+                { enemy = 5, clones = { 18, 14, 16, 15, 17, 13 } },
+                { enemy = 8, clones = { 2 } },
+            },
+            forces = 71,
+            cumulative = 672,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 14, 15, 19, 18 } },
+                { enemy = 10, clones = { 4 } },
+                { enemy = 6, clones = { 16, 15 } },
+            },
+            forces = 59,
+            cumulative = 731,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 16, 17, 21, 20 } },
+                { enemy = 8, clones = { 4 } },
+                { enemy = 1, clones = { 6, 5 } },
+            },
+            forces = 95,
+            cumulative = 826,
+        },
+    },
+    enemyForces = 826,
+    wclReport = "8NrbMp7d3kYwxQAH",
+    wclFight = 4,
+    title = "+17 · 21:33",
+    author = "Guardian Druid",
+    url = "https://raider.io/mythic-plus-runs/season-mn-2/22736783-17-altar-of-fangs",
+    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/0wR5ID9",
+    challengeModeId = 588,
+    dungeonEnglishName = "Altar of Fangs",
+    mdtDungeonIdx = 164,
+    keyLevelMin = 17,
+    keyLevel = 17,
+    clearSeconds = 1293,
+    onTime = true,
+    rank = 17226,
+    region = "us",
+    bracket = "mid",
+    tier = "fast",
+    roster = {
+        { name = "Cmprogue", class = "Rogue", spec = "Subtlety", role = "dps" },
+        { name = "Monkeflip", class = "Monk", spec = "Windwalker", role = "dps" },
+        { name = "Samábear", class = "Druid", spec = "Guardian", role = "tank" },
+        { name = "Dethorok", class = "Hunter", spec = "Beast Mastery", role = "dps" },
+        { name = "Pelpotem", class = "Shaman", spec = "Restoration", role = "healer" },
+    },
+    enemyForcesRequired = 817,
+})
+
+R:RegisterRoute({
+    id = "rio-23973633",
+    source = "raider.io",
+    pulls = {
+        {
+            enemies = {
+                { enemy = 6, clones = { 1, 2, 8, 5 } },
+                { enemy = 7, clones = { 8, 9, 6, 5 } },
+                { enemy = 1, clones = { 1 } },
+                { enemy = 10, clones = { 1 } },
+            },
+            forces = 98,
+            cumulative = 98,
+        },
+        {
+            enemies = {
+                { enemy = 11, clones = { 11, 12, 14, 13, 15, 20, 21, 19 } },
+                { enemy = 7, clones = { 11, 21, 1, 7 } },
+                { enemy = 1, clones = { 2 } },
+                { enemy = 6, clones = { 9, 4, 3, 6 } },
+            },
+            forces = 81,
+            cumulative = 179,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 17, 18, 20, 19 } },
+                { enemy = 1, clones = { 4 } },
+                { enemy = 6, clones = { 13, 14 } },
+                { enemy = 11, clones = { 26, 27, 25, 28 } },
+                { enemy = 10, clones = { 2, 3 } },
+            },
+            forces = 113,
+            cumulative = 292,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 15, 14 } },
+                { enemy = 1, clones = { 3 } },
+                { enemy = 6, clones = { 11, 12 } },
+                { enemy = 11, clones = { 22, 23, 24 } },
+            },
+            forces = 52,
+            cumulative = 344,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 4, 2, 3, 12, 13 } },
+                { enemy = 11, clones = { 18, 16, 17 } },
+                { enemy = 14, clones = { 1 } },
+            },
+            forces = 28,
+            cumulative = 372,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 2, clones = { 3, 14, 16, 8, 9, 10, 7, 6, 15 } },
+                { enemy = 3, clones = { 8, 9 } },
+                { enemy = 12, clones = { 2 } },
+            },
+            forces = 84,
+            cumulative = 456,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 11, 10 } },
+                { enemy = 12, clones = { 3 } },
+                { enemy = 2, clones = { 13, 12, 11 } },
+            },
+            forces = 54,
+            cumulative = 510,
+        },
+        {
+            enemies = {
+                { enemy = 2, clones = { 2, 1, 4, 5 } },
+                { enemy = 3, clones = { 4 } },
+                { enemy = 15, clones = { 1 } },
+            },
+            forces = 27,
+            cumulative = 537,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 12, 13, 15, 14 } },
+                { enemy = 13, clones = { 2, 3, 1 } },
+            },
+            forces = 43,
+            cumulative = 580,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 5, 4 } },
+                { enemy = 9, clones = { 1 } },
+            },
+            forces = 40,
+            cumulative = 620,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 11, 10 } },
+                { enemy = 5, clones = { 16, 18, 17, 14, 15, 13 } },
+                { enemy = 8, clones = { 2 } },
+            },
+            forces = 41,
+            cumulative = 661,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 9, 6, 7, 8, 18, 19 } },
+                { enemy = 10, clones = { 4 } },
+                { enemy = 6, clones = { 16, 15 } },
+            },
+            forces = 69,
+            cumulative = 730,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 15, 14, 20, 21 } },
+                { enemy = 8, clones = { 4 } },
+                { enemy = 1, clones = { 6, 5 } },
+            },
+            forces = 95,
+            cumulative = 825,
+        },
+    },
+    enemyForces = 825,
+    wclReport = "FhkbMH1admyqxBJX",
+    wclFight = 23,
+    filled = 1,
+    title = "+20 · 24:35",
+    author = "Blood Death Knight",
+    url = "https://raider.io/mythic-plus-runs/season-mn-2/23973633-20-altar-of-fangs",
+    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/YtFcNlk",
+    challengeModeId = 588,
+    dungeonEnglishName = "Altar of Fangs",
+    mdtDungeonIdx = 164,
+    keyLevelMin = 20,
+    keyLevel = 20,
+    clearSeconds = 1475,
+    onTime = true,
+    rank = 2103,
+    region = "us",
+    bracket = "mid",
+    tier = "fast",
+    roster = {
+        { name = "Forrestgrips", class = "Death Knight", spec = "Blood", role = "tank" },
+        { name = "Noxiv", class = "Warrior", spec = "Arms", role = "dps" },
+        { name = "Khawarr", class = "Warrior", spec = "Arms", role = "dps" },
+        { name = "Metapig", class = "Evoker", spec = "Preservation", role = "healer" },
+        { name = "Kungtide", class = "Shaman", spec = "Elemental", role = "dps" },
+    },
+    enemyForcesRequired = 817,
+})
+
+R:RegisterRoute({
+    id = "rio-24504150",
+    source = "raider.io",
+    pulls = {
+        {
+            enemies = {
+                { enemy = 11, clones = { 17, 16, 18 } },
+                { enemy = 7, clones = { 5, 7, 1, 6, 2, 3, 4 } },
+                { enemy = 6, clones = { 6, 5 } },
+                { enemy = 10, clones = { 1 } },
+            },
+            forces = 77,
+            cumulative = 77,
+        },
+        {
+            enemies = {
+                { enemy = 6, clones = { 1, 2, 8 } },
+                { enemy = 7, clones = { 8, 9 } },
+                { enemy = 1, clones = { 1 } },
+            },
+            forces = 56,
+            cumulative = 133,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 11, 21 } },
+                { enemy = 1, clones = { 2 } },
+                { enemy = 6, clones = { 9, 3, 4 } },
+                { enemy = 11, clones = { 19, 20, 21 } },
+            },
+            forces = 59,
+            cumulative = 192,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 13, 12, 18, 17 } },
+                { enemy = 10, clones = { 2, 3 } },
+            },
+            forces = 70,
+            cumulative = 262,
+        },
+        {
+            enemies = {
+                { enemy = 6, clones = { 13, 14 } },
+                { enemy = 7, clones = { 19, 20 } },
+                { enemy = 1, clones = { 4 } },
+                { enemy = 11, clones = { 25, 27, 28, 26 } },
+            },
+            forces = 53,
+            cumulative = 315,
+        },
+        {
+            enemies = {
+                { enemy = 6, clones = { 12, 11 } },
+                { enemy = 7, clones = { 14, 15 } },
+                { enemy = 1, clones = { 3 } },
+                { enemy = 11, clones = { 23, 24, 22 } },
+            },
+            forces = 52,
+            cumulative = 367,
+        },
+        {
+            enemies = {
+                { enemy = 14, clones = { 1 } },
+            },
+            forces = 0,
+            cumulative = 367,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 2, clones = { 16, 14, 15, 3, 4 } },
+                { enemy = 3, clones = { 1, 4, 3 } },
+                { enemy = 12, clones = { 1 } },
+            },
+            forces = 71,
+            cumulative = 438,
+        },
+        {
+            enemies = {
+                { enemy = 2, clones = { 2, 1, 5, 6, 10, 9, 8 } },
+                { enemy = 12, clones = { 2 } },
+                { enemy = 3, clones = { 9 } },
+            },
+            forces = 67,
+            cumulative = 505,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 10, 11 } },
+                { enemy = 12, clones = { 3 } },
+                { enemy = 2, clones = { 13, 12, 11 } },
+            },
+            forces = 54,
+            cumulative = 559,
+        },
+        {
+            enemies = {
+                { enemy = 15, clones = { 1 } },
+            },
+            forces = 0,
+            cumulative = 559,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 15, 12, 13, 14 } },
+                { enemy = 13, clones = { 1, 3, 2 } },
+            },
+            forces = 43,
+            cumulative = 602,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 5, 4 } },
+                { enemy = 9, clones = { 1 } },
+            },
+            forces = 40,
+            cumulative = 642,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 11, 10, 14, 15, 18, 19 } },
+                { enemy = 8, clones = { 2 } },
+                { enemy = 5, clones = { 18, 15, 16, 13, 14, 17 } },
+                { enemy = 10, clones = { 4 } },
+                { enemy = 6, clones = { 15, 16 } },
+            },
+            forces = 100,
+            cumulative = 742,
+        },
+        {
+            enemies = {
+                { enemy = 8, clones = { 4 } },
+                { enemy = 1, clones = { 6, 5 } },
+                { enemy = 13, clones = { 20, 21 } },
+            },
+            forces = 85,
+            cumulative = 827,
+        },
+    },
+    enemyForces = 827,
+    wclReport = "mBcdLkMw9j684zgT",
+    wclFight = 1,
+    title = "+14 · 20:35",
+    author = "Protection Paladin",
+    url = "https://raider.io/mythic-plus-runs/season-mn-2/24504150-14-altar-of-fangs",
+    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/onfJcCc",
+    challengeModeId = 588,
+    dungeonEnglishName = "Altar of Fangs",
+    mdtDungeonIdx = 164,
+    keyLevelMin = 14,
+    keyLevel = 14,
+    clearSeconds = 1235,
+    onTime = true,
+    rank = 7014,
+    region = "tw",
+    bracket = "low",
+    tier = "fast",
+    roster = {
+        { name = "Scale", class = "Mage", spec = "Arcane", role = "dps" },
+        { name = "阿爾洛斯", class = "Shaman", spec = "Elemental", role = "dps" },
+        { name = "Dreamwalker", class = "Druid", spec = "Restoration", role = "healer" },
+        { name = "Zhtomzs", class = "Warrior", spec = "Fury", role = "dps" },
+        { name = "棒槌", class = "Paladin", spec = "Protection", role = "tank" },
+    },
+    enemyForcesRequired = 817,
+})
+
+R:RegisterRoute({
+    id = "rio-24940231",
+    source = "raider.io",
+    pulls = {
+        {
+            enemies = {
+                { enemy = 11, clones = { 2, 1, 3, 4, 5 } },
+                { enemy = 6, clones = { 8, 5, 1, 2, 6 } },
+                { enemy = 7, clones = { 8, 9, 6, 7 } },
+                { enemy = 1, clones = { 1 } },
+                { enemy = 10, clones = { 1 } },
+            },
+            forces = 110,
+            cumulative = 110,
+        },
+        {
+            enemies = {
+                { enemy = 11, clones = { 14, 11, 13, 15, 12, 20, 21, 19 } },
+                { enemy = 7, clones = { 11, 21 } },
+                { enemy = 1, clones = { 2 } },
+                { enemy = 6, clones = { 9, 4, 3 } },
+            },
+            forces = 64,
+            cumulative = 174,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 13, 12, 19, 20, 17, 18 } },
+                { enemy = 1, clones = { 4 } },
+                { enemy = 6, clones = { 13, 14 } },
+                { enemy = 11, clones = { 25, 27, 26, 28 } },
+            },
+            forces = 73,
+            cumulative = 247,
+        },
+        {
+            enemies = {
+                { enemy = 10, clones = { 3, 2 } },
+            },
+            forces = 50,
+            cumulative = 297,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 15, 14 } },
+                { enemy = 6, clones = { 11, 12 } },
+                { enemy = 1, clones = { 3 } },
+                { enemy = 11, clones = { 24, 22, 23 } },
+            },
+            forces = 52,
+            cumulative = 349,
+        },
+        {
+            enemies = {
+                { enemy = 7, clones = { 4, 3, 5, 1, 2 } },
+                { enemy = 11, clones = { 17, 16, 18 } },
+                { enemy = 14, clones = { 1 } },
+            },
+            forces = 28,
+            cumulative = 377,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 2, clones = { 15, 14, 16, 3, 4, 5, 6, 10, 2, 1 } },
+                { enemy = 3, clones = { 1, 4 } },
+                { enemy = 12, clones = { 2 } },
+            },
+            forces = 89,
+            cumulative = 466,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 10, 11 } },
+                { enemy = 12, clones = { 3 } },
+                { enemy = 2, clones = { 13, 12, 11 } },
+            },
+            forces = 54,
+            cumulative = 520,
+        },
+        {
+            enemies = {
+                { enemy = 15, clones = { 1 } },
+            },
+            forces = 0,
+            cumulative = 520,
+            boss = true,
+        },
+        {
+            enemies = {
+                { enemy = 3, clones = { 12, 13, 15 } },
+                { enemy = 13, clones = { 2, 3, 1 } },
+            },
+            forces = 36,
+            cumulative = 556,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 4, 5 } },
+                { enemy = 3, clones = { 14 } },
+                { enemy = 9, clones = { 1 } },
+            },
+            forces = 47,
+            cumulative = 603,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 11, 10, 9, 7, 8, 6 } },
+                { enemy = 5, clones = { 14, 16, 18, 17, 15, 13 } },
+                { enemy = 8, clones = { 2 } },
+            },
+            forces = 61,
+            cumulative = 664,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 15, 14, 19, 18 } },
+                { enemy = 10, clones = { 4 } },
+                { enemy = 6, clones = { 15, 16 } },
+            },
+            forces = 59,
+            cumulative = 723,
+        },
+        {
+            enemies = {
+                { enemy = 13, clones = { 17, 16, 21, 20 } },
+                { enemy = 8, clones = { 4 } },
+                { enemy = 1, clones = { 6, 5 } },
+            },
+            forces = 95,
+            cumulative = 818,
+        },
+    },
+    enemyForces = 818,
+    wclReport = "XHxPmgdRcnJ1p6NA",
+    wclFight = 12,
+    title = "+22 · 26:26",
+    author = "Brewmaster Monk",
+    url = "https://raider.io/mythic-plus-runs/season-mn-2/24940231-22-altar-of-fangs",
+    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/NzHu2Kc",
+    challengeModeId = 588,
+    dungeonEnglishName = "Altar of Fangs",
+    mdtDungeonIdx = 164,
+    keyLevelMin = 22,
+    keyLevel = 22,
+    clearSeconds = 1586,
+    onTime = true,
+    rank = 2893,
+    region = "world",
+    bracket = "high",
+    tier = "fast",
+    roster = {
+        { name = "Carbz", class = "Shaman", spec = "Restoration", role = "healer" },
+        { name = "Haythor", class = "Warrior", spec = "Arms", role = "dps" },
+        { name = "Zynex", class = "Monk", spec = "Brewmaster", role = "tank" },
+        { name = "Enjoyphoenix", class = "Druid", spec = "Feral", role = "dps" },
+        { name = "Zhouu", class = "Rogue", spec = "Subtlety", role = "dps" },
     },
     enemyForcesRequired = 817,
 })
@@ -466,7 +1277,7 @@ R:RegisterRoute({
     keyLevel = 23,
     clearSeconds = 1761,
     onTime = true,
-    rank = 1580,
+    rank = 1624,
     region = "world",
     bracket = "high",
     tier = "slow",
@@ -476,333 +1287,6 @@ R:RegisterRoute({
         { name = "Zynex", class = "Monk", spec = "Brewmaster", role = "tank" },
         { name = "Enjoyphoenix", class = "Druid", spec = "Feral", role = "dps" },
         { name = "Zhouu", class = "Rogue", spec = "Subtlety", role = "dps" },
-    },
-    enemyForcesRequired = 817,
-})
-
-R:RegisterRoute({
-    id = "rio-25624183",
-    source = "raider.io",
-    pulls = {
-        {
-            enemies = {
-                { enemy = 11, clones = { 12, 15, 14, 11, 13 } },
-                { enemy = 7, clones = { 11, 21, 7, 6 } },
-                { enemy = 1, clones = { 2 } },
-                { enemy = 10, clones = { 1 } },
-                { enemy = 6, clones = { 6, 5, 9 } },
-            },
-            forces = 96,
-            cumulative = 96,
-        },
-        {
-            enemies = {
-                { enemy = 11, clones = { 1, 2, 6, 3, 10, 5, 4, 21, 19, 20, 7, 8, 9 } },
-                { enemy = 7, clones = { 9, 8 } },
-                { enemy = 1, clones = { 1 } },
-                { enemy = 6, clones = { 3, 4, 2 } },
-            },
-            forces = 69,
-            cumulative = 165,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 5, 13, 17, 18, 19, 20 } },
-                { enemy = 1, clones = { 4 } },
-                { enemy = 6, clones = { 13, 14 } },
-                { enemy = 11, clones = { 28, 25, 27, 26 } },
-            },
-            forces = 73,
-            cumulative = 238,
-        },
-        {
-            enemies = {
-                { enemy = 10, clones = { 2, 3 } },
-            },
-            forces = 50,
-            cumulative = 288,
-        },
-        {
-            enemies = {
-                { enemy = 11, clones = { 24, 22, 23 } },
-                { enemy = 6, clones = { 12, 11 } },
-                { enemy = 7, clones = { 15, 14 } },
-                { enemy = 1, clones = { 3 } },
-            },
-            forces = 52,
-            cumulative = 340,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 2, 3, 4, 12, 1 } },
-                { enemy = 11, clones = { 17, 18, 16 } },
-                { enemy = 14, clones = { 1 } },
-            },
-            forces = 28,
-            cumulative = 368,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 2, clones = { 16, 15, 14, 3, 4, 5, 2, 10, 6, 1 } },
-                { enemy = 3, clones = { 1, 4 } },
-                { enemy = 12, clones = { 2 } },
-            },
-            forces = 89,
-            cumulative = 457,
-        },
-        {
-            enemies = {
-                { enemy = 12, clones = { 3 } },
-                { enemy = 2, clones = { 13, 11, 12 } },
-                { enemy = 3, clones = { 10, 11 } },
-            },
-            forces = 54,
-            cumulative = 511,
-        },
-        {
-            enemies = {
-                { enemy = 15, clones = { 1 } },
-            },
-            forces = 0,
-            cumulative = 511,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 3, 1, 2 } },
-                { enemy = 3, clones = { 15, 12, 13, 14 } },
-            },
-            forces = 43,
-            cumulative = 554,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 4, 5 } },
-                { enemy = 9, clones = { 1 } },
-            },
-            forces = 40,
-            cumulative = 594,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 6, 11, 10, 7, 8, 9 } },
-                { enemy = 5, clones = { 9, 16, 17, 18, 13, 14 } },
-                { enemy = 8, clones = { 2 } },
-            },
-            forces = 61,
-            cumulative = 655,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 12, 13, 14, 15, 19, 18 } },
-                { enemy = 10, clones = { 4 } },
-                { enemy = 6, clones = { 15, 16 } },
-            },
-            forces = 69,
-            cumulative = 724,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 16, 17, 21, 20 } },
-                { enemy = 8, clones = { 4 } },
-                { enemy = 1, clones = { 6, 5 } },
-            },
-            forces = 95,
-            cumulative = 819,
-        },
-    },
-    enemyForces = 819,
-    wclReport = "1tRDArqGVfwQbFvN",
-    wclFight = 3,
-    title = "+20 · 28:47",
-    author = "Guardian Druid",
-    url = "https://raider.io/mythic-plus-runs/season-mn-2/25624183-20-altar-of-fangs",
-    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/djSWsVn",
-    challengeModeId = 588,
-    dungeonEnglishName = "Altar of Fangs",
-    mdtDungeonIdx = 164,
-    keyLevelMin = 20,
-    keyLevel = 20,
-    clearSeconds = 1727,
-    onTime = true,
-    rank = 7325,
-    region = "eu",
-    bracket = "mid",
-    tier = "slow",
-    roster = {
-        { name = "Naxxmar-5188477", class = "Druid", spec = "Guardian", role = "tank" },
-        { name = "Stidi", class = "Paladin", spec = "Holy", role = "healer" },
-        { name = "Yemadha", class = "Demon Hunter", spec = "Devourer", role = "dps" },
-        { name = "Snuus", class = "Warrior", spec = "Arms", role = "dps" },
-        { name = "Steelsham", class = "Shaman", spec = "Elemental", role = "dps" },
-    },
-    enemyForcesRequired = 817,
-})
-
-R:RegisterRoute({
-    id = "rio-26154651",
-    source = "raider.io",
-    pulls = {
-        {
-            enemies = {
-                { enemy = 10, clones = { 1 } },
-                { enemy = 7, clones = { 7, 6, 3, 5, 1, 9, 2, 4, 8 } },
-                { enemy = 6, clones = { 5, 6, 8 } },
-                { enemy = 11, clones = { 18, 17, 16 } },
-                { enemy = 1, clones = { 1 } },
-            },
-            forces = 119,
-            cumulative = 119,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 12, 13, 21, 11 } },
-                { enemy = 6, clones = { 3, 4, 9 } },
-                { enemy = 11, clones = { 20, 21, 19 } },
-                { enemy = 1, clones = { 2 } },
-            },
-            forces = 69,
-            cumulative = 188,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 18, 17, 15, 14 } },
-                { enemy = 11, clones = { 22, 23, 24 } },
-                { enemy = 6, clones = { 11, 12 } },
-                { enemy = 1, clones = { 3 } },
-            },
-            forces = 62,
-            cumulative = 250,
-        },
-        {
-            enemies = {
-                { enemy = 10, clones = { 2, 3 } },
-                { enemy = 11, clones = { 28, 25, 27, 26 } },
-            },
-            forces = 54,
-            cumulative = 304,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 20, 19 } },
-                { enemy = 1, clones = { 4 } },
-                { enemy = 6, clones = { 14, 13 } },
-            },
-            forces = 49,
-            cumulative = 353,
-        },
-        {
-            enemies = {
-                { enemy = 14, clones = { 1 } },
-            },
-            forces = 0,
-            cumulative = 353,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 12, clones = { 1 } },
-                { enemy = 3, clones = { 1, 3, 8 } },
-                { enemy = 2, clones = { 2, 14, 16, 15, 3, 8, 1 } },
-            },
-            forces = 81,
-            cumulative = 434,
-        },
-        {
-            enemies = {
-                { enemy = 3, clones = { 4 } },
-                { enemy = 2, clones = { 4, 5, 6, 10 } },
-                { enemy = 12, clones = { 2 } },
-            },
-            forces = 52,
-            cumulative = 486,
-        },
-        {
-            enemies = {
-                { enemy = 3, clones = { 10, 11 } },
-                { enemy = 12, clones = { 3 } },
-                { enemy = 2, clones = { 13, 11, 12 } },
-            },
-            forces = 54,
-            cumulative = 540,
-        },
-        {
-            enemies = {
-                { enemy = 15, clones = { 1 } },
-            },
-            forces = 0,
-            cumulative = 540,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 3, clones = { 12, 13, 14, 15 } },
-                { enemy = 13, clones = { 2, 3, 1 } },
-            },
-            forces = 43,
-            cumulative = 583,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 5, 4 } },
-                { enemy = 9, clones = { 1 } },
-            },
-            forces = 40,
-            cumulative = 623,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 11, 10, 14, 15 } },
-                { enemy = 5, clones = { 18, 16, 15, 14, 17, 13 } },
-                { enemy = 8, clones = { 2 } },
-            },
-            forces = 51,
-            cumulative = 674,
-        },
-        {
-            enemies = {
-                { enemy = 10, clones = { 4 } },
-                { enemy = 13, clones = { 19, 18 } },
-                { enemy = 6, clones = { 16, 15 } },
-            },
-            forces = 49,
-            cumulative = 723,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 16, 17, 21, 20 } },
-                { enemy = 8, clones = { 4 } },
-                { enemy = 1, clones = { 6, 5 } },
-            },
-            forces = 95,
-            cumulative = 818,
-        },
-    },
-    enemyForces = 818,
-    wclReport = "B2DxNJMKAfPdZRcy",
-    wclFight = 34,
-    title = "+19 · 24:40",
-    author = "Guardian Druid",
-    url = "https://raider.io/mythic-plus-runs/season-mn-2/26154651-19-altar-of-fangs",
-    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/YSLvgCm",
-    challengeModeId = 588,
-    dungeonEnglishName = "Altar of Fangs",
-    mdtDungeonIdx = 164,
-    keyLevelMin = 19,
-    keyLevel = 19,
-    clearSeconds = 1480,
-    onTime = true,
-    rank = 4866,
-    region = "us",
-    bracket = "mid",
-    tier = "fast",
-    roster = {
-        { name = "Selendis", class = "Druid", spec = "Guardian", role = "tank" },
-        { name = "Doryani", class = "Warlock", spec = "Demonology", role = "dps" },
-        { name = "Friede", class = "Mage", spec = "Arcane", role = "dps" },
-        { name = "Kittew", class = "Demon Hunter", spec = "Devourer", role = "dps" },
-        { name = "Boboko", class = "Paladin", spec = "Holy", role = "healer" },
     },
     enemyForcesRequired = 817,
 })
@@ -960,7 +1444,7 @@ R:RegisterRoute({
     keyLevel = 13,
     clearSeconds = 1024,
     onTime = true,
-    rank = 12646,
+    rank = 12729,
     region = "kr",
     bracket = "low",
     tier = "fast",
@@ -1113,7 +1597,7 @@ R:RegisterRoute({
     keyLevel = 23,
     clearSeconds = 1625,
     onTime = true,
-    rank = 365,
+    rank = 383,
     region = "world",
     bracket = "high",
     tier = "fast",
@@ -1123,488 +1607,6 @@ R:RegisterRoute({
         { name = "Shadarek", class = "Demon Hunter", spec = "Havoc", role = "dps" },
         { name = "Cheeklord", class = "Warrior", spec = "Arms", role = "dps" },
         { name = "Charrend", class = "Rogue", spec = "Subtlety", role = "dps" },
-    },
-    enemyForcesRequired = 817,
-})
-
-R:RegisterRoute({
-    id = "rio-27479936",
-    source = "raider.io",
-    pulls = {
-        {
-            enemies = {
-                { enemy = 11, clones = { 12, 14, 11, 15, 13, 19, 21, 20 } },
-                { enemy = 6, clones = { 9, 4, 6, 3 } },
-                { enemy = 10, clones = { 1 } },
-                { enemy = 7, clones = { 6, 21, 11, 7 } },
-                { enemy = 1, clones = { 2 } },
-            },
-            forces = 106,
-            cumulative = 106,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 18, 13, 12, 8, 9 } },
-                { enemy = 11, clones = { 27, 25, 26, 28 } },
-                { enemy = 6, clones = { 5, 8, 2, 1 } },
-                { enemy = 1, clones = { 1 } },
-            },
-            forces = 82,
-            cumulative = 188,
-        },
-        {
-            enemies = {
-                { enemy = 6, clones = { 14, 13 } },
-                { enemy = 7, clones = { 19, 20 } },
-                { enemy = 1, clones = { 4 } },
-                { enemy = 10, clones = { 3, 2 } },
-            },
-            forces = 99,
-            cumulative = 287,
-        },
-        {
-            enemies = {
-                { enemy = 6, clones = { 12, 11 } },
-                { enemy = 7, clones = { 15, 17, 14 } },
-                { enemy = 1, clones = { 3 } },
-                { enemy = 11, clones = { 24, 23, 22 } },
-            },
-            forces = 57,
-            cumulative = 344,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 1, 2, 3, 5, 4 } },
-                { enemy = 11, clones = { 17, 16, 18 } },
-                { enemy = 14, clones = { 1 } },
-            },
-            forces = 28,
-            cumulative = 372,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 2, clones = { 3, 14, 16, 8, 9, 10, 6, 2, 1, 15 } },
-                { enemy = 3, clones = { 8, 9 } },
-                { enemy = 12, clones = { 2 } },
-            },
-            forces = 89,
-            cumulative = 461,
-        },
-        {
-            enemies = {
-                { enemy = 2, clones = { 4, 5, 7, 13, 12, 11 } },
-                { enemy = 12, clones = { 3 } },
-                { enemy = 3, clones = { 10, 11 } },
-            },
-            forces = 69,
-            cumulative = 530,
-        },
-        {
-            enemies = {
-                { enemy = 15, clones = { 1 } },
-            },
-            forces = 0,
-            cumulative = 530,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 3, clones = { 12, 15, 14 } },
-                { enemy = 13, clones = { 3, 2, 1 } },
-            },
-            forces = 36,
-            cumulative = 566,
-        },
-        {
-            enemies = {
-                { enemy = 9, clones = { 1 } },
-                { enemy = 3, clones = { 13 } },
-            },
-            forces = 37,
-            cumulative = 603,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 5, 4, 10, 11 } },
-                { enemy = 5, clones = { 18, 14, 15, 13, 17, 16 } },
-                { enemy = 8, clones = { 2 } },
-            },
-            forces = 51,
-            cumulative = 654,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 7, 6, 17, 19, 8, 9 } },
-                { enemy = 10, clones = { 4 } },
-                { enemy = 6, clones = { 15, 16 } },
-            },
-            forces = 69,
-            cumulative = 723,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 15, 14, 18, 16, 20, 21 } },
-                { enemy = 1, clones = { 6, 5 } },
-                { enemy = 8, clones = { 4 } },
-            },
-            forces = 105,
-            cumulative = 828,
-        },
-    },
-    enemyForces = 828,
-    wclReport = "xZrHtR19WTdDqFG7",
-    wclFight = 1,
-    filled = 4,
-    title = "+23 · 29:20",
-    author = "Blood Death Knight",
-    url = "https://raider.io/mythic-plus-runs/season-mn-2/27479936-23-altar-of-fangs",
-    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/LAJ8sOH",
-    challengeModeId = 588,
-    dungeonEnglishName = "Altar of Fangs",
-    mdtDungeonIdx = 164,
-    keyLevelMin = 23,
-    keyLevel = 23,
-    clearSeconds = 1760,
-    onTime = true,
-    rank = 1563,
-    region = "world",
-    bracket = "high",
-    tier = "slow",
-    roster = {
-        { name = "Moridk", class = "Death Knight", spec = "Blood", role = "tank" },
-        { name = "叮咚叮叮苳", class = "Paladin", spec = "Holy", role = "healer" },
-        { name = "Vicwar", class = "Warrior", spec = "Arms", role = "dps" },
-        { name = "你說是就是吧", class = "Rogue", spec = "Subtlety", role = "dps" },
-        { name = "Shalonte", class = "Shaman", spec = "Elemental", role = "dps" },
-    },
-    enemyForcesRequired = 817,
-})
-
-R:RegisterRoute({
-    id = "rio-27582576",
-    source = "raider.io",
-    pulls = {
-        {
-            enemies = {
-                { enemy = 11, clones = { 12, 13, 15, 14, 11 } },
-                { enemy = 1, clones = { 2 } },
-                { enemy = 7, clones = { 11, 21, 7, 6 } },
-                { enemy = 6, clones = { 9, 6, 5 } },
-                { enemy = 10, clones = { 1 } },
-            },
-            forces = 96,
-            cumulative = 96,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 13, 5, 8, 9 } },
-                { enemy = 6, clones = { 4, 3, 8, 2, 1 } },
-                { enemy = 11, clones = { 20, 19, 21 } },
-                { enemy = 1, clones = { 1 } },
-            },
-            forces = 83,
-            cumulative = 179,
-        },
-        {
-            enemies = {
-                { enemy = 11, clones = { 26, 27, 25, 28 } },
-                { enemy = 1, clones = { 4 } },
-                { enemy = 7, clones = { 19, 20, 18, 17 } },
-                { enemy = 6, clones = { 14, 13 } },
-            },
-            forces = 63,
-            cumulative = 242,
-        },
-        {
-            enemies = {
-                { enemy = 10, clones = { 3, 2 } },
-            },
-            forces = 50,
-            cumulative = 292,
-        },
-        {
-            enemies = {
-                { enemy = 1, clones = { 3 } },
-                { enemy = 7, clones = { 14, 15 } },
-                { enemy = 6, clones = { 12, 11 } },
-                { enemy = 11, clones = { 24, 22 } },
-            },
-            forces = 51,
-            cumulative = 343,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 3, 4, 12, 2, 1 } },
-                { enemy = 11, clones = { 17, 18, 23, 16 } },
-                { enemy = 14, clones = { 1 } },
-            },
-            forces = 29,
-            cumulative = 372,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 2, clones = { 14, 15, 16, 8, 6, 1, 2, 10, 7, 9 } },
-                { enemy = 3, clones = { 8, 9 } },
-                { enemy = 12, clones = { 2 } },
-            },
-            forces = 89,
-            cumulative = 461,
-        },
-        {
-            enemies = {
-                { enemy = 3, clones = { 10, 11 } },
-                { enemy = 12, clones = { 3 } },
-                { enemy = 2, clones = { 13, 11, 12 } },
-            },
-            forces = 54,
-            cumulative = 515,
-        },
-        {
-            enemies = {
-                { enemy = 15, clones = { 1 } },
-            },
-            forces = 0,
-            cumulative = 515,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 3, clones = { 12, 13, 15 } },
-                { enemy = 13, clones = { 2, 3, 1 } },
-            },
-            forces = 36,
-            cumulative = 551,
-        },
-        {
-            enemies = {
-                { enemy = 3, clones = { 14 } },
-            },
-            forces = 7,
-            cumulative = 558,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 5, 4 } },
-                { enemy = 9, clones = { 1 } },
-            },
-            forces = 40,
-            cumulative = 598,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 9, 11, 8, 6, 7, 10 } },
-                { enemy = 8, clones = { 2 } },
-                { enemy = 5, clones = { 13, 17, 15, 18, 16, 14 } },
-            },
-            forces = 61,
-            cumulative = 659,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 12, 13, 14, 15, 19, 16 } },
-                { enemy = 10, clones = { 4 } },
-                { enemy = 6, clones = { 16, 15 } },
-            },
-            forces = 69,
-            cumulative = 728,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 20, 21 } },
-                { enemy = 8, clones = { 4 } },
-                { enemy = 1, clones = { 5, 6 } },
-            },
-            forces = 85,
-            cumulative = 813,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 18, 17 } },
-            },
-            forces = 10,
-            cumulative = 823,
-        },
-    },
-    enemyForces = 823,
-    wclReport = "w1khrL7Z8xK2DcbN",
-    wclFight = 5,
-    filled = 1,
-    title = "+17 · 21:39",
-    author = "Blood Death Knight",
-    url = "https://raider.io/mythic-plus-runs/season-mn-2/27582576-17-altar-of-fangs",
-    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/JuybRkJ",
-    challengeModeId = 588,
-    dungeonEnglishName = "Altar of Fangs",
-    mdtDungeonIdx = 164,
-    keyLevelMin = 17,
-    keyLevel = 17,
-    clearSeconds = 1299,
-    onTime = true,
-    rank = 17101,
-    region = "us",
-    bracket = "mid",
-    tier = "fast",
-    roster = {
-        { name = "Covidrunner", class = "Warrior", spec = "Arms", role = "dps" },
-        { name = "Cambush", class = "Rogue", spec = "Subtlety", role = "dps" },
-        { name = "Napybara", class = "Monk", spec = "Windwalker", role = "dps" },
-        { name = "Kombodk", class = "Death Knight", spec = "Blood", role = "tank" },
-        { name = "Nethía", class = "Shaman", spec = "Restoration", role = "healer" },
-    },
-    enemyForcesRequired = 817,
-})
-
-R:RegisterRoute({
-    id = "rio-28106820",
-    source = "raider.io",
-    pulls = {
-        {
-            enemies = {
-                { enemy = 11, clones = { 15, 11, 14, 13, 12, 19, 21, 20 } },
-                { enemy = 6, clones = { 9, 3, 6, 4 } },
-                { enemy = 7, clones = { 11, 21, 7, 6 } },
-                { enemy = 1, clones = { 2 } },
-                { enemy = 10, clones = { 1 } },
-            },
-            forces = 106,
-            cumulative = 106,
-        },
-        {
-            enemies = {
-                { enemy = 7, clones = { 13, 9, 8 } },
-                { enemy = 6, clones = { 5, 8, 2, 1 } },
-                { enemy = 1, clones = { 1 } },
-            },
-            forces = 68,
-            cumulative = 174,
-        },
-        {
-            enemies = {
-                { enemy = 11, clones = { 26, 28, 25, 27 } },
-                { enemy = 7, clones = { 12, 17, 20, 18, 19 } },
-                { enemy = 6, clones = { 13, 14 } },
-                { enemy = 1, clones = { 4 } },
-            },
-            forces = 68,
-            cumulative = 242,
-        },
-        {
-            enemies = {
-                { enemy = 10, clones = { 2, 3 } },
-                { enemy = 1, clones = { 3 } },
-                { enemy = 11, clones = { 24, 23, 22 } },
-                { enemy = 7, clones = { 15, 14 } },
-                { enemy = 6, clones = { 12, 11 } },
-            },
-            forces = 102,
-            cumulative = 344,
-        },
-        {
-            enemies = {
-                { enemy = 11, clones = { 17, 18, 16 } },
-                { enemy = 7, clones = { 5, 4, 3, 2, 1 } },
-                { enemy = 14, clones = { 1 } },
-            },
-            forces = 28,
-            cumulative = 372,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 2, clones = { 14, 15, 16, 8, 10, 9, 6, 7, 1, 2 } },
-                { enemy = 3, clones = { 8, 9 } },
-                { enemy = 12, clones = { 2 } },
-            },
-            forces = 89,
-            cumulative = 461,
-        },
-        {
-            enemies = {
-                { enemy = 2, clones = { 13, 12, 11 } },
-                { enemy = 3, clones = { 11, 10 } },
-                { enemy = 12, clones = { 3 } },
-            },
-            forces = 54,
-            cumulative = 515,
-        },
-        {
-            enemies = {
-                { enemy = 15, clones = { 1 } },
-            },
-            forces = 0,
-            cumulative = 515,
-            boss = true,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 1, 2, 3 } },
-                { enemy = 3, clones = { 15, 12, 13, 14 } },
-            },
-            forces = 43,
-            cumulative = 558,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 5, 4 } },
-                { enemy = 9, clones = { 1 } },
-            },
-            forces = 40,
-            cumulative = 598,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 8, 11, 10, 7, 9, 13, 12, 6 } },
-                { enemy = 5, clones = { 9, 13, 18, 15, 17, 14 } },
-                { enemy = 8, clones = { 2 } },
-            },
-            forces = 71,
-            cumulative = 669,
-        },
-        {
-            enemies = {
-                { enemy = 13, clones = { 15, 14, 17, 19, 18, 16 } },
-                { enemy = 10, clones = { 4 } },
-                { enemy = 6, clones = { 16, 15 } },
-            },
-            forces = 69,
-            cumulative = 738,
-        },
-        {
-            enemies = {
-                { enemy = 1, clones = { 6, 5 } },
-                { enemy = 8, clones = { 4 } },
-                { enemy = 13, clones = { 21, 20 } },
-            },
-            forces = 85,
-            cumulative = 823,
-        },
-    },
-    enemyForces = 823,
-    wclReport = "PfTgbYJk2QjMWAXa",
-    wclFight = 1,
-    title = "+21 · 26:46",
-    author = "Blood Death Knight",
-    url = "https://raider.io/mythic-plus-runs/season-mn-2/28106820-21-altar-of-fangs",
-    keystoneUrl = "https://keystone.guru/route/altar-of-fangs/M03XVHD",
-    challengeModeId = 588,
-    dungeonEnglishName = "Altar of Fangs",
-    mdtDungeonIdx = 164,
-    keyLevelMin = 21,
-    keyLevel = 21,
-    clearSeconds = 1606,
-    onTime = true,
-    rank = 9974,
-    region = "world",
-    bracket = "high",
-    tier = "slow",
-    roster = {
-        { name = "Mia", class = "Druid", spec = "Feral", role = "dps" },
-        { name = "Picoteandome", class = "Paladin", spec = "Holy", role = "healer" },
-        { name = "Chipsham", class = "Shaman", spec = "Elemental", role = "dps" },
-        { name = "Проверочный", class = "Demon Hunter", spec = "Devourer", role = "dps" },
-        { name = "Батямуу", class = "Death Knight", spec = "Blood", role = "tank" },
     },
     enemyForcesRequired = 817,
 })
@@ -1749,7 +1751,7 @@ R:RegisterRoute({
     keyLevel = 23,
     clearSeconds = 1635,
     onTime = true,
-    rank = 375,
+    rank = 393,
     region = "world",
     bracket = "high",
     tier = "fast",

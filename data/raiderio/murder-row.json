@@ -130,7 +130,7 @@
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 19,
+    "rank": 23,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -696,7 +696,7 @@
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 22,
+    "rank": 26,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -1257,7 +1257,7 @@
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 375,
+    "rank": 393,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
@@ -1313,112 +1313,208 @@
     "keystoneUrl": "https://keystone.guru/route/murder-row/Gangptu"
   },
   {
-    "id": "rio-23893393",
+    "id": "rio-27271938",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/23893393-23-murder-row",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/27271938-23-murder-row",
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 733,
+    "rank": 741,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
     "keyLevel": 23,
-    "clearSeconds": 1732,
-    "clearMs": 1732043,
-    "completedAt": "2026-10-30T21:52:05.000Z",
+    "clearSeconds": 1701,
+    "clearMs": 1701429,
+    "completedAt": "2026-12-11T10:28:22.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Полински",
-        "realm": "howling-fjord",
-        "realmRegion": "eu",
-        "class": "Monk",
-        "spec": "Brewmaster",
+        "name": "Pookiexo",
+        "realm": "illidan",
+        "realmRegion": "us",
+        "class": "Shaman",
+        "spec": "Restoration",
+        "role": "healer"
+      },
+      {
+        "name": "Vaesarir",
+        "realm": "bleeding-hollow",
+        "realmRegion": "us",
+        "class": "Druid",
+        "spec": "Guardian",
         "role": "tank"
       },
       {
-        "name": "Иутир",
-        "realm": "howling-fjord",
-        "realmRegion": "eu",
-        "class": "Warrior",
-        "spec": "Arms",
-        "role": "dps"
-      },
-      {
-        "name": "Салатисос",
-        "realm": "howling-fjord",
-        "realmRegion": "eu",
-        "class": "Rogue",
-        "spec": "Subtlety",
-        "role": "dps"
-      },
-      {
-        "name": "Relosban",
-        "realm": "kazzak",
-        "realmRegion": "eu",
+        "name": "Shadarek",
+        "realm": "bleeding-hollow",
+        "realmRegion": "us",
         "class": "Demon Hunter",
         "spec": "Havoc",
         "role": "dps"
       },
       {
-        "name": "Rinen",
-        "realm": "kazzak",
-        "realmRegion": "eu",
-        "class": "Shaman",
-        "spec": "Restoration",
-        "role": "healer"
+        "name": "Cheeklord",
+        "realm": "area-52",
+        "realmRegion": "us",
+        "class": "Warrior",
+        "spec": "Arms",
+        "role": "dps"
+      },
+      {
+        "name": "Charrend",
+        "realm": "malganis",
+        "realmRegion": "us",
+        "class": "Rogue",
+        "spec": "Subtlety",
+        "role": "dps"
       }
     ],
     "enemyForcesRequired": 655,
-    "routeKey": "4l7Zrpu",
-    "keystoneUrl": "https://keystone.guru/route/murder-row/4l7Zrpu",
-    "wclReport": "vbq6AXY4ByjVgx2D",
-    "wclFight": 29,
+    "routeKey": "vS8aoob",
+    "keystoneUrl": "https://keystone.guru/route/murder-row/vS8aoob",
+    "wclReport": "fnFAXrLYaMjTGWDd",
+    "wclFight": 3,
     "pulls": [
       {
         "enemies": [
           {
-            "enemy": 1,
+            "enemy": 4,
             "clones": [
-              1,
-              2,
-              3,
-              8,
-              9,
-              7,
-              5,
               4,
-              6
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              1,
-              2,
-              5,
-              3,
-              4
+              1
             ]
           },
           {
             "enemy": 2,
             "clones": [
+              5,
+              6,
+              2,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
               3,
+              1,
+              2,
               4
             ]
           },
           {
-            "enemy": 4,
+            "enemy": 1,
             "clones": [
-              1
+              4,
+              1,
+              2,
+              5,
+              9,
+              3,
+              8,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 1,
+            "clones": [
+              6,
+              16,
+              18,
+              15,
+              17
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              5,
+              9,
+              8
             ]
           },
           {
             "enemy": 8,
             "clones": [
+              3,
               6
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 39,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              4,
+              5
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              10,
+              9,
+              12,
+              11
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              11,
+              10,
+              14,
+              12,
+              13
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              7,
+              6
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 37,
+            "clones": [
+              4,
+              2,
+              1,
+              3
             ]
           }
         ]
@@ -1428,8 +1524,482 @@
           {
             "enemy": 2,
             "clones": [
-              2,
+              8,
+              7
+            ]
+          },
+          {
+            "enemy": 21,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
               1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 10,
+            "clones": [
+              2,
+              1
+            ]
+          },
+          {
+            "enemy": 9,
+            "clones": [
+              2,
+              3,
+              1,
+              6,
+              4,
+              5
+            ]
+          },
+          {
+            "enemy": 22,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              55,
+              56,
+              57
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              5,
+              6
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              10,
+              9,
+              12,
+              11
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 16,
+            "clones": [
+              1,
+              5,
+              4,
+              2,
+              8,
+              7,
+              9,
+              6,
+              18,
+              20,
+              21,
+              19
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              11,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              14,
+              13
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              7
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              10,
+              12
+            ]
+          },
+          {
+            "enemy": 16,
+            "clones": [
+              13,
+              11,
+              10,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 16,
+            "clones": [
+              16,
+              14,
+              15,
+              17
+            ]
+          },
+          {
+            "enemy": 18,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              16,
+              15
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 20,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 13,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              1,
+              3
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              8,
+              11,
+              12,
+              2,
+              9,
+              10,
+              28,
+              27,
+              25,
+              29,
+              26,
+              30
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              4,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              39,
+              45,
+              33,
+              41,
+              35,
+              32,
+              31,
+              36,
+              38,
+              44,
+              42,
+              34
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 13,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              6,
+              4,
+              5
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              22,
+              24,
+              20,
+              21,
+              19,
+              23
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              16,
+              13,
+              14,
+              17,
+              18,
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 24,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "enemyForces": 652,
+    "filled": 3
+  },
+  {
+    "id": "rio-25509272",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/25509272-23-murder-row",
+    "challengeModeId": 587,
+    "dungeonEnglishName": "Murder Row",
+    "mdtDungeonIdx": 160,
+    "rank": 742,
+    "region": "world",
+    "bracket": "high",
+    "tier": "fast",
+    "keyLevel": 23,
+    "clearSeconds": 1702,
+    "clearMs": 1702033,
+    "completedAt": "2026-11-12T13:39:02.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "欧鳇打鸡",
+        "realm": "valley-of-kings",
+        "realmRegion": "cn",
+        "class": "Paladin",
+        "spec": "Retribution",
+        "role": "dps"
+      },
+      {
+        "name": "上帝爱大雄",
+        "realm": "burning-blade",
+        "realmRegion": "cn",
+        "class": "Rogue",
+        "spec": "Subtlety",
+        "role": "dps"
+      },
+      {
+        "name": "陌上丨",
+        "realm": "alar",
+        "realmRegion": "cn",
+        "class": "Shaman",
+        "spec": "Restoration",
+        "role": "healer"
+      },
+      {
+        "name": "虾滑虾滑",
+        "realm": "grim-batol",
+        "realmRegion": "cn",
+        "class": "Warrior",
+        "spec": "Protection",
+        "role": "tank"
+      },
+      {
+        "name": "千烟",
+        "realm": "pandaren",
+        "realmRegion": "cn",
+        "class": "Druid",
+        "spec": "Feral",
+        "role": "dps"
+      }
+    ],
+    "enemyForcesRequired": 655,
+    "routeKey": "FYZDD7T",
+    "keystoneUrl": "https://keystone.guru/route/murder-row/FYZDD7T",
+    "wclReport": "VwJrGAtbTMBmaZ1d",
+    "wclFight": 1,
+    "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 3,
+            "clones": [
+              3,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              4,
+              1,
+              2,
+              5,
+              9,
+              3,
+              7,
+              8
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              4,
+              3,
+              1,
+              2
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 3,
+            "clones": [
+              5,
+              9,
+              8
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              6,
+              18,
+              15,
+              16,
+              17
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              3,
+              6
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
               6,
               5
             ]
@@ -1441,31 +2011,15 @@
             ]
           },
           {
-            "enemy": 1,
+            "enemy": 6,
             "clones": [
-              16,
-              18,
-              15,
-              17
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              8,
-              9
+              5
             ]
           },
           {
             "enemy": 39,
             "clones": [
               1
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              5
             ]
           }
         ]
@@ -1489,19 +2043,19 @@
             ]
           },
           {
-            "enemy": 1,
-            "clones": [
-              12,
-              14,
-              13,
-              11,
-              10
-            ]
-          },
-          {
             "enemy": 7,
             "clones": [
               1
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              14,
+              13,
+              12,
+              10,
+              11
             ]
           },
           {
@@ -1514,10 +2068,10 @@
           {
             "enemy": 37,
             "clones": [
-              2,
-              4,
+              1,
               3,
-              1
+              4,
+              2
             ]
           }
         ]
@@ -1527,9 +2081,15 @@
           {
             "enemy": 8,
             "clones": [
-              2,
-              3,
-              1
+              1,
+              2
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              8,
+              7
             ]
           },
           {
@@ -1537,27 +2097,27 @@
             "clones": [
               1
             ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              7,
-              8
-            ]
           }
         ]
       },
       {
         "enemies": [
           {
+            "enemy": 10,
+            "clones": [
+              1,
+              2
+            ]
+          },
+          {
             "enemy": 9,
             "clones": [
               3,
               1,
               2,
-              4,
+              6,
               5,
-              6
+              4
             ]
           },
           {
@@ -1565,18 +2125,17 @@
             "clones": [
               1
             ]
-          },
-          {
-            "enemy": 10,
-            "clones": [
-              1,
-              2
-            ]
           }
         ]
       },
       {
         "enemies": [
+          {
+            "enemy": 17,
+            "clones": [
+              6
+            ]
+          },
           {
             "enemy": 11,
             "clones": [
@@ -1585,6 +2144,13 @@
             ]
           },
           {
+            "enemy": 14,
+            "clones": [
+              8,
+              9
+            ]
+          },
+          {
             "enemy": 13,
             "clones": [
               5,
@@ -1594,593 +2160,20 @@
           {
             "enemy": 12,
             "clones": [
-              10,
-              9
-            ]
-          },
-          {
-            "enemy": 17,
-            "clones": [
-              6
-            ]
-          },
-          {
-            "enemy": 14,
-            "clones": [
               9,
-              8
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 16,
-            "clones": [
-              1,
-              4,
-              5,
-              6,
-              8,
-              7,
-              19,
-              18,
-              20,
-              21,
-              2,
-              9
-            ]
-          },
-          {
-            "enemy": 14,
-            "clones": [
-              10,
-              11
-            ]
-          },
-          {
-            "enemy": 15,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
-              13,
-              14
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              4
-            ]
-          },
-          {
-            "enemy": 13,
-            "clones": [
-              12,
               10
             ]
-          },
-          {
-            "enemy": 17,
-            "clones": [
-              7
-            ]
           }
         ]
       },
       {
         "enemies": [
-          {
-            "enemy": 16,
-            "clones": [
-              12,
-              16,
-              14,
-              10,
-              13,
-              11,
-              15,
-              17
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 20,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 13,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              1,
-              3
-            ]
-          },
           {
             "enemy": 14,
             "clones": [
-              4,
-              3
-            ]
-          },
-          {
-            "enemy": 11,
-            "clones": [
-              12,
-              11,
-              9,
+              7,
               10,
-              8,
-              2
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              27,
-              29,
-              25,
-              30,
-              28,
-              26
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              42,
-              40,
-              39,
-              48,
-              38,
-              41,
-              31,
-              35,
-              33,
-              34,
-              32,
-              36
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              52,
-              51,
-              45,
-              54,
-              50,
-              37,
-              46,
-              43,
-              44,
-              53,
-              47,
-              49
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
-              4,
-              6,
-              5
-            ]
-          },
-          {
-            "enemy": 15,
-            "clones": [
-              5
-            ]
-          },
-          {
-            "enemy": 14,
-            "clones": [
-              6,
-              5
-            ]
-          },
-          {
-            "enemy": 13,
-            "clones": [
-              4
-            ]
-          },
-          {
-            "enemy": 11,
-            "clones": [
-              20,
-              24,
-              19,
-              21,
-              23,
-              22
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              16,
-              14,
-              18,
-              13,
-              15,
-              17
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
-              7,
-              8
-            ]
-          },
-          {
-            "enemy": 13,
-            "clones": [
-              3,
-              2
-            ]
-          },
-          {
-            "enemy": 19,
-            "clones": [
-              5
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 24,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      }
-    ],
-    "enemyForces": 653,
-    "filled": 7
-  },
-  {
-    "id": "rio-27394808",
-    "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/27394808-23-murder-row",
-    "challengeModeId": 587,
-    "dungeonEnglishName": "Murder Row",
-    "mdtDungeonIdx": 160,
-    "rank": 738,
-    "region": "world",
-    "bracket": "high",
-    "tier": "fast",
-    "keyLevel": 23,
-    "clearSeconds": 1734,
-    "clearMs": 1734386,
-    "completedAt": "2026-12-13T15:37:05.000Z",
-    "onTime": true,
-    "roster": [
-      {
-        "name": "聚光灯下",
-        "realm": "isillien",
-        "realmRegion": "cn",
-        "class": "Paladin",
-        "spec": "Retribution",
-        "role": "dps"
-      },
-      {
-        "name": "Marryii",
-        "realm": "rhonin",
-        "realmRegion": "cn",
-        "class": "Monk",
-        "spec": "Brewmaster",
-        "role": "tank"
-      },
-      {
-        "name": "狂飙灬三毛",
-        "realm": "guardian-blade",
-        "realmRegion": "cn",
-        "class": "Rogue",
-        "spec": "Subtlety",
-        "role": "dps"
-      },
-      {
-        "name": "Aperire",
-        "realm": "silver-hand",
-        "realmRegion": "cn",
-        "class": "Warrior",
-        "spec": "Arms",
-        "role": "dps"
-      },
-      {
-        "name": "鸣泉",
-        "realm": "dream-bough",
-        "realmRegion": "cn",
-        "class": "Shaman",
-        "spec": "Restoration",
-        "role": "healer"
-      }
-    ],
-    "enemyForcesRequired": 655,
-    "routeKey": "kt69oqW",
-    "keystoneUrl": "https://keystone.guru/route/murder-row/kt69oqW",
-    "wclReport": "pXbFdnJHk4BDhPY3",
-    "wclFight": 5,
-    "pulls": [
-      {
-        "enemies": [
-          {
-            "enemy": 4,
-            "clones": [
-              4,
-              1
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              6,
-              5,
-              2,
-              1,
-              3,
-              4
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              4,
-              5,
-              1,
-              2,
-              3,
-              9,
-              7,
-              8
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              3,
-              4,
-              1,
-              2
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 1,
-            "clones": [
-              6,
-              18,
-              17,
-              15,
-              16
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              5,
-              9,
-              8
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              6,
-              3
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 39,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              5
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 8,
-            "clones": [
-              5,
-              4
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              12,
-              10,
-              11,
-              9
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              10,
-              11,
-              14,
-              13,
-              12
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              6,
-              7
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 37,
-            "clones": [
-              1,
-              3,
-              2,
-              4
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 2,
-            "clones": [
-              7,
-              8
-            ]
-          },
-          {
-            "enemy": 21,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              1,
-              2
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 9,
-            "clones": [
-              3,
-              2,
-              1,
-              4,
-              5,
-              6
-            ]
-          },
-          {
-            "enemy": 10,
-            "clones": [
-              1,
-              2
-            ]
-          },
-          {
-            "enemy": 22,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 17,
-            "clones": [
-              5
-            ]
-          },
-          {
-            "enemy": 16,
-            "clones": [
-              5,
-              4,
-              1,
-              2,
-              7,
-              9,
-              8,
-              6
-            ]
-          },
-          {
-            "enemy": 14,
-            "clones": [
-              7
+              11
             ]
           },
           {
@@ -2198,720 +2191,25 @@
           {
             "enemy": 12,
             "clones": [
-              11,
-              12
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 14,
-            "clones": [
-              10,
+              12,
               11
             ]
           },
           {
-            "enemy": 15,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              14,
-              13
-            ]
-          },
-          {
             "enemy": 16,
-            "clones": [
-              18,
-              20,
-              19,
-              21
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 13,
-            "clones": [
-              12,
-              10
-            ]
-          },
-          {
-            "enemy": 17,
-            "clones": [
-              7
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              4
-            ]
-          },
-          {
-            "enemy": 16,
-            "clones": [
-              11,
-              15,
-              13,
-              12,
-              14,
-              16,
-              10,
-              17
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 20,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 13,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 12,
             "clones": [
               1,
-              3
-            ]
-          },
-          {
-            "enemy": 14,
-            "clones": [
-              4,
-              3
-            ]
-          },
-          {
-            "enemy": 11,
-            "clones": [
-              10,
-              8,
-              9,
-              11,
               2,
-              12
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 14,
-            "clones": [
-              5,
-              6
-            ]
-          },
-          {
-            "enemy": 13,
-            "clones": [
-              4
-            ]
-          },
-          {
-            "enemy": 11,
-            "clones": [
-              25,
-              27,
-              30,
-              29,
-              26,
-              28
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              31,
-              34,
-              35,
-              45,
-              32,
-              36,
-              33
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              39,
-              41,
-              40,
-              38,
-              37
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              53,
-              52,
-              50,
-              51,
-              54,
-              49
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              47,
-              56,
-              55,
-              48,
-              46,
-              43
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
               4,
+              5,
+              9,
+              8,
+              7,
               6,
-              5
-            ]
-          },
-          {
-            "enemy": 15,
-            "clones": [
-              5
-            ]
-          },
-          {
-            "enemy": 11,
-            "clones": [
-              23,
-              19,
               21,
-              22,
-              20,
-              24
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              14,
-              15,
-              16,
-              17,
-              13,
-              18
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 12,
-            "clones": [
-              8,
-              7
-            ]
-          },
-          {
-            "enemy": 13,
-            "clones": [
-              2,
-              3
-            ]
-          },
-          {
-            "enemy": 19,
-            "clones": [
-              3
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 24,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      }
-    ],
-    "enemyForces": 674,
-    "filled": 3
-  },
-  {
-    "id": "rio-21148926",
-    "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/21148926-23-murder-row",
-    "challengeModeId": 587,
-    "dungeonEnglishName": "Murder Row",
-    "mdtDungeonIdx": 160,
-    "rank": 2193,
-    "region": "world",
-    "bracket": "high",
-    "tier": "slow",
-    "keyLevel": 23,
-    "clearSeconds": 1938,
-    "clearMs": 1938142,
-    "completedAt": "2026-10-17T14:50:21.000Z",
-    "onTime": true,
-    "roster": [
-      {
-        "name": "皓月当空",
-        "realm": "red-dragonflight",
-        "realmRegion": "cn",
-        "class": "Mage",
-        "spec": "Arcane",
-        "role": "dps"
-      },
-      {
-        "name": "Shundk",
-        "realm": "scarlet-crusade",
-        "realmRegion": "cn",
-        "class": "Death Knight",
-        "spec": "Blood",
-        "role": "tank"
-      },
-      {
-        "name": "小草莓丶",
-        "realm": "shadowmourne",
-        "realmRegion": "cn",
-        "class": "Rogue",
-        "spec": "Subtlety",
-        "role": "dps"
-      },
-      {
-        "name": "回城补个妆丶",
-        "realm": "the-great-sea",
-        "realmRegion": "cn",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "role": "dps"
-      },
-      {
-        "name": "你总有借口丶",
-        "realm": "chillwind-point",
-        "realmRegion": "cn",
-        "class": "Paladin",
-        "spec": "Holy",
-        "role": "healer"
-      }
-    ],
-    "enemyForcesRequired": 655,
-    "routeKey": "tTMgLyu",
-    "keystoneUrl": "https://keystone.guru/route/murder-row/tTMgLyu"
-  },
-  {
-    "id": "rio-22577609",
-    "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/22577609-23-murder-row",
-    "challengeModeId": 587,
-    "dungeonEnglishName": "Murder Row",
-    "mdtDungeonIdx": 160,
-    "rank": 2197,
-    "region": "world",
-    "bracket": "high",
-    "tier": "slow",
-    "keyLevel": 23,
-    "clearSeconds": 1938,
-    "clearMs": 1938371,
-    "completedAt": "2026-10-24T06:52:34.000Z",
-    "onTime": true,
-    "roster": [
-      {
-        "name": "Immortallity",
-        "realm": "stormrage",
-        "realmRegion": "us",
-        "class": "Paladin",
-        "spec": "Holy",
-        "role": "healer"
-      },
-      {
-        "name": "Bondd",
-        "realm": "illidan",
-        "realmRegion": "us",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "role": "dps"
-      },
-      {
-        "name": "Noxiv",
-        "realm": "zuljin",
-        "realmRegion": "us",
-        "class": "Warrior",
-        "spec": "Fury",
-        "role": "dps"
-      },
-      {
-        "name": "Owlgaze",
-        "realm": "tichondrius",
-        "realmRegion": "us",
-        "class": "Rogue",
-        "spec": "Subtlety",
-        "role": "dps"
-      },
-      {
-        "name": "Klydruid",
-        "realm": "zuljin",
-        "realmRegion": "us",
-        "class": "Druid",
-        "spec": "Guardian",
-        "role": "tank"
-      }
-    ],
-    "enemyForcesRequired": 655,
-    "routeKey": "syVXvXX",
-    "keystoneUrl": "https://keystone.guru/route/murder-row/syVXvXX",
-    "wclReport": "qd6R8yZKWCtP9NLk",
-    "wclFight": 3,
-    "pulls": [
-      {
-        "enemies": [
-          {
-            "enemy": 2,
-            "clones": [
-              2,
-              1,
-              3,
-              4
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              2,
-              1,
-              5,
-              4,
-              6,
-              8,
-              9,
-              3,
-              7
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              1,
-              2,
-              5,
-              3,
-              4
-            ]
-          },
-          {
-            "enemy": 8,
-            "clones": [
-              3,
-              6
-            ]
-          },
-          {
-            "enemy": 5,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 8,
-            "clones": [
-              4,
-              5
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              5,
-              6
-            ]
-          },
-          {
-            "enemy": 4,
-            "clones": [
-              4
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              17,
-              15,
-              18,
-              16
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              9,
-              8
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              5
-            ]
-          },
-          {
-            "enemy": 39,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 2,
-            "clones": [
-              12,
-              10,
-              9,
-              11
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              10,
-              11,
-              13,
-              14,
-              12
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              7,
-              6
-            ]
-          },
-          {
-            "enemy": 7,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 37,
-            "clones": [
-              2,
-              1,
-              3,
-              4
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 8,
-            "clones": [
-              2,
-              1
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              7,
-              8
-            ]
-          },
-          {
-            "enemy": 21,
-            "clones": [
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 9,
-            "clones": [
-              3,
-              1,
-              2,
-              6,
-              5,
-              4
-            ]
-          },
-          {
-            "enemy": 22,
-            "clones": [
-              1
-            ]
-          },
-          {
-            "enemy": 10,
-            "clones": [
-              1,
-              2
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 17,
-            "clones": [
-              6
-            ]
-          },
-          {
-            "enemy": 11,
-            "clones": [
-              56,
-              55
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              10,
-              9
-            ]
-          },
-          {
-            "enemy": 13,
-            "clones": [
-              7,
-              5
-            ]
-          },
-          {
-            "enemy": 14,
-            "clones": [
-              9,
-              8
-            ]
-          },
-          {
-            "enemy": 16,
-            "clones": [
-              4,
-              2,
-              1,
-              5
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 13,
-            "clones": [
-              6
-            ]
-          },
-          {
-            "enemy": 14,
-            "clones": [
-              7,
-              11,
-              10
-            ]
-          },
-          {
-            "enemy": 11,
-            "clones": [
-              57
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              12,
-              11
-            ]
-          },
-          {
-            "enemy": 16,
-            "clones": [
-              7,
-              6,
-              8,
-              9,
-              20,
-              18,
               19,
-              21
+              18,
+              20
             ]
           },
           {
@@ -2932,16 +2230,16 @@
             ]
           },
           {
-            "enemy": 17,
-            "clones": [
-              7
-            ]
-          },
-          {
             "enemy": 13,
             "clones": [
               10,
               12
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              7
             ]
           },
           {
@@ -2953,14 +2251,14 @@
           {
             "enemy": 16,
             "clones": [
-              16,
-              17,
-              12,
+              15,
+              11,
               14,
               13,
-              15,
-              10,
-              11
+              16,
+              12,
+              17,
+              10
             ]
           }
         ]
@@ -2980,8 +2278,7 @@
           {
             "enemy": 13,
             "clones": [
-              1,
-              4
+              1
             ]
           },
           {
@@ -2995,24 +2292,22 @@
             "enemy": 14,
             "clones": [
               4,
-              3,
-              6,
-              5
+              3
             ]
           },
           {
             "enemy": 11,
             "clones": [
-              10,
-              12,
+              11,
               9,
               2,
+              12,
+              10,
               8,
-              11,
-              28,
-              27,
               29,
               26,
+              28,
+              27,
               25,
               30
             ]
@@ -3022,6 +2317,45 @@
       {
         "enemies": [
           {
+            "enemy": 6,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              42,
+              33,
+              34,
+              36,
+              35,
+              37,
+              41,
+              32,
+              38,
+              39,
+              31,
+              45,
+              48,
+              46,
+              44,
+              40,
+              43,
+              47,
+              51,
+              52,
+              54,
+              49,
+              50,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
             "enemy": 15,
             "clones": [
               5
@@ -3030,34 +2364,34 @@
           {
             "enemy": 12,
             "clones": [
+              4,
               6,
-              5,
+              5
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              20,
+              22,
+              24,
+              19,
+              21,
+              23
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
               4
             ]
-          },
-          {
-            "enemy": 11,
-            "clones": [
-              34,
-              35,
-              40,
-              45,
-              31,
-              36,
-              33,
-              39,
-              41,
-              32,
-              38,
-              42,
-              37
-            ]
-          },
-          {
-            "enemy": 6,
-            "clones": [
-              1
-            ]
           }
         ]
       },
@@ -3066,56 +2400,12 @@
           {
             "enemy": 11,
             "clones": [
-              49,
-              52,
-              50,
-              53,
-              51
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              43,
-              46,
-              47,
-              54,
-              44,
-              48
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              22,
-              23,
-              19,
-              24,
-              20,
-              21
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              18,
-              16,
-              13,
               17,
+              18,
+              15,
+              13,
               14,
-              15
+              16
             ]
           }
         ]
@@ -3134,13 +2424,1144 @@
     "enemyForces": 653
   },
   {
+    "id": "rio-24985782",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/24985782-23-murder-row",
+    "challengeModeId": 587,
+    "dungeonEnglishName": "Murder Row",
+    "mdtDungeonIdx": 160,
+    "rank": 2242,
+    "region": "world",
+    "bracket": "high",
+    "tier": "slow",
+    "keyLevel": 23,
+    "clearSeconds": 1937,
+    "clearMs": 1936976,
+    "completedAt": "2026-11-07T07:57:58.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "寒夜无殇",
+        "realm": "alar",
+        "realmRegion": "cn",
+        "class": "Paladin",
+        "spec": "Retribution",
+        "role": "dps"
+      },
+      {
+        "name": "神奇的阿诺",
+        "realm": "shadowmourne",
+        "realmRegion": "cn",
+        "class": "Death Knight",
+        "spec": "Blood",
+        "role": "tank"
+      },
+      {
+        "name": "Rosebankk",
+        "realm": "burning-blade",
+        "realmRegion": "cn",
+        "class": "Warrior",
+        "spec": "Arms",
+        "role": "dps"
+      },
+      {
+        "name": "叶落初冬",
+        "realm": "world-tree",
+        "realmRegion": "cn",
+        "class": "Rogue",
+        "spec": "Subtlety",
+        "role": "dps"
+      },
+      {
+        "name": "不想打冲击",
+        "realm": "deathwing",
+        "realmRegion": "cn",
+        "class": "Shaman",
+        "spec": "Restoration",
+        "role": "healer"
+      }
+    ],
+    "enemyForcesRequired": 655,
+    "routeKey": "3bmC0e4",
+    "keystoneUrl": "https://keystone.guru/route/murder-row/3bmC0e4",
+    "wclReport": "3hbzqydNRZAGWY8a",
+    "wclFight": 6,
+    "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 4,
+            "clones": [
+              4,
+              1
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              5,
+              6,
+              3,
+              4
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              4,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              1,
+              2,
+              5,
+              4,
+              9,
+              3,
+              8,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 3,
+            "clones": [
+              5,
+              9,
+              8
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              6,
+              17,
+              16,
+              15,
+              18
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              2,
+              6
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 39,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              4,
+              5
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              10,
+              9,
+              12,
+              11
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              12,
+              14,
+              13,
+              11,
+              10
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              6,
+              7
+            ]
+          },
+          {
+            "enemy": 37,
+            "clones": [
+              4,
+              3,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              3,
+              1
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              8,
+              7
+            ]
+          },
+          {
+            "enemy": 21,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 9,
+            "clones": [
+              2,
+              1,
+              3,
+              4,
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 22,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 17,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              55
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              8,
+              9
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              7,
+              5
+            ]
+          },
+          {
+            "enemy": 16,
+            "clones": [
+              4,
+              1,
+              2,
+              5
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              10,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 16,
+            "clones": [
+              8,
+              7,
+              6,
+              9,
+              20,
+              18,
+              21,
+              19
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              11,
+              10
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              14,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 6,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              10,
+              12
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              7
+            ]
+          },
+          {
+            "enemy": 16,
+            "clones": [
+              17,
+              16,
+              10,
+              15,
+              12,
+              11,
+              14,
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 20,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 14,
+            "clones": [
+              4,
+              3
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              3,
+              1
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              10,
+              9,
+              12,
+              2,
+              8,
+              11,
+              26,
+              28,
+              27,
+              30,
+              25,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              6,
+              4,
+              5
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              21,
+              23,
+              20,
+              19,
+              24,
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 6,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              32,
+              48,
+              31,
+              45,
+              36,
+              44,
+              39,
+              38,
+              35,
+              34,
+              33,
+              42,
+              37,
+              41
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              52,
+              40,
+              51,
+              50,
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              46,
+              49,
+              54,
+              56,
+              43,
+              47
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 13,
+            "clones": [
+              3,
+              2
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              7,
+              8
+            ]
+          },
+          {
+            "enemy": 19,
+            "clones": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 24,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "enemyForces": 653,
+    "filled": 4
+  },
+  {
+    "id": "rio-26141121",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/26141121-23-murder-row",
+    "challengeModeId": 587,
+    "dungeonEnglishName": "Murder Row",
+    "mdtDungeonIdx": 160,
+    "rank": 2246,
+    "region": "world",
+    "bracket": "high",
+    "tier": "slow",
+    "keyLevel": 23,
+    "clearSeconds": 1937,
+    "clearMs": 1937346,
+    "completedAt": "2026-11-21T01:20:53.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "Seraphinexd",
+        "realm": "illidan",
+        "realmRegion": "us",
+        "class": "Druid",
+        "spec": "Restoration",
+        "role": "healer"
+      },
+      {
+        "name": "Uzami",
+        "realm": "hyjal",
+        "realmRegion": "us",
+        "class": "Shaman",
+        "spec": "Elemental",
+        "role": "dps"
+      },
+      {
+        "name": "Yodafotm",
+        "realm": "illidan",
+        "realmRegion": "us",
+        "class": "Paladin",
+        "spec": "Protection",
+        "role": "tank"
+      },
+      {
+        "name": "Cheeklord",
+        "realm": "area-52",
+        "realmRegion": "us",
+        "class": "Warrior",
+        "spec": "Arms",
+        "role": "dps"
+      },
+      {
+        "name": "Shenbiren",
+        "realm": "illidan",
+        "realmRegion": "us",
+        "class": "Death Knight",
+        "spec": "Frost",
+        "role": "dps"
+      }
+    ],
+    "enemyForcesRequired": 655,
+    "routeKey": "RlnCtoZ",
+    "keystoneUrl": "https://keystone.guru/route/murder-row/RlnCtoZ",
+    "wclReport": "L8RbwJPMaHNmVBZh",
+    "wclFight": 9,
+    "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 1,
+            "clones": [
+              6,
+              2,
+              1,
+              5,
+              4,
+              7,
+              3,
+              8,
+              9
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              5,
+              2,
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              6,
+              3
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              3,
+              4
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              5,
+              6
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              18,
+              15,
+              16,
+              17
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              9,
+              8
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 39,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              5,
+              4
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              10,
+              9,
+              12,
+              11
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              14,
+              12,
+              13,
+              10,
+              11
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              7,
+              6
+            ]
+          },
+          {
+            "enemy": 37,
+            "clones": [
+              2,
+              1,
+              4,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              8,
+              7
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              1,
+              2
+            ]
+          },
+          {
+            "enemy": 21,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 9,
+            "clones": [
+              6,
+              4,
+              5,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "enemy": 22,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 17,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              5,
+              6
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              9,
+              10,
+              12,
+              11
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              57
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 16,
+            "clones": [
+              1,
+              2,
+              4,
+              5,
+              8,
+              9,
+              6,
+              7
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              11,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 16,
+            "clones": [
+              20,
+              19,
+              18,
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              13,
+              14
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              7
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              12,
+              10
+            ]
+          },
+          {
+            "enemy": 16,
+            "clones": [
+              11,
+              13,
+              10,
+              12,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 20,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 13,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              1,
+              3
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              8,
+              2,
+              9,
+              12,
+              11,
+              10,
+              29,
+              30,
+              26,
+              25,
+              28,
+              27
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              31,
+              35,
+              32,
+              45,
+              44,
+              36,
+              37,
+              34,
+              38,
+              42,
+              39,
+              33
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              53,
+              51,
+              50,
+              52,
+              54,
+              49,
+              47,
+              48,
+              46,
+              56,
+              55,
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              19,
+              23,
+              21,
+              24,
+              20,
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              14,
+              17,
+              15,
+              13,
+              16,
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              8,
+              7
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              3,
+              2
+            ]
+          },
+          {
+            "enemy": 19,
+            "clones": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 24,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "enemyForces": 650,
+    "filled": 2
+  },
+  {
     "id": "rio-26088773",
     "source": "raider.io",
     "url": "https://raider.io/mythic-plus-runs/season-mn-2/26088773-22-murder-row",
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 3672,
+    "rank": 3764,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
@@ -3196,66 +3617,570 @@
     "keystoneUrl": "https://keystone.guru/route/murder-row/xM2zI9X"
   },
   {
-    "id": "rio-26989482",
+    "id": "rio-22284929",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/26989482-22-murder-row",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/22284929-22-murder-row",
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 3696,
+    "rank": 3787,
     "region": "world",
     "bracket": "high",
     "tier": "fast",
     "keyLevel": 22,
     "clearSeconds": 1665,
-    "clearMs": 1664993,
-    "completedAt": "2026-12-05T13:18:20.000Z",
+    "clearMs": 1664858,
+    "completedAt": "2026-10-22T21:49:29.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Björntobwild",
-        "realm": "tarren-mill",
-        "realmRegion": "eu",
-        "class": "Druid",
-        "spec": "Guardian",
-        "role": "tank"
-      },
-      {
-        "name": "Niichtx",
-        "realm": "ravencrest",
+        "name": "Xhanon",
+        "realm": "kazzak",
         "realmRegion": "eu",
         "class": "Shaman",
         "spec": "Restoration",
         "role": "healer"
       },
       {
-        "name": "Erekwarr",
-        "realm": "twisting-nether",
+        "name": "Monksea",
+        "realm": "ravencrest",
+        "realmRegion": "eu",
+        "class": "Monk",
+        "spec": "Brewmaster",
+        "role": "tank"
+      },
+      {
+        "name": "Farover",
+        "realm": "ravencrest",
         "realmRegion": "eu",
         "class": "Warrior",
         "spec": "Arms",
         "role": "dps"
       },
       {
-        "name": "Spamcelot",
-        "realm": "twisting-nether",
+        "name": "Tomelvis",
+        "realm": "draenor",
         "realmRegion": "eu",
-        "class": "Paladin",
-        "spec": "Retribution",
+        "class": "Rogue",
+        "spec": "Outlaw",
         "role": "dps"
       },
       {
-        "name": "Namirin",
-        "realm": "silvermoon",
+        "name": "Murtaz",
+        "realm": "kazzak",
         "realmRegion": "eu",
-        "class": "Rogue",
-        "spec": "Subtlety",
+        "class": "Druid",
+        "spec": "Feral",
         "role": "dps"
       }
     ],
     "enemyForcesRequired": 655,
-    "routeKey": "wgyEJQp",
-    "keystoneUrl": "https://keystone.guru/route/murder-row/wgyEJQp"
+    "routeKey": "qHGbWf4",
+    "keystoneUrl": "https://keystone.guru/route/murder-row/qHGbWf4",
+    "wclReport": "p4NaZxHgtYVDFM9P",
+    "wclFight": 14,
+    "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              1,
+              2,
+              4,
+              3
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              2,
+              1,
+              6,
+              3,
+              5,
+              8,
+              7,
+              9,
+              4
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              2,
+              1,
+              5,
+              4,
+              3
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              3,
+              6
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              18,
+              15,
+              16,
+              17
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              8,
+              9
+            ]
+          },
+          {
+            "enemy": 39,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              5,
+              4
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              12,
+              9,
+              11,
+              10
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              14,
+              13,
+              12,
+              10,
+              11
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              6,
+              7
+            ]
+          },
+          {
+            "enemy": 37,
+            "clones": [
+              2,
+              3,
+              4,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              2,
+              1
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              7,
+              8
+            ]
+          },
+          {
+            "enemy": 21,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 9,
+            "clones": [
+              3,
+              2,
+              1,
+              5,
+              4,
+              6
+            ]
+          },
+          {
+            "enemy": 22,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 17,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              56,
+              55
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              9,
+              8
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              7,
+              5
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              57
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              7,
+              11,
+              10
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              11,
+              12
+            ]
+          },
+          {
+            "enemy": 16,
+            "clones": [
+              1,
+              2,
+              5,
+              4,
+              9,
+              6,
+              8,
+              7
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 16,
+            "clones": [
+              18,
+              19,
+              21,
+              20
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              13,
+              14
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              12,
+              10
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 6,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 16,
+            "clones": [
+              12,
+              13,
+              10,
+              11,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          {
+            "enemy": 18,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 20,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 13,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              3,
+              1
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              4,
+              3
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              12,
+              11,
+              9,
+              2,
+              8,
+              10,
+              27,
+              30,
+              28,
+              25,
+              26,
+              29
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 14,
+            "clones": [
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              23,
+              22,
+              24,
+              20,
+              21,
+              19
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              13,
+              15,
+              14,
+              17,
+              18,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              8,
+              7
+            ]
+          },
+          {
+            "enemy": 19,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 24,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "enemyForces": 663,
+    "filled": 2
   },
   {
     "id": "rio-27166118",
@@ -3264,7 +4189,7 @@
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 7669,
+    "rank": 7825,
     "region": "world",
     "bracket": "high",
     "tier": "slow",
@@ -3326,7 +4251,7 @@
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 11692,
+    "rank": 11891,
     "region": "world",
     "bracket": "mid",
     "tier": "fast",
@@ -3898,7 +4823,7 @@
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 12084,
+    "rank": 12288,
     "region": "world",
     "bracket": "mid",
     "tier": "slow",
@@ -3954,268 +4879,121 @@
     "keystoneUrl": "https://keystone.guru/route/murder-row/DvAL5BT"
   },
   {
-    "id": "rio-19276437",
+    "id": "rio-21032258",
     "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/19276437-20-murder-row",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/21032258-20-murder-row",
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 5400,
-    "region": "eu",
-    "bracket": "mid",
-    "tier": "fast",
-    "keyLevel": 20,
-    "clearSeconds": 1588,
-    "clearMs": 1588480,
-    "completedAt": "2026-10-08T21:55:49.000Z",
-    "onTime": true,
-    "roster": [
-      {
-        "name": "Menschenfres",
-        "realm": "drakthul",
-        "realmRegion": "eu",
-        "class": "Demon Hunter",
-        "spec": "Devourer",
-        "role": "dps"
-      },
-      {
-        "name": "Rezapala",
-        "realm": "antonidas",
-        "realmRegion": "eu",
-        "class": "Paladin",
-        "spec": "Holy",
-        "role": "healer"
-      },
-      {
-        "name": "Pprsham",
-        "realm": "draenor",
-        "realmRegion": "eu",
-        "class": "Shaman",
-        "spec": "Elemental",
-        "role": "dps"
-      },
-      {
-        "name": "Kókushibò",
-        "realm": "archimonde",
-        "realmRegion": "eu",
-        "class": "Druid",
-        "spec": "Guardian",
-        "role": "tank"
-      },
-      {
-        "name": "Medìvh-304794230",
-        "realm": "garona",
-        "realmRegion": "eu",
-        "class": "Mage",
-        "spec": "Arcane",
-        "role": "dps"
-      }
-    ],
-    "enemyForcesRequired": 655,
-    "routeKey": "qYey9bY",
-    "keystoneUrl": "https://keystone.guru/route/murder-row/qYey9bY"
-  },
-  {
-    "id": "rio-18303594",
-    "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/18303594-20-murder-row",
-    "challengeModeId": 587,
-    "dungeonEnglishName": "Murder Row",
-    "mdtDungeonIdx": 160,
-    "rank": 8721,
-    "region": "eu",
-    "bracket": "mid",
-    "tier": "slow",
-    "keyLevel": 20,
-    "clearSeconds": 1910,
-    "clearMs": 1910494,
-    "completedAt": "2026-10-04T20:00:52.000Z",
-    "onTime": true,
-    "roster": [
-      {
-        "name": "Faithly",
-        "realm": "amanthul",
-        "realmRegion": "eu",
-        "class": "Priest",
-        "spec": "Holy",
-        "role": "healer"
-      },
-      {
-        "name": "Blockerleet",
-        "realm": "kazzak",
-        "realmRegion": "eu",
-        "class": "Hunter",
-        "spec": "Beast Mastery",
-        "role": "dps"
-      },
-      {
-        "name": "Finalcry",
-        "realm": "ravencrest",
-        "realmRegion": "eu",
-        "class": "Mage",
-        "spec": "Arcane",
-        "role": "dps"
-      },
-      {
-        "name": "Beardeez",
-        "realm": "silvermoon",
-        "realmRegion": "eu",
-        "class": "Druid",
-        "spec": "Guardian",
-        "role": "tank"
-      },
-      {
-        "name": "Hontevis",
-        "realm": "tarren-mill",
-        "realmRegion": "eu",
-        "class": "Death Knight",
-        "spec": "Unholy",
-        "role": "dps"
-      }
-    ],
-    "enemyForcesRequired": 655,
-    "routeKey": "JLVyCBH",
-    "keystoneUrl": "https://keystone.guru/route/murder-row/JLVyCBH"
-  },
-  {
-    "id": "rio-27358681",
-    "source": "raider.io",
-    "url": "https://raider.io/mythic-plus-runs/season-mn-2/27358681-19-murder-row",
-    "challengeModeId": 587,
-    "dungeonEnglishName": "Murder Row",
-    "mdtDungeonIdx": 160,
-    "rank": 6087,
+    "rank": 2766,
     "region": "us",
     "bracket": "mid",
     "tier": "fast",
-    "keyLevel": 19,
-    "clearSeconds": 1516,
-    "clearMs": 1516015,
-    "completedAt": "2026-12-12T23:43:31.000Z",
+    "keyLevel": 20,
+    "clearSeconds": 1565,
+    "clearMs": 1564947,
+    "completedAt": "2026-10-17T00:56:01.000Z",
     "onTime": true,
     "roster": [
       {
-        "name": "Arttexhibit",
-        "realm": "area-52",
+        "name": "Immoaura",
+        "realm": "illidan",
         "realmRegion": "us",
-        "class": "Warrior",
-        "spec": "Protection",
+        "class": "Demon Hunter",
+        "spec": "Vengeance",
         "role": "tank"
       },
       {
-        "name": "Erikw",
-        "realm": "area-52",
+        "name": "Exxibae",
+        "realm": "stormrage",
         "realmRegion": "us",
         "class": "Warrior",
         "spec": "Arms",
         "role": "dps"
       },
       {
-        "name": "Splewmonk",
-        "realm": "area-52",
-        "realmRegion": "us",
-        "class": "Monk",
-        "spec": "Windwalker",
-        "role": "dps"
-      },
-      {
-        "name": "Ysalty",
-        "realm": "illidan",
-        "realmRegion": "us",
-        "class": "Warlock",
-        "spec": "Demonology",
-        "role": "dps"
-      },
-      {
-        "name": "Usbs",
-        "realm": "sargeras",
+        "name": "Vincentxyz",
+        "realm": "bleeding-hollow",
         "realmRegion": "us",
         "class": "Shaman",
-        "spec": "Restoration",
+        "spec": "Elemental",
+        "role": "dps"
+      },
+      {
+        "name": "Cosmickaguya",
+        "realm": "illidan",
+        "realmRegion": "us",
+        "class": "Death Knight",
+        "spec": "Frost",
+        "role": "dps"
+      },
+      {
+        "name": "Headpats",
+        "realm": "terenas",
+        "realmRegion": "us",
+        "class": "Paladin",
+        "spec": "Holy",
         "role": "healer"
       }
     ],
     "enemyForcesRequired": 655,
-    "routeKey": "t0hWbzs",
-    "keystoneUrl": "https://keystone.guru/route/murder-row/t0hWbzs",
-    "wclReport": "VxZG6fwz4b9vPjDX",
-    "wclFight": 5,
+    "routeKey": "Xc4eYiT",
+    "keystoneUrl": "https://keystone.guru/route/murder-row/Xc4eYiT",
+    "wclReport": "NR1vVGPjnzyZw762",
+    "wclFight": 22,
     "pulls": [
       {
         "enemies": [
           {
-            "enemy": 4,
-            "clones": [
-              4,
-              1
-            ]
-          },
-          {
-            "enemy": 2,
-            "clones": [
-              6,
-              5,
-              1,
-              4,
-              3,
-              2
-            ]
-          },
-          {
             "enemy": 1,
             "clones": [
-              4,
-              5,
-              2,
+              6,
               1,
+              2,
               3,
               9,
-              7,
-              8
-            ]
-          },
-          {
-            "enemy": 3,
-            "clones": [
-              3,
+              8,
+              16,
+              18,
+              17,
+              15,
+              5,
               4,
-              2,
-              1
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 5,
-            "clones": [
-              1
+              7
             ]
           },
           {
             "enemy": 8,
             "clones": [
-              6,
               3
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
-              6,
-              15,
-              18,
-              16,
-              17
             ]
           },
           {
             "enemy": 3,
             "clones": [
-              5,
+              2,
+              1,
+              9,
+              3,
+              4,
               8,
-              9
+              5
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "enemy": 4,
+            "clones": [
+              1,
+              4
             ]
           },
           {
@@ -4237,27 +5015,17 @@
           {
             "enemy": 8,
             "clones": [
-              5,
-              4
+              4,
+              5
             ]
           },
           {
             "enemy": 2,
             "clones": [
-              10,
               9,
-              11,
-              12
-            ]
-          },
-          {
-            "enemy": 1,
-            "clones": [
               10,
-              14,
-              11,
-              13,
-              12
+              12,
+              11
             ]
           },
           {
@@ -4265,6 +5033,16 @@
             "clones": [
               7,
               6
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              11,
+              14,
+              12,
+              13,
+              10
             ]
           },
           {
@@ -4276,10 +5054,10 @@
           {
             "enemy": 37,
             "clones": [
+              1,
               3,
               2,
-              4,
-              1
+              4
             ]
           }
         ]
@@ -4289,7 +5067,9 @@
           {
             "enemy": 8,
             "clones": [
-              1
+              6,
+              1,
+              2
             ]
           },
           {
@@ -4310,21 +5090,21 @@
       {
         "enemies": [
           {
-            "enemy": 10,
+            "enemy": 9,
             "clones": [
+              3,
               2,
-              1
+              1,
+              4,
+              6,
+              5
             ]
           },
           {
-            "enemy": 9,
+            "enemy": 10,
             "clones": [
-              2,
               1,
-              3,
-              6,
-              5,
-              4
+              2
             ]
           },
           {
@@ -4383,18 +5163,25 @@
           {
             "enemy": 16,
             "clones": [
-              5,
-              4,
               1,
-              9,
+              4,
+              5,
               2,
+              9,
               8,
-              7,
               6,
-              19,
-              21,
+              7,
               18,
+              21,
+              19,
               20
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              11,
+              10
             ]
           },
           {
@@ -4402,19 +5189,38 @@
             "clones": [
               1
             ]
-          },
-          {
-            "enemy": 14,
-            "clones": [
-              10,
-              11
-            ]
-          },
+          }
+        ]
+      },
+      {
+        "enemies": [
           {
             "enemy": 12,
             "clones": [
               14,
               13
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              7
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              12,
+              10
+            ]
+          },
+          {
+            "enemy": 16,
+            "clones": [
+              13,
+              10,
+              12,
+              11
             ]
           }
         ]
@@ -4428,29 +5234,25 @@
             ]
           },
           {
-            "enemy": 13,
-            "clones": [
-              10,
-              12
-            ]
-          },
-          {
-            "enemy": 17,
-            "clones": [
-              7
-            ]
-          },
-          {
             "enemy": 16,
             "clones": [
-              16,
-              10,
-              11,
-              12,
+              17,
               15,
               14,
-              13,
-              17
+              16
+            ]
+          },
+          {
+            "enemy": 18,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              15,
+              16
             ]
           }
         ]
@@ -4481,95 +5283,72 @@
             ]
           },
           {
-            "enemy": 11,
+            "enemy": 14,
             "clones": [
-              2,
-              11,
-              12,
-              9,
-              25,
-              29,
-              28,
-              27,
-              26,
-              30,
-              10,
-              8
+              4,
+              3
             ]
           },
           {
-            "enemy": 14,
+            "enemy": 11,
             "clones": [
-              3,
-              4
+              12,
+              9,
+              11,
+              2,
+              10,
+              8,
+              26,
+              30,
+              27,
+              25,
+              29,
+              28
             ]
           }
         ]
       },
       {
         "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              35,
+              31,
+              32,
+              36,
+              45,
+              44,
+              34,
+              39,
+              33,
+              38,
+              42,
+              41,
+              43,
+              46,
+              40,
+              47,
+              48,
+              37,
+              53,
+              54,
+              49,
+              50,
+              51,
+              52
+            ]
+          },
           {
             "enemy": 6,
             "clones": [
               1
             ]
-          },
-          {
-            "enemy": 11,
-            "clones": [
-              31,
-              36,
-              35,
-              32,
-              45,
-              34,
-              33,
-              39,
-              37,
-              41,
-              42,
-              38
-            ]
           }
         ]
       },
       {
         "enemies": [
-          {
-            "enemy": 11,
-            "clones": [
-              51,
-              50,
-              53,
-              52,
-              40,
-              49,
-              46,
-              47,
-              43,
-              48,
-              54,
-              44
-            ]
-          }
-        ]
-      },
-      {
-        "enemies": [
-          {
-            "enemy": 15,
-            "clones": [
-              5
-            ]
-          },
-          {
-            "enemy": 12,
-            "clones": [
-              4,
-              5,
-              6
-            ]
-          },
           {
             "enemy": 14,
             "clones": [
@@ -4586,12 +5365,26 @@
           {
             "enemy": 11,
             "clones": [
-              20,
-              23,
               19,
               24,
-              22,
-              21
+              20,
+              23,
+              21,
+              22
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              6,
+              5,
+              4
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              5
             ]
           }
         ]
@@ -4601,12 +5394,12 @@
           {
             "enemy": 11,
             "clones": [
-              16,
               18,
               15,
-              17,
               14,
-              13
+              13,
+              16,
+              17
             ]
           }
         ]
@@ -4622,7 +5415,604 @@
         ]
       }
     ],
-    "enemyForces": 650
+    "enemyForces": 652,
+    "filled": 4
+  },
+  {
+    "id": "rio-26072338",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/26072338-20-murder-row",
+    "challengeModeId": 587,
+    "dungeonEnglishName": "Murder Row",
+    "mdtDungeonIdx": 160,
+    "rank": 8854,
+    "region": "eu",
+    "bracket": "mid",
+    "tier": "slow",
+    "keyLevel": 20,
+    "clearSeconds": 1911,
+    "clearMs": 1910966,
+    "completedAt": "2026-11-19T20:44:46.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "Samarae",
+        "realm": "drakthul",
+        "realmRegion": "eu",
+        "class": "Druid",
+        "spec": "Feral",
+        "role": "dps"
+      },
+      {
+        "name": "Berenus",
+        "realm": "drakthul",
+        "realmRegion": "eu",
+        "class": "Warrior",
+        "spec": "Fury",
+        "role": "dps"
+      },
+      {
+        "name": "Psajchø",
+        "realm": "burning-blade",
+        "realmRegion": "eu",
+        "class": "Demon Hunter",
+        "spec": "Devourer",
+        "role": "dps"
+      },
+      {
+        "name": "Ahne",
+        "realm": "burning-blade",
+        "realmRegion": "eu",
+        "class": "Shaman",
+        "spec": "Restoration",
+        "role": "healer"
+      },
+      {
+        "name": "Anetheas",
+        "realm": "drakthul",
+        "realmRegion": "eu",
+        "class": "Death Knight",
+        "spec": "Blood",
+        "role": "tank"
+      }
+    ],
+    "enemyForcesRequired": 655,
+    "routeKey": "O3tTEvJ",
+    "keystoneUrl": "https://keystone.guru/route/murder-row/O3tTEvJ"
+  },
+  {
+    "id": "rio-23259310",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/23259310-19-murder-row",
+    "challengeModeId": 587,
+    "dungeonEnglishName": "Murder Row",
+    "mdtDungeonIdx": 160,
+    "rank": 6164,
+    "region": "us",
+    "bracket": "mid",
+    "tier": "fast",
+    "keyLevel": 19,
+    "clearSeconds": 1532,
+    "clearMs": 1532329,
+    "completedAt": "2026-10-27T01:38:30.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "Imnotenz",
+        "realm": "zuljin",
+        "realmRegion": "us",
+        "class": "Warrior",
+        "spec": "Arms",
+        "role": "dps"
+      },
+      {
+        "name": "Milkytotems",
+        "realm": "barthilas",
+        "realmRegion": "us",
+        "class": "Shaman",
+        "spec": "Restoration",
+        "role": "healer"
+      },
+      {
+        "name": "Ily",
+        "realm": "frostmourne",
+        "realmRegion": "us",
+        "class": "Paladin",
+        "spec": "Retribution",
+        "role": "dps"
+      },
+      {
+        "name": "Ustrikko",
+        "realm": "frostmourne",
+        "realmRegion": "us",
+        "class": "Druid",
+        "spec": "Guardian",
+        "role": "tank"
+      },
+      {
+        "name": "Quazâr",
+        "realm": "barthilas",
+        "realmRegion": "us",
+        "class": "Demon Hunter",
+        "spec": "Havoc",
+        "role": "dps"
+      }
+    ],
+    "enemyForcesRequired": 655,
+    "routeKey": "Jn1yEEx",
+    "keystoneUrl": "https://keystone.guru/route/murder-row/Jn1yEEx",
+    "wclReport": "vBYWdwchTVKRXQjm",
+    "wclFight": 2,
+    "pulls": [
+      {
+        "enemies": [
+          {
+            "enemy": 4,
+            "clones": [
+              4,
+              1
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              3,
+              4,
+              1,
+              2
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              4,
+              1,
+              5,
+              9,
+              3,
+              2,
+              8,
+              7
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              3,
+              4,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 3,
+            "clones": [
+              5,
+              8,
+              9
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              6,
+              15,
+              17,
+              16,
+              18
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              3,
+              6
+            ]
+          },
+          {
+            "enemy": 5,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 39,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 8,
+            "clones": [
+              4,
+              5
+            ]
+          },
+          {
+            "enemy": 2,
+            "clones": [
+              10,
+              9,
+              11,
+              12
+            ]
+          },
+          {
+            "enemy": 1,
+            "clones": [
+              10,
+              11,
+              14,
+              13,
+              12
+            ]
+          },
+          {
+            "enemy": 3,
+            "clones": [
+              6,
+              7
+            ]
+          },
+          {
+            "enemy": 7,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 37,
+            "clones": [
+              1,
+              3,
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 2,
+            "clones": [
+              7,
+              8
+            ]
+          },
+          {
+            "enemy": 8,
+            "clones": [
+              1,
+              2
+            ]
+          },
+          {
+            "enemy": 21,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 9,
+            "clones": [
+              3,
+              1,
+              6,
+              4,
+              5,
+              2
+            ]
+          },
+          {
+            "enemy": 22,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 10,
+            "clones": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 17,
+            "clones": [
+              6
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              56,
+              55,
+              57
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              8,
+              9,
+              7
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              7,
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              12,
+              11,
+              10,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 16,
+            "clones": [
+              2,
+              4,
+              1,
+              5,
+              8,
+              7,
+              6,
+              9,
+              21,
+              18,
+              19,
+              20
+            ]
+          },
+          {
+            "enemy": 15,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              11,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 12,
+            "clones": [
+              14,
+              13
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              12,
+              10
+            ]
+          },
+          {
+            "enemy": 17,
+            "clones": [
+              7
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              4
+            ]
+          },
+          {
+            "enemy": 16,
+            "clones": [
+              11,
+              10,
+              13,
+              17,
+              16,
+              15,
+              14,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 20,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 14,
+            "clones": [
+              2,
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              1
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              1,
+              3
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              9,
+              2,
+              8,
+              10,
+              11,
+              12,
+              26,
+              28,
+              30,
+              29,
+              27,
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              32,
+              48,
+              43,
+              46,
+              36,
+              35,
+              31,
+              45,
+              38,
+              39,
+              44,
+              47,
+              33,
+              42,
+              41,
+              34,
+              40,
+              37
+            ]
+          },
+          {
+            "enemy": 6,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 15,
+            "clones": [
+              5
+            ]
+          },
+          {
+            "enemy": 12,
+            "clones": [
+              4,
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 11,
+            "clones": [
+              23,
+              22,
+              19,
+              24,
+              21,
+              20
+            ]
+          },
+          {
+            "enemy": 14,
+            "clones": [
+              6,
+              5
+            ]
+          },
+          {
+            "enemy": 13,
+            "clones": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 11,
+            "clones": [
+              17,
+              14,
+              15,
+              13,
+              18,
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "enemies": [
+          {
+            "enemy": 24,
+            "clones": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "enemyForces": 645,
+    "filled": 2
   },
   {
     "id": "rio-12883620",
@@ -4631,7 +6021,7 @@
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 12494,
+    "rank": 12630,
     "region": "eu",
     "bracket": "mid",
     "tier": "slow",
@@ -5222,7 +6612,7 @@
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 2605,
+    "rank": 2637,
     "region": "kr",
     "bracket": "mid",
     "tier": "fast",
@@ -5762,8 +7152,7 @@
         ]
       }
     ],
-    "enemyForces": 652,
-    "filled": 3
+    "enemyForces": 652
   },
   {
     "id": "rio-11650537",
@@ -5772,7 +7161,7 @@
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 11586,
+    "rank": 11688,
     "region": "us",
     "bracket": "mid",
     "tier": "slow",
@@ -5834,7 +7223,7 @@
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 4001,
+    "rank": 4044,
     "region": "kr",
     "bracket": "mid",
     "tier": "fast",
@@ -6387,7 +7776,7 @@
     "challengeModeId": 587,
     "dungeonEnglishName": "Murder Row",
     "mdtDungeonIdx": 160,
-    "rank": 3764,
+    "rank": 3791,
     "region": "tw",
     "bracket": "mid",
     "tier": "slow",
@@ -6928,7 +8317,68 @@
         ]
       }
     ],
-    "enemyForces": 658,
-    "filled": 1
+    "enemyForces": 658
+  },
+  {
+    "id": "rio-17702269",
+    "source": "raider.io",
+    "url": "https://raider.io/mythic-plus-runs/season-mn-2/17702269-16-murder-row",
+    "challengeModeId": 587,
+    "dungeonEnglishName": "Murder Row",
+    "mdtDungeonIdx": 160,
+    "rank": 4565,
+    "region": "tw",
+    "bracket": "mid",
+    "tier": "fast",
+    "keyLevel": 16,
+    "clearSeconds": 1459,
+    "clearMs": 1458891,
+    "completedAt": "2026-10-02T19:08:56.000Z",
+    "onTime": true,
+    "roster": [
+      {
+        "name": "可望",
+        "realm": "arthas",
+        "realmRegion": "tw",
+        "class": "Paladin",
+        "spec": "Holy",
+        "role": "healer"
+      },
+      {
+        "name": "小兔子無限破-94623107",
+        "realm": "crystalpine-stinger",
+        "realmRegion": "tw",
+        "class": "Rogue",
+        "spec": "Assassination",
+        "role": "dps"
+      },
+      {
+        "name": "妳總有理由",
+        "realm": "world-tree",
+        "realmRegion": "tw",
+        "class": "Death Knight",
+        "spec": "Blood",
+        "role": "tank"
+      },
+      {
+        "name": "Mzsham",
+        "realm": "whisperwind",
+        "realmRegion": "tw",
+        "class": "Shaman",
+        "spec": "Elemental",
+        "role": "dps"
+      },
+      {
+        "name": "Laooda-308864707",
+        "realm": "shadowmoon",
+        "realmRegion": "tw",
+        "class": "Death Knight",
+        "spec": "Unholy",
+        "role": "dps"
+      }
+    ],
+    "enemyForcesRequired": 655,
+    "routeKey": "Qzgx98H",
+    "keystoneUrl": "https://keystone.guru/route/murder-row/Qzgx98H"
   }
 ]
